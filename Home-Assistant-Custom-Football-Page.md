@@ -65,3 +65,5 @@ If you see the news like in the above picture you are ready to go.
 
 Create 10 input booleans. 
 
+![image](https://user-images.githubusercontent.com/84282504/185408416-868d4632-9227-4afd-b10a-030e1b105128.png)
+
