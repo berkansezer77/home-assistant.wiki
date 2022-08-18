@@ -1,6 +1,6 @@
 Welcome to my Home Assistant custom football page.
 
-![](https://github.com/berkansezer77/home-assistant/blob/main/pages/football/Mobile-%E2%80%93-Home-Assistant.png?raw=true)
+![](https://github.com/berkansezer77/home-assistant/blob/c111e672d4333209011adfc451f697bcc5d1cb99/pages/football/IMG_1449.PNG)
 
 
 
