@@ -65,5 +65,33 @@ If you see the news like in the above picture you are ready to go.
 
 Create 10 input booleans. 
 
-![image](https://user-images.githubusercontent.com/84282504/185408416-868d4632-9227-4afd-b10a-030e1b105128.png)
+- input_boolean.besiktas
+- input_boolean.fenerbahce
+- input_boolean.galatasaray
+- input_boolean.trabzonspor 
+- input_boolean.futbol_haber
+- input_boolean.news_chip_haber
+- input_boolean.news_chip_besiktas
+- input_boolean.news_chip_fenerbahce
+- input_boolean.news_chip_galatasaray 
+- input_boolean.news_chip_trabzonspor 
+- input_boolean.news_chip_all
+
+To create Booleans go to settings> devices and services> helpers. Then press "Create Helper" and choose toggle. Name it anything you like. If you follow my code and want it to work straight copy paste the boolean names I created which is listed above.
+
+6) Copy and paste below code into an empty page. 
+
+[Football.yaml](https://github.com/berkansezer77/home-assistant/blob/main/pages/football/football.yaml)
+
+7) Now you are ready to go. The code has some Turkish names. You can rename those with anything you like.
+
+8) Until now the page should appear and the chips should navigate to the related parts. But for now it is not dynamic. To make it dynamic we neeed to add some automations. But before that I would like to give a brief explanation to the code I created.
+
+As you can see we have 4 teams and 1 news booleans. But in total I have 11 booleans. This is because I have two separate functions in the code. First one is dynamic. Who ever has match day the page only displays its schedule and news. For example if Beşiktaş is playing with another team on that day the page will only show Beşiktaş schedule and news. If none of the teams above has a match day which means it is an empty day then only general football news is displayed. The first  898 line of code includes this dynamic structure. It is controlled with boolean "input_boolean.news_chip_all". If this boolean is off it means the structure is dynamic and everything is displayed automatically. As again any team who has a match day is displayed. 
+
+but I want I may want to see the team pages individually. So I created another line of codes for that starting from 898. This time "input_boolean.news_chip_all" is on which means whenever I press the above chips:
+
+![](https://github.com/berkansezer77/home-assistant/blob/aa716e5b63b51fe2bab56821f6da78e2a1787f77/pages/football/Ekran%20Resmi%202022-08-18%2017.15.12.png)
+
+It then bring the team news and schedule in front. It also highlights the chip of the selected team. 
 
