@@ -101,5 +101,10 @@ When the 2 minute timer finishes and page goes back to automaticall structure th
 
 On the background basically "input_boolean.news_chip_all" controls the structure. When it is off the page turns into dynamic structure. When any of the chips above is pressed this chp_all boolean turns on. It means the second manual page is activated. With the 2 minute timer it becomes "Off" and auto mode is "On" again. This structure is basically maintained with automations. 
 
-So finally here are the explanations of the automations, a basic explantion of how they work. 
+![](https://github.com/berkansezer77/home-assistant/blob/8ec2abaca9a99a7f8f65785258ba0ec3bef68d89/pages/football/chipsall.png)
+
+
+Automations and all the necessary code can be found here:
+
+![](https://github.com/berkansezer77/home-assistant/tree/main/pages/football)
 
