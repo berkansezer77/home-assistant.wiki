@@ -93,5 +93,13 @@ but I want I may want to see the team pages individually. So I created another l
 
 ![](https://github.com/berkansezer77/home-assistant/blob/aa716e5b63b51fe2bab56821f6da78e2a1787f77/pages/football/Ekran%20Resmi%202022-08-18%2017.15.12.png)
 
-It then bring the team news and schedule in front. It also highlights the chip of the selected team. 
+It then bring the team news and schedule in front. It also highlights the chip of the selected team. The pictures here are dynamic as well. It takes the pciture from the last published rss feed. When any of these chips are pressed at the background it activates a timer of 2minutes and after that period ends it goes back to the first section (who has match day) automatically. If you click another chip in this section to read more news of another team then the timer restarts as of 2 minutes. You can extend this time period. 
+
+To create a timer you need to go to settings> devices and services> helpers. Then press "Create Helper" and choose timer. Name it and choose duration.
+
+When the 2 minute timer finishes and page goes back to automaticall structure the chips grey out meaning the screen is automatic not manuel. It changes according to the teams schedule. So they are 4 teams and 1 general news on the screen but only 1 is displayed and it is fully controllable to navigate between them.
+
+On the background basically "input_boolean.news_chip_all" controls the structure. When it is off the page turns into dynamic structure. When any of the chips above is pressed this chp_all boolean turns on. It means the second manual page is activated. With the 2 minute timer it becomes "Off" and auto mode is "On" again. This structure is basically maintained with automations. 
+
+So finally here are the explanations of the automations, a basic explantion of how they work. 
 
