@@ -50,3 +50,18 @@ Press enter and the new link will be your rss feed for iphone news from Cnet con
 4) So we have our rss ready for the teams we want to display in our page. Now go back to Home Assistant. Go to the file editor. Choose configuration.yaml (or sensor.yaml ıf you have separated it). Copy and paste the below code and save. Restart Home Assistant. 
 
 https://github.com/berkansezer77/home-assistant/blob/71d7099564a0e05ae7bdc41c11e681250229aa89/pages/football/template-sensor.yaml
+
+This code contains the news for Turkish football team Beşiktaş. It is taking the rss feed from ahaber web site. The design is customised for list-card. Scan interval is set to 10 minutes which means it will update the news in every 10 minutes. 
+
+So now we are ready for our rss feed. Remember, I have 4 teams listed on my page and 1 general news. So you need 5 rss feeds. Just like the one we crated the above code create 4 more into configuration.yaml or sensor.yaml file and save and restart home Assistant. 
+
+Remember while writing to the configuration.yaml we named it as Besiktas on the second line. So after Home Assistant restart you can see a new sensor created sensor.besiktas in HA developer settings. To make sure that it was created go to developer tools and go to states. press Ctrl + F and search for sensor.besiktas(it the name I have given for an example if you have given it acmilan then search for sensor.acmilan)
+
+![](https://github.com/berkansezer77/home-assistant/blob/ed241e7a0779ee196e0b5d42f977048ae0c16d24/pages/football/sensorbesiktas.png) 
+
+If you see the news like in the above picture you are ready to go. 
+
+5) Now we have to create input booleans to make the page dynamic and fully automatic.
+
+Create 10 input booleans. 
+
