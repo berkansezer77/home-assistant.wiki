@@ -20,3 +20,12 @@ So what we need is :
 You will also need some integrations: 
 - Google Calendar Integration: https://www.home-assistant.io/integrations/google/
 - Schedules for football teams: https://fixtur.es/en/premier-league
+
+Lets Start on go Step by Step....
+
+1:) You have to download and install all the necessary github add-ons listed above before we start. And also Google Calendar integration should be ready too. Here is a 2 good source from youtube to install Hacs and Google Calendar integration from youtube. 
+
+[Hacs ](https://www.youtube.com/watch?v=zlaJrepZl2E)
+
+[Google Calendars ](https://www.youtube.com/watch?v=NQH0c6YGQqY&t=932s)
+
