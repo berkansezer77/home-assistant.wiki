@@ -106,5 +106,5 @@ On the background basically "input_boolean.news_chip_all" controls the structure
 
 Automations and all the necessary code can be found here:
 
-![](https://github.com/berkansezer77/home-assistant/tree/main/pages/football)
+[Codes](https://github.com/berkansezer77/home-assistant/tree/main/pages/football)
 
