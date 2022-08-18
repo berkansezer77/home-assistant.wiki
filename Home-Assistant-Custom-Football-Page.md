@@ -23,9 +23,25 @@ You will also need some integrations:
 
 Lets Start on go Step by Step....
 
-1:) You have to download and install all the necessary github add-ons listed above before we start. And also Google Calendar integration should be ready too. Here is a 2 good source from youtube to install Hacs and Google Calendar integration from youtube. 
+1) You have to download and install all the necessary github add-ons listed above before we start. And also Google Calendar integration should be ready too. Here is a 2 good source from youtube to install Hacs and Google Calendar integration from youtube. 
 
 [Hacs ](https://www.youtube.com/watch?v=zlaJrepZl2E)
 
 [Google Calendars ](https://www.youtube.com/watch?v=NQH0c6YGQqY&t=932s)
+
+Installation details for above github add-ons are specified on their page. 
+
+2) If we are ready now go to  https://fixtur.es/en/premier-league and pickup your favorite teams. Add them and check from calendar.google.com to see if the match schedules has been added to your calendar or not. When they appear on your calendar you are good to go. You can also use other subscribed calendar sources for google calendar such as Sched Joules. Sched have apps on both Playstore and Appstore. You can install the app from the store and enroll to the calendar from the app. One of the advantages of Sched Joules is, besides the schedules it is also updating the match with details of scores, lineups, etc.. right after the event. 
+
+3) Assuming you have selected your favorite teams and installed feedparser and list card now we can go to the next step. First of all we need to find rss feed for the teams you have selected. You can search online for that. You can also filter rss data from an rss source. It is very easy. 
+
+Lets give an example of Cnet. It has an rss page listed into categories.
+
+https://www.cnet.com/rss/
+
+Lets say you want to track news but you want to filter for iPhone. All you have to do şs to use this site: 
+
+https://siftrss.com/
+
+![](https://github.com/berkansezer77/home-assistant/blob/71d7099564a0e05ae7bdc41c11e681250229aa89/pages/football/rssfilter.png)
 
