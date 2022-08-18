@@ -49,19 +49,4 @@ Press enter and the new link will be your rss feed for iphone news from Cnet con
 
 4) So we have our rss ready for the teams we want to display in our page. Now go back to Home Assistant. Go to the file editor. Choose configuration.yaml (or sensor.yaml ıf you have separated it). Copy and paste the below code and save. Restart Home Assistant. 
 
-`
-
-  - platform: feedparser
-    name: Beşiktaş
-    feed_url: 'https://www.aspor.com.tr/rss/besiktas.xml'
-    date_format: '%a, %d %b %Y %H:%M:%S %Z'
-    scan_interval:
-      minutes: 10
-    inclusions:
-      - title
-      - link
-      - description
-      - image
-      - pubDate
-    exclusions:
-      - language   `
+https://github.com/berkansezer77/home-assistant/blob/71d7099564a0e05ae7bdc41c11e681250229aa89/pages/football/template-sensor.yaml
