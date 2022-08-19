@@ -125,3 +125,5 @@ If you do not want to use it just remove the line at the very bottom of the code
 `background: rgba(var(--rgb-primary-background-color), 0.1);`
 
 - With the latest Home Assistant iOS update you can now remove statusbar. To do that go to companion settings of the iOS app, go to general and activate "Full Screen". I also advise you to install "Kiosk Mode". This mode disables the sidebar and topbar of Home Assistant. You can activate it with a single boolean. With Full screen mode and Kiosk used together, your football page can look like a complete full screen seperate app. 
+
+[Kiosk Mode ](https://github.com/maykar/kiosk-mode)
