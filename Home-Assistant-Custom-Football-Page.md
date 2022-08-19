@@ -4,7 +4,7 @@ Welcome to my Home Assistant custom football page.
 
 
 
-Before we start you need to install 3rd party tools from Hacs. 
+Before we start you need to install some 3rd party tools from Hacs. 
 
 So what we need is : 
 
@@ -21,9 +21,9 @@ You will also need some integrations:
 - Google Calendar Integration: https://www.home-assistant.io/integrations/google/
 - Schedules for football teams: https://fixtur.es/en/premier-league
 
-Lets Start on go Step by Step....
+After installing lets start and go step by step....
 
-1) You have to download and install all the necessary github add-ons listed above before we start. And also Google Calendar integration should be ready too. Here is a 2 good source from youtube to install Hacs and Google Calendar integration from youtube. 
+1) Remember!... You have to download and install all the necessary github add-ons listed above and also Google Calendar integration should be ready too. Below are two videos about how to install hacs and Google Calendars to HA, from youtube.
 
 [Hacs ](https://www.youtube.com/watch?v=zlaJrepZl2E)
 
@@ -31,15 +31,19 @@ Lets Start on go Step by Step....
 
 Installation details for above github add-ons are specified on their page. 
 
-2) If we are ready now go to  https://fixtur.es/en/premier-league and pickup your favorite teams. Add them and check from calendar.google.com to see if the match schedules has been added to your calendar or not. When they appear on your calendar you are good to go. You can also use other subscribed calendar sources for google calendar such as Sched Joules. Sched have apps on both Playstore and Appstore. You can install the app from the store and enroll to the calendar from the app. One of the advantages of Sched Joules is, besides the schedules it is also updating the match with details of scores, lineups, etc.. right after the event. 
+2) If you are to go now surf to https://fixtur.es/en/premier-league and pickup your favorite teams. Add them and check from calendar.google.com to see if the match schedules has been added to your calendar or not. If they appear on your calendar you are good to go. 
 
-3) Assuming you have selected your favorite teams and installed feedparser and list card now we can go to the next step. First of all we need to find rss feed for the teams you have selected. You can search online for that. You can also filter rss data from an rss source. It is very easy. 
+![](https://github.com/berkansezer77/home-assistant/blob/6092d30ed35939a23fce12f5dad49bf1befdcacb/pages/football/googlecalendar.png)
+
+You can also use other subscribed calendar sources for google calendar such as Sched Joules. Sched have apps on both Playstore and Appstore. You can install the app and enroll to the calendar of any team you like within the app. One of the advantages of Sched Joules is, besides the schedules it is also updating the match with details of scores, lineups, etc.. right after the event. 
+
+3) Assuming you have selected your favorite teams and already installed Feedparser and List card, now we can go to the next step. First of all, we need to find rss feed for our chosen teams. You can search online for that. You can also filter rss data from an rss source. It is very easy. 
 
 Lets give an example of Cnet. It has an rss page listed into categories.
 
 https://www.cnet.com/rss/
 
-Lets say you want to track news but you want to filter for iPhone. All you have to do şs to use this site: 
+Lets say you want to track "News" but you only want updates regarding iPhone. All you have to do is to use this site: 
 
 https://siftrss.com/
 
@@ -47,19 +51,19 @@ https://siftrss.com/
 
 Press enter and the new link will be your rss feed for iphone news from Cnet content. 
 
-4) So we have our rss ready for the teams we want to display in our page. Now go back to Home Assistant. Go to the file editor. Choose configuration.yaml (or sensor.yaml ıf you have separated it). Copy and paste the below code and save. Restart Home Assistant. 
+4) So we have our rss ready for the teams we want to display in our page. Now go back to Home Assistant. Go to the file editor. Choose configuration.yaml (or sensor.yaml if you have separated it). Copy and paste the below code and save. Restart Home Assistant. 
 
 https://github.com/berkansezer77/home-assistant/blob/71d7099564a0e05ae7bdc41c11e681250229aa89/pages/football/template-sensor.yaml
 
-This code contains the news for Turkish football team Beşiktaş. It is taking the rss feed from ahaber web site. The design is customised for list-card. Scan interval is set to 10 minutes which means it will update the news in every 10 minutes. 
+This code contains the news for Turkish football team Beşiktaş. It is taking the rss feed from "Ahaber" web site. The design is customised for the list-card. Scan interval is set to 10 minutes which means it will update the news in every 10 minutes. 
 
-So now we are ready for our rss feed. Remember, I have 4 teams listed on my page and 1 general news. So you need 5 rss feeds. Just like the one we crated the above code create 4 more into configuration.yaml or sensor.yaml file and save and restart home Assistant. 
+So now we are ready for our rss feed. Remember, I have 4 teams listed on my page and 1 general news. So you need 5 rss feeds. Just like the one we created with the above code, create 4 more into configuration.yaml or sensor.yaml file then save and restart home Assistant. 
 
-Remember while writing to the configuration.yaml we named it as Besiktas on the second line. So after Home Assistant restart you can see a new sensor created sensor.besiktas in HA developer settings. To make sure that it was created go to developer tools and go to states. press Ctrl + F and search for sensor.besiktas(it the name I have given for an example if you have given it acmilan then search for sensor.acmilan)
+Remember while writing to the configuration.yaml I named it as "Besiktas" on the second line. When Home Assistant restarts you can now see a new sensor created with the name "sensor.besiktas", in HA developer settings. To make sure that it was created go to the developer tools and go to states, press Ctrl + F and search for sensor.besiktas(This is the manual name I have given to the sensor. If you want a different one just name it as you wish, maybe like : sensor.acmilan)
 
 ![](https://github.com/berkansezer77/home-assistant/blob/ed241e7a0779ee196e0b5d42f977048ae0c16d24/pages/football/sensorbesiktas.png) 
 
-If you see the news like in the above picture you are ready to go. 
+If you see the sensor details shown like in the above picture you are ready to go. This means that the sensor is picking up the details from the rss and bringing it up to HA succesfully.  
 
 5) Now we have to create input booleans to make the page dynamic and fully automatic.
 
@@ -77,34 +81,36 @@ Create 10 input booleans.
 - input_boolean.news_chip_trabzonspor 
 - input_boolean.news_chip_all
 
-To create Booleans go to settings> devices and services> helpers. Then press "Create Helper" and choose toggle. Name it anything you like. If you follow my code and want it to work straight copy paste the boolean names I created which is listed above.
+To create Booleans go to settings> devices and services> helpers. Then press "Create Helper" and choose toggle. Name it anything you like. If you follow my code and want it to work straight, copy and paste the boolean names I created above.
 
-6) Copy and paste below code into an empty page. 
+6) Now the page should start to function. Copy and paste below code into an empty page. 
 
 [Football.yaml](https://github.com/berkansezer77/home-assistant/blob/main/pages/football/football.yaml)
 
-7) Now you are ready to go. The code has some Turkish names. You can rename those with anything you like.
+7) The code has some Turkish names. You can rename those with anything you like.
 
-8) Until now the page should appear and the chips should navigate to the related parts. But for now it is not dynamic. To make it dynamic we neeed to add some automations. But before that I would like to give a brief explanation to the code I created.
+8) If you have carefully followed recent steps and done the procedures correctly now the page should appear and the chips should navigate to the related parts. But for now it is not dynamic. To make it dynamic we neeed to add some automations. But before that I would like to give a brief explanation to the code that I created.
 
-As you can see we have 4 teams and 1 news booleans. But in total I have 11 booleans. This is because I have two separate functions in the code. First one is dynamic. Who ever has match day the page only displays its schedule and news. For example if Beşiktaş is playing with another team on that day the page will only show Beşiktaş schedule and news. If none of the teams above has a match day which means it is an empty day then only general football news is displayed. The first  898 line of code includes this dynamic structure. It is controlled with boolean "input_boolean.news_chip_all". If this boolean is off it means the structure is dynamic and everything is displayed automatically. As again any team who has a match day is displayed. 
+As you can see I have 4 teams and 1 general news booleans. But total number of Booleans are 11. This is because I have two separate functions in the code. First section is dynamic. Whichever team has a match, only the information of that team is displayed on the screen. For example If Beşiktaş has a match, only Beşiktaş related content is displayed on the page. If none of the teams above has a match day which means it is an empty day, then only general football news is displayed. The first  898 line of code includes the dynamic structure. It is controlled with boolean "input_boolean.news_chip_all". If this boolean is off it means the structure is dynamic and everything is displayed automatically. 
 
-but I want I may want to see the team pages individually. So I created another line of codes for that starting from 898. This time "input_boolean.news_chip_all" is on which means whenever I press the above chips:
+To have an option to see the teams pages manually I also created another section of codes starting from line 898. This time "input_boolean.news_chip_all" becomes active.
 
 ![](https://github.com/berkansezer77/home-assistant/blob/aa716e5b63b51fe2bab56821f6da78e2a1787f77/pages/football/Ekran%20Resmi%202022-08-18%2017.15.12.png)
 
-It then bring the team news and schedule in front. It also highlights the chip of the selected team. The pictures here are dynamic as well. It takes the pciture from the last published rss feed. When any of these chips are pressed at the background it activates a timer of 2minutes and after that period ends it goes back to the first section (who has match day) automatically. If you click another chip in this section to read more news of another team then the timer restarts as of 2 minutes. You can extend this time period. 
+Becoming active means it will end the dynamic structure and everything will now be listed manually. When chips ara pressed It highlights and colorise the corresponding data. The pictures here are dynamic as well. The picture data comes from the last published rss feed. 
 
-To create a timer you need to go to settings> devices and services> helpers. Then press "Create Helper" and choose timer. Name it and choose duration.
+When any of these chips are pressed at the background it activates a 2 minutes timer. When the timer period ends the all chip will have "Off" status again and the dynamic structure will become active. You can extend this period by pressing any other chips. This will gain you another 2 minutes of time. If you do nothing, everything will reset to the dynamic structure after the end of the timer period.  
 
-When the 2 minute timer finishes and page goes back to automaticall structure the chips grey out meaning the screen is automatic not manuel. It changes according to the teams schedule. So they are 4 teams and 1 general news on the screen but only 1 is displayed and it is fully controllable to navigate between them.
+To create a timer you need to go to settings> devices and services> helpers. Then press "Create Helper" and choose timer. Name it anything you like and choose duration.
 
-On the background basically "input_boolean.news_chip_all" controls the structure. When it is off the page turns into dynamic structure. When any of the chips above is pressed this chp_all boolean turns on. It means the second manual page is activated. With the 2 minute timer it becomes "Off" and auto mode is "On" again. This structure is basically maintained with automations. 
+When the 2 minute timer finishes and the dynamic pages comes back, the chips will be greyed out : meaning the screen is on automatic mode. It will change according to the teams schedule. So in total they are 4 teams and 1 general news on the screen but only 1 is displayed and everything is fully controllable.
+
+This structure is basically maintained with automations. 
 
 ![](https://github.com/berkansezer77/home-assistant/blob/8ec2abaca9a99a7f8f65785258ba0ec3bef68d89/pages/football/chipsall.png)
 
 
-Automations and all the necessary code can be found here:
+Automations and all the necessary codes can be found here: Just copy and paste them. 
 
 [Codes](https://github.com/berkansezer77/home-assistant/tree/main/pages/football)
 
