@@ -114,3 +114,14 @@ Automations and all the necessary codes can be found here: Just copy and paste t
 
 [Codes](https://github.com/berkansezer77/home-assistant/tree/main/pages/football)
 
+Tips & Tricks:
+
+- Using a background picture is completely up to your choice. You can find the wallpaper I used in the code section. 
+
+![](https://github.com/berkansezer77/home-assistant/blob/d98963bc6506fd32c98d2adcbeab5864d6d3f63a/pages/football/background-image-code.png)
+
+If you do not want to use it just remove the line at the very bottom of the code and replace it with:  
+
+`background: rgba(var(--rgb-primary-background-color), 0.1);`
+
+- With the latest Home Assistant iOS update you can now remove statusbar. To do that go to companion settings of the iOS app, go to general and activate "Full Screen". I also advise you to install "Kiosk Mode". This mode disables the sidebar and topbar of Home Assistant. You can activate it with a single boolean. With Full screen mode and Kiosk used together, your football page can look like a complete full screen seperate app. 
