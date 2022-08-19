@@ -114,7 +114,7 @@ Automations and all the necessary codes can be found here: Just copy and paste t
 
 [Codes](https://github.com/berkansezer77/home-assistant/tree/main/pages/football)
 
-Tips & Tricks:
+_**Tips & Tricks:**_
 
 - Using a background picture is completely up to your choice. You can find the wallpaper I used in the code section. 
 
@@ -127,3 +127,18 @@ If you do not want to use it just remove the line at the very bottom of the code
 - With the latest Home Assistant iOS update you can now remove statusbar. To do that go to companion settings of the iOS app, go to general and activate "Full Screen". I also advise you to install "Kiosk Mode". This mode disables the sidebar and topbar of Home Assistant. You can activate it with a single boolean. With Full screen mode and Kiosk used together, your football page can look like a complete full screen seperate app. 
 
 [Kiosk Mode ](https://github.com/maykar/kiosk-mode)
+
+- One nice cool trick is to open the links within Home Assistant and turning them to a clean readable format. Safari on iOS has a "Reader View" mode which turns complex web pages into a perfectly organized, ad-free readable format. You can use that mode to read your RSS feed without leaving Home Assistant. 
+
+1) Open your iOS companion app. Go to settings>companion app>general. From there click on "Open Links" and choose "Apple Safari (within app)". Now all the links will open a new window without leaving Home Assistant. 
+
+2) Click any link on your Football Page a new window will open within HA. Press the reader icon on the upper right corner of the screen as shown in the picture.
+
+![IMG_1469](https://user-images.githubusercontent.com/84282504/185707859-da7f3668-8670-4a8f-ba19-9ee8db5932dc.jpg)
+
+The outcome will be an easy mode to read page contents without adds. Much better then reading a website.
+
+![IMG_1470](https://user-images.githubusercontent.com/84282504/185707979-b2396f08-3252-44d8-b2f4-484b460d7a07.PNG)
+
+
+
