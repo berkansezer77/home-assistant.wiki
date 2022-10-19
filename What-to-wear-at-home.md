@@ -19,22 +19,12 @@ If you also want to receive the photos from telegram automatically you will also
 
 So after having everything we need we first start with generating a auto house temperature.
 
-As in my example I have 7 Philips hue temperature sensors in my house. They are settled in different parts of the house. Each measuring the temperature of the room it is in. The first thing we need to do is create a new sensor that will take an average of all these temperature sensors. Just copy and paste above code to your configuration.yaml. (If you have already seperated your sensor.yaml then copy the code into there).
+As in my example I have 7 Philips hue temperature sensors in my house. They are settled in different parts of the house. Each measuring the temperature of the room it is in. The first thing we need to do is create a new sensor that will take an average of all these temperature sensors. Just copy and paste below code to your configuration.yaml. (If you have already seperated your sensor.yaml then copy the code into there).
 
-`- platform: template
-  sensors:
-    genel_sicaklik_kusuratsiz:
-      value_template: >-
-        {% set livingroom = states('sensor.hue_motion_temp_salon') | float(0) %}
-        {% set kitchen = states('sensor.hue_motion_temp_mutfak') | float(0) %}
-        {% set bedroom = states('sensor.hue_motion_temp_yatak_odasi') | float(0) %}
-        {% set office = states('sensor.hue_motion_temp_ofis') | float(0) %}
-        {% set dressingroom = states('sensor.hue_motion_temp_soyunma_odasi') | float(0) %}
-        {% set bathroom = states('sensor.hue_motion_temp_banyo') | float(0) %}
-        {% set antre = states('sensor.hue_motion_antre') | float(0) %}        
-        {{ ((livingroom + kitchen + bedroom + office + dressingroom + bathroom + antre) / 7) | round(0, default=0) }}        `
+Value Template code: https://github.com/berkansezer77/home-assistant/blob/main/pages/what-to-wear/value-template
 
-Here is the code that I use for taking an average of all my 7 temperature sensors. If you have less just delete the lines, for example if you have only 3 sensors you can edit the code like this: 
+
+Above is the code that I use for taking an average of all my 7 temperature sensors. If you have less just delete the lines, for example if you have only 3 sensors you can edit the code like this: 
 
 `- platform: template
   sensors:
