@@ -61,7 +61,7 @@ TELEGRAM:
 
 You can receive suggestions via Telegram as well. The below automation works as soon as you arrive home zone. 
 
-![image](https://user-images.githubusercontent.com/84282504/196778312-c6478739-0705-445a-afa5-31a7d0b5fe23.png)
+![image](https://user-images.githubusercontent.com/84282504/196785935-b2c3b17f-572e-49c8-92cf-bb888f246ba6.png)
 
 ![image](https://user-images.githubusercontent.com/84282504/196778423-4be53776-9ab6-405f-80fe-5f206f18d1b9.png)
 
