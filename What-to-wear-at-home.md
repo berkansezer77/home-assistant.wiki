@@ -55,6 +55,35 @@ After pasting just change the png names with the names you have downloaded from 
 
 The page also consists of room temperature At the bottom of the page, you can see the temperature values ​​in your home together and separately. So this from this page you can also check the temperature values of the house seperately. In my example I have also added my outside temperature as well. So briefly every single temperature sensors are located in one single page using "Mini-Graph" card.
 
-Finally you can also receive photos of the clothings when you arrive home. Whenever you are in home circle, the automation check the home temperature and send you the appropriate clothings via telegram with the little information about your total home temperature and minumum and maximum temperature zones with the names. 
+For a final note. If you want to change the fireplace picture go to line 6 and replace jpeg with your own picture. "/local/png/giyim/fireplace1.jpeg"
+
+TELEGRAM:
+
+You can receive suggestions via Telegram as well. The below automation works as soon as you arrive home zone. 
+
+![image](https://user-images.githubusercontent.com/84282504/196778312-c6478739-0705-445a-afa5-31a7d0b5fe23.png)
+
+![image](https://user-images.githubusercontent.com/84282504/196778423-4be53776-9ab6-405f-80fe-5f206f18d1b9.png)
+
+When you come home, Home Assistant sends you the clothing suggestions you can wear according to the temperature at home via telegram. In addition to these photos, it also shares with you the information of the hottest and coldest rooms in the house as a little information. But to receive the info you have to create 2 new sensors in your configuration.yaml. 
+
+For Home Assistant to detect the hottest room among all the sensors please enter : 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/what-to-wear/hottest-room
+
+And to detect the coldest room please enter : 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/what-to-wear/coldest-room
+
+Restart Home Assistant after saving the code. 
+
+Now you are ready to enter the automation : 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/what-to-wear/automation.yaml
+
+Now the telegram integration is also ready. This automation will be active as soon as you arrive home and after that it gives a delay for 4 hours which means it wont activate(send you any suggestions) for 4 hours, whether you arrive home or not. 
+
+
+
 
  
