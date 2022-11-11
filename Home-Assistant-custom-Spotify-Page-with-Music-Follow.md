@@ -17,5 +17,6 @@ Page Properties:
 - Spotify playlists are also displayed in the page and with a simple click you can start listening right away on your media player.
 - With a click to "Everywhere" button, you can transfer the song to all of your Spotify Connect devices. 
 
+Before we start, we need some third party tools from Hacs: 
 
-<img src="https://user-images.githubusercontent.com/84282504/201359341-ebd9f235-8861-45ba-948e-6458428b7bd0.png" width="700" >
+- Stack in card :  
