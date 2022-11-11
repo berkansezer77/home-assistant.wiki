@@ -124,5 +124,29 @@ One little note. Only for FireTv I am using a different method. Again all you ha
 
 ![image](https://user-images.githubusercontent.com/84282504/201392192-3624324d-0a62-4511-9fc6-e141f6694ed6.png)
 
-As you can see, whichever media player is playing music, its color becomes active.
+As you can see, whichever media player is playing music, its color becomes active. In this current example "Office" media player was playing music. 
+
+# ## SECOND LINE
+
+![image](https://user-images.githubusercontent.com/84282504/201392816-cf9cbe4b-1960-41b4-b477-c2c9f8eb9741.png)
+
+Everywhere is a media player function to play music in all over the house meaning at the same time with other media players.
+
+## ROOM PRESENCE
+
+The page I created is focused on forcing the music to play even if nothing is playing in the background. Due to the spotify api when nothing is played for a long time you can not start the music unless you use spotify app. But I have a method. I am using force start function on any media player buttons you pressed. And also there is a "play" button which works on the basis of room presence. This means that the music plays in the last room you were in. 
+I am using a boolean named "input_boolean.spotify_play_last_motion_room" to call this function.
+
+Here is the automation : 
+
+https://github.com/berkansezer77/home-assistant/commit/1411278702933a49aaafe539f2365fddd3262729
+
+The only think you have to change in the automation is the name of motion sensors 
+
+![image](https://user-images.githubusercontent.com/84282504/201395025-672e5616-478a-4fbf-8fa7-e97b1cdb8f98.png)
+
+As you can see in the example when boolean is activated if the last movement was in office, it activates office media player which is an echo dot and starts to play my Turkish playlist from Spotify on Office Echo Dot. 
+
+But where is the last movement detected ? 
+
 
