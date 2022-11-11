@@ -58,9 +58,44 @@ So lets start explaning from with the help of pictures.
 
 ![image](https://user-images.githubusercontent.com/84282504/201369813-0ebaf487-f4f2-4bcb-a165-357533043c8d.png)
 
-This art work comes with the help of media player. You don't have to do anything. If you have came this far I assume you have already installed it. The code is ready. I used a conditional card with a boolean named "input_boolean.spotify_idle_or_paused". This is for mini media player to appear only when Spotify status is "Playing". When nothing else is playing the screen should like this: 
+This art work comes with the help of media player. You don't have to do anything. If you have came this far I assume you have already installed it. The code is ready. I used a conditional card with a boolean named "input_boolean.spotify_idle_or_paused". This is for mini media player to appear only when Spotify status is "Playing". When nothing else is playing the screen should look like this: 
 
 ![image](https://user-images.githubusercontent.com/84282504/201370633-3ad61196-289a-4dd5-849f-d06f190db7cf.png)
 
+So in order to that we need an automation where it will turn on "input_boolean.spotify_idle_or_paused" when something is playing on Spotify. And It will also turn the boolean off when Spotify status is "idle" or "Paused".
+
+So here is our first automation 👍 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify/spotify-idle-or-paused-automation
+
+Now we are good to go. Whenever spotify plays the boolean will become active and mini media player with the art work will appear. 
+
+## HISTORY STATS
+Now second part 
+
+![image](https://user-images.githubusercontent.com/84282504/201371525-4be0880b-7292-419f-ba95-795b65c3bfb1.png)
+
+This is the second part. It counts the time you have listened Spotify. 
+
+The good thing about this is that it doesn't matter where you listen to. Even if you listen at home, in the car or on your phone, you can see your full listening statistics thanks to the Spotify api.
+
+So there are two steps to achieve this : 
+
+1) first create a template switch for spotify track. Copy the code down below to your configuration.yaml
+
+`switch:
+  - platform: template
+    switches:
+      spotify_usage:
+        value_template: "{{ is_state('media_player.spotify_berkan_sezer', 'playing')  }}"
+        turn_on:
+          service: switch.turn_on
+          target:
+            entity_id: switch.target
+        turn_off:
+          service: switch.turn_off
+          target:
+            entity_id: switch.target   
+`
 
 
