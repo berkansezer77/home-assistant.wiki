@@ -93,45 +93,37 @@ Save the page and restart home assistant
 
 Copy the below code to your configuration.yaml (or sensor.yaml if you have divided it)
 
-`#Spotify Günlük
-- platform: history_stats
-  name: spotify_usage_gunluk
-  entity_id: switch.spotify_usage
-  state: "on"
-  type: time
-  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
-  end: "{{ now() }}"
-- platform: template
-  sensors:
-    spotify_usage_gunluk_convert:
-      value_template: "{{ (states('sensor.spotify_usage_gunluk') | float * 3600)| timestamp_custom('%-H.%-M', false) }}"     
-#Spotify Haftalık
-- platform: history_stats
-  name: spotify_usage_haftalik
-  entity_id: switch.spotify_usage
-  state: "on"
-  type: time
-  start: "{{ as_timestamp( now().replace(hour=0, minute=0, second=0) ) - now().weekday() * 86400 }}"
-  end: "{{ now() }}"
-- platform: template
-  sensors:
-    spotify_usage_haftalik_convert:
-      value_template: "{{ (states('sensor.spotify_usage_haftalik') | float * 3600)| timestamp_custom('%-H.%-M', false) }}"       
-#Spotify Aylık
-- platform: history_stats
-  name: spotify_usage_aylik
-  entity_id: switch.spotify_usage
-  state: "on"
-  type: time
-  start: "{{ now().replace(day=1).replace(hour=0).replace(minute=0).replace(second=0) }}"
-  end: "{{ now() }}"
-- platform: template
-  sensors:
-    spotify_usage_aylik_convert:
-      value_template: "{{ (states('sensor.spotify_usage_aylik') | float * 3600)| timestamp_custom('%-H.%-M', false) }}"
-- platform: template
-  sensors:
-    spotify_usage_aylik_convert_turkce:
-      value_template: "{{ (states('sensor.spotify_usage_aylik') | float * 3600)| timestamp_custom('%-H saat %-M dakika', false) }}"     
-#TRV Günlük`
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify/history-stats
+
+save your file and restarts your home assistant instance again. 
+
+Ok now here is a little translation:
+
+- Günlük: Daily 
+- Haftalık: Weekly 
+- Aylık: Monthly 
+
+Important Note: If you want to keep track of your monthly Spotify you have to set recorder option to 32 days. Normally Home Assistant just saves 10 days of data and after that it deletes the old files. More info on : 
+
+https://www.home-assistant.io/integrations/recorder/
+
+Now after restart you should have a new sensor named "spotify_usage_aylik_convert". This is the sum of total time you have listened Spotify.
+
+ 
+![image](https://user-images.githubusercontent.com/84282504/201389192-f32c2d70-aaac-48dc-a591-ba371358fb75.png)
+
+Now these buttons are the actual media players in my house. When I click on them, the currently playing song is transferred to the relevant media player. I am using Spotcast to achieve this. 
+
+![image](https://user-images.githubusercontent.com/84282504/201389642-f496b739-338c-42b5-9ef3-ace69ab20511.png)
+
+As you can see in the code all you have to do is to change device name of your player. To find the appropriate device name go to your spotify app on your phone, click Spotify connect button and there you will see the device names. If you don't see any then it means you haven't registered any to your spotify connect. Amazon echo devices automatically support Spotify. All you have to do is to link your Amazon account with Alexa from Alexa app.
+
+One little note. Only for FireTv I am using a different method. Again all you have to fill is the name of the spotify account and the name of your Fşretv on spotify connect.
+
+![image](https://user-images.githubusercontent.com/84282504/201390230-bf53c621-b8c9-4d39-a7be-2cfb3cd3a79f.png)
+
+
+
+
+
 
