@@ -19,4 +19,42 @@ Page Properties:
 
 Before we start, we need some third party tools from Hacs: 
 
-- Stack in card :  
+- Stack in card :  https://github.com/custom-cards/stack-in-card
+- Layout card : https://github.com/thomasloven/lovelace-layout-card
+- Button card: https://github.com/custom-cards/button-card
+- Mushroom cards: https://github.com/piitaya/lovelace-mushroom
+- Swipe card: https://github.com/bramkragten/swipe-card
+- Spotify card: https://community.home-assistant.io/t/spotify-lovelace-card/103525
+- Mini Media Player : https://github.com/kalkih/mini-media-player
+- Spotcast: https://github.com/fondberg/spotcast
+
+We also need Spotify integration naturally 
+
+- Spotify : https://www.home-assistant.io/integrations/spotify/
+
+To use it with your amazon devices you will also need Alexa Media Player integration:
+
+ - Alexa Media Player: https://github.com/custom-components/alexa_media_player
+
+Ok we are all set. 
+
+Now here is the page code : 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify/page-code
+
+Just copy and paste the code to custom 
+
+Wallpaper link: 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify/view.png
+
+To install the wallpaper go to three dots at the upper right corner and click "Edit Dashboard". Then choose Raw configuration editor. Views: and below are your dashboard page codes. 
+
+![image](https://user-images.githubusercontent.com/84282504/201369436-e3ced8a1-9f88-47d3-a620-a53baf374d4e.png)
+
+Paste the code just like in the above picture. Beware that wallpaper should be place inside your local directory. 
+
+So lets start explaning from with the help of pictures. 
+
+
+
