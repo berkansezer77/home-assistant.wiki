@@ -56,5 +56,11 @@ Paste the code just like in the above picture. Beware that wallpaper should be p
 
 So lets start explaning from with the help of pictures. 
 
+![image](https://user-images.githubusercontent.com/84282504/201369813-0ebaf487-f4f2-4bcb-a165-357533043c8d.png)
+
+This art work comes with the help of media player. You don't have to do anything. If you have came this far I assume you have already installed it. The code is ready. I used a conditional card with a boolean named "input_boolean.spotify_idle_or_paused". This is for mini media player to appear only when Spotify status is "Playing". When nothing else is playing the screen should like this: 
+
+![image](https://user-images.githubusercontent.com/84282504/201370633-3ad61196-289a-4dd5-849f-d06f190db7cf.png)
+
 
 
