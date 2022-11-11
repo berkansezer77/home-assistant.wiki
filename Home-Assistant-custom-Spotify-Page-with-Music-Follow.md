@@ -83,19 +83,56 @@ So there are two steps to achieve this :
 
 1) first create a template switch for spotify track. Copy the code down below to your configuration.yaml
 
-`switch:
-  - platform: template
-    switches:
-      spotify_usage:
-        value_template: "{{ is_state('media_player.spotify_berkan_sezer', 'playing')  }}"
-        turn_on:
-          service: switch.turn_on
-          target:
-            entity_id: switch.target
-        turn_off:
-          service: switch.turn_off
-          target:
-            entity_id: switch.target   
-`
+Link : https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify/template-switch
+
+As you can see my spotify media player is "media_player.spotify_berkan_sezer". Yours will be different just search from entities. 
+
+Save the page and restart home assistant 
+
+2) Now we have our spotify button ready. It will be on whenever Spotify is playing and it will turn off as soon as you pause music. Now lets track the usage time. 
+
+Copy the below code to your configuration.yaml (or sensor.yaml if you have divided it)
+
+#Spotify Günlük
+- platform: history_stats
+  name: spotify_usage_gunluk
+  entity_id: switch.spotify_usage
+  state: "on"
+  type: time
+  start: "{{ now().replace(hour=0, minute=0, second=0) }}"
+  end: "{{ now() }}"
+- platform: template
+  sensors:
+    spotify_usage_gunluk_convert:
+      value_template: "{{ (states('sensor.spotify_usage_gunluk') | float * 3600)| timestamp_custom('%-H.%-M', false) }}"     
+#Spotify Haftalık
+- platform: history_stats
+  name: spotify_usage_haftalik
+  entity_id: switch.spotify_usage
+  state: "on"
+  type: time
+  start: "{{ as_timestamp( now().replace(hour=0, minute=0, second=0) ) - now().weekday() * 86400 }}"
+  end: "{{ now() }}"
+- platform: template
+  sensors:
+    spotify_usage_haftalik_convert:
+      value_template: "{{ (states('sensor.spotify_usage_haftalik') | float * 3600)| timestamp_custom('%-H.%-M', false) }}"       
+#Spotify Aylık
+- platform: history_stats
+  name: spotify_usage_aylik
+  entity_id: switch.spotify_usage
+  state: "on"
+  type: time
+  start: "{{ now().replace(day=1).replace(hour=0).replace(minute=0).replace(second=0) }}"
+  end: "{{ now() }}"
+- platform: template
+  sensors:
+    spotify_usage_aylik_convert:
+      value_template: "{{ (states('sensor.spotify_usage_aylik') | float * 3600)| timestamp_custom('%-H.%-M', false) }}"
+- platform: template
+  sensors:
+    spotify_usage_aylik_convert_turkce:
+      value_template: "{{ (states('sensor.spotify_usage_aylik') | float * 3600)| timestamp_custom('%-H saat %-M dakika', false) }}"     
+#TRV Günlük
 
 
