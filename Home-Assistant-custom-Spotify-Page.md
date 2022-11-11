@@ -8,4 +8,4 @@ A custom Spotify page coded by Berkan Sezer.
 
 <img src="https://camo.githubusercontent.com/..." data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="200" height="400" />
 
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
+<img src="https://user-images.githubusercontent.com/84282504/201359341-ebd9f235-8861-45ba-948e-6458428b7bd0.png" width="100" height="100">
