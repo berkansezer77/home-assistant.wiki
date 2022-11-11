@@ -2,6 +2,8 @@ A custom Spotify page coded by Berkan Sezer.
 
 # ![image](https://user-images.githubusercontent.com/84282504/201356400-3db02104-66ea-437d-a2ca-0893cd4ec706.png)
 
+[Watch it on Youtube](https://www.youtube.com/watch?v=L27g9BzV-QU)
+
 Page Properties: 
 
 - Exclusively designed for Spotify control. 
@@ -195,3 +197,4 @@ So finally I have also added remote controls for tv or amplfier or any other rem
 
 I hope you enjoy it. Have fun. 
 
+Final Note: I know that I could combine some automations into one or use templates but I wanted the things to run separately and didn't use much templates for everyone to install this page into their dashboard.
