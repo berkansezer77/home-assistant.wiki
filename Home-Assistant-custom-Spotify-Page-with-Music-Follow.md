@@ -93,7 +93,7 @@ Save the page and restart home assistant
 
 Copy the below code to your configuration.yaml (or sensor.yaml if you have divided it)
 
-#Spotify Günlük
+`#Spotify Günlük
 - platform: history_stats
   name: spotify_usage_gunluk
   entity_id: switch.spotify_usage
@@ -133,6 +133,5 @@ Copy the below code to your configuration.yaml (or sensor.yaml if you have divid
   sensors:
     spotify_usage_aylik_convert_turkce:
       value_template: "{{ (states('sensor.spotify_usage_aylik') | float * 3600)| timestamp_custom('%-H saat %-M dakika', false) }}"     
-#TRV Günlük
-
+#TRV Günlük`
 
