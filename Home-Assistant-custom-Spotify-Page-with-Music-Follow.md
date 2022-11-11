@@ -2,9 +2,9 @@ A custom Spotify page coded by Berkan Sezer.
 
 # ![image](https://user-images.githubusercontent.com/84282504/201356400-3db02104-66ea-437d-a2ca-0893cd4ec706.png)
 
-[Watch it on Youtube](https://www.youtube.com/watch?v=L27g9BzV-QU)
+## [Watch it on Youtube](https://www.youtube.com/watch?v=L27g9BzV-QU)
 
-Page Properties: 
+# Page Properties: 
 
 - Exclusively designed for Spotify control. 
 - Media Art Work automatically appears at the top of the page while listening. 
@@ -19,7 +19,7 @@ Page Properties:
 - Spotify playlists are also displayed in the page and with a simple click you can start listening right away on your media player.
 - With a click to "Everywhere" button, you can transfer the song to all of your Spotify Connect devices. 
 
-Before we start, we need some third party tools from Hacs: 
+### Before we start, we need some third party tools from Hacs: 
 
 - Stack in card :  https://github.com/custom-cards/stack-in-card
 - Layout card : https://github.com/thomasloven/lovelace-layout-card
