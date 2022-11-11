@@ -177,4 +177,21 @@ So after that with a single button you can activate music follow around the your
 
 # UPDATE
 
-Now there is a slight problem with Alexa media player integration. Sometimes it does not update media player status. So even when the player is playing it might be seem as in "standby" status. Showing wrong status updates will ruin my design and some functions might not work. I have opened a ticket for that but for now as a temporary solution I have created an automation to 
+Now there is a slight problem with Alexa media player integration. Sometimes it does not update media player status. So even when the player is playing it might be seem as in "standby" status. Showing wrong status updates will ruin my design and some functions might not work. I have opened a ticket for that but for now as a temporary solution I have created an automation to update media players and spotify in every 5 seconds. 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify/media-player-force-updates
+
+And also connected this to boolean named "input_boolean.spotify_page_update_media_players" 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify/boolean-update
+
+With this status changes won't be a problem anymore and the page will function correctly. 
+
+For the media control card I used mushroom media player card and added spotify media player as an entity. With that media player card can control every media player in the house when spotify is being played. 
+
+![image](https://user-images.githubusercontent.com/84282504/201409434-2caecac1-6f91-41c4-a5d0-9706dfc2cd9b.png)
+
+So finally I have also added remote controls for tv or amplfier or any other remote device at your home. You can customize this part into your liking or if you want you compeletely remove. 
+
+I hope you enjoy it. Have fun. 
+
