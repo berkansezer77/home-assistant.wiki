@@ -118,7 +118,7 @@ Now these buttons are the actual media players in my house. When I click on them
 
 As you can see in the code all you have to do is to change device name of your player. To find the appropriate device name go to your spotify app on your phone, click Spotify connect button and there you will see the device names. If you don't see any then it means you haven't registered any to your spotify connect. Amazon echo devices automatically support Spotify. All you have to do is to link your Amazon account with Alexa from Alexa app.
 
-One little note. Only for FireTv I am using a different method. Again all you have to fill is the name of the spotify account and the name of your Fşretv on spotify connect.
+One little note. Only for FireTv I am using a different method. Again all you have to fill is the name of the spotify account and the name of your Firetv on spotify connect.
 
 ![image](https://user-images.githubusercontent.com/84282504/201390230-bf53c621-b8c9-4d39-a7be-2cfb3cd3a79f.png)
 
