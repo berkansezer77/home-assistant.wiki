@@ -149,4 +149,32 @@ As you can see in the example when boolean is activated if the last movement was
 
 But where is the last movement detected ? 
 
+We need to create a template for this. But first group your motion sensors around the house. In my example I have 7 hue motion sensors. For that go to entities >helpers> create helper >group and binary sensor group. Choose your sensors that you want to add. After that "binary_sensor.hue_motion_sensor" is being created. 
 
+now go to configuration.yaml (or sensor.yaml if you have divided) and copy paste below code 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify/last-sensor-motion-template
+
+Restart Home assistant and your new sensor should appear as "sensor.last_motion"
+
+Now everything is set and you can press and play music in the room where you are present. But please beware that this will only be efficient if you ara alone in the house. Because this new sensors picks up last signal it wont be useless if there is more then one person in the house. 
+
+# MUSİC FOLLOW
+
+Okay you have started spotify but would it be nice if the musics follows you around the house ? Yes you can do that too with the help of sensors and you don't need fancy and expensive media players for that. All you need is some automations. 
+
+Here is the link :  
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify/music-follow-automation
+
+This automation is for my Bedroom. Basically if I enter the room while spotify is playing it transfers the music to my bedroom echo and continues in there unless I enter in any other room. At the end of the automation it closes the automation. This is for preventing the automation to repeat itself everytime sensor picks movement. This causes the music to pause for a second and it is annoying. I have 4 rooms equipped with Alexa so I need 4 automations for each room. Each room, when movement is detected should first activate other rooms(because it was deactivated when we first entered) so that next time it should function correctly. 
+
+So this automation is also connected to a boolean so that I can turn it on and off anytime I want music to flow around the house. So to do that I used a boolean named "input_boolean.notify_home7" and with another automation I connected to button named Music. 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify/boolean-music-follow
+
+So after that with a single button you can activate music follow around the your house.
+
+# UPDATE
+
+Now there is a slight problem with Alexa media player integration. Sometimes it does not update media player status. So even when the player is playing it might be seem as in "standby" status. Showing wrong status updates will ruin my design and some functions might not work. I have opened a ticket for that but for now as a temporary solution I have created an automation to 
