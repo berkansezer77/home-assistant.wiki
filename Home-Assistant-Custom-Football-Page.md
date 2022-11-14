@@ -100,15 +100,10 @@ V2 now can show more logos at the top if more then 1 team has a schedule.
 
 Becoming active means it will end the dynamic structure and everything will now be listed manually. When chips ara pressed It highlights and colorise the corresponding data. The pictures here are dynamic as well. The picture data comes from the last published rss feed. 
 
-When any of these chips are pressed at the background it activates a 2 minutes timer. When the timer period ends the all chip will have "Off" status again and the dynamic structure will become active. You can extend this period by pressing any other chips. This will gain you another 2 minutes of time. If you do nothing, everything will reset to the dynamic structure after the end of the timer period.  
+When any of these chips are pressed it displays the corresponding team news for 1 minute. After the 1-minute period is completed, the news of the team that has a match schedule that day will re appear on the screen.
 
-To create a timer you need to go to settings> devices and services> helpers. Then press "Create Helper" and choose timer. Name it anything you like and choose duration.
-
-When the 2 minute timer finishes and the dynamic pages comes back, the chips will be greyed out : meaning the screen is on automatic mode. It will change according to the teams schedule. So in total they are 4 teams and 1 general news on the screen but only 1 is displayed and everything is fully controllable.
 
 This structure is basically maintained with automations. 
-
-![](https://github.com/berkansezer77/home-assistant/blob/8ec2abaca9a99a7f8f65785258ba0ec3bef68d89/pages/football/chipsall.png)
 
 
 Automations and all the necessary codes can be found here: Just copy and paste them. 
@@ -116,14 +111,6 @@ Automations and all the necessary codes can be found here: Just copy and paste t
 [Codes](https://github.com/berkansezer77/home-assistant/tree/main/pages/football)
 
 _**Tips & Tricks:**_
-
-- Using a background picture is completely up to your choice. You can find the wallpaper I used in the code section. 
-
-![](https://github.com/berkansezer77/home-assistant/blob/d98963bc6506fd32c98d2adcbeab5864d6d3f63a/pages/football/background-image-code.png)
-
-If you do not want to use it just remove the line at the very bottom of the code and replace it with:  
-
-`background: rgba(var(--rgb-primary-background-color), 0.1);`
 
 - With the latest Home Assistant iOS update you can now remove statusbar. To do that go to companion settings of the iOS app, go to general and activate "Full Screen". I also advise you to install "Kiosk Mode". This mode disables the sidebar and topbar of Home Assistant. You can activate it with a single boolean. With Full screen mode and Kiosk used together, your football page can look like a complete full screen seperate app. 
 
