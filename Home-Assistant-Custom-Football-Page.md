@@ -79,8 +79,7 @@ Create 10 input booleans.
 - input_boolean.news_chip_besiktas
 - input_boolean.news_chip_fenerbahce
 - input_boolean.news_chip_galatasaray 
-- input_boolean.news_chip_trabzonspor 
-- input_boolean.news_chip_all
+- input_boolean.news_chip_trabzonspor
 
 To create Booleans go to settings> devices and services> helpers. Then press "Create Helper" and choose toggle. Name it anything you like. If you follow my code and want it to work straight, copy and paste the boolean names I created above.
 
