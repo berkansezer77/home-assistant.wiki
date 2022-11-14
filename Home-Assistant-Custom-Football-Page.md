@@ -94,9 +94,10 @@ To create Booleans go to settings> devices and services> helpers. Then press "Cr
 
 As you can see I have 4 teams and 1 general news booleans. But total number of Booleans are 11. This is because I have two separate functions in the code. First section is dynamic. Whichever team has a match, only the information of that team is displayed on the screen. For example If Beşiktaş has a match, only Beşiktaş related content is displayed on the page. If none of the teams above has a match day which means it is an empty day, then only general football news is displayed. The first  898 line of code includes the dynamic structure. It is controlled with boolean "input_boolean.news_chip_all". If this boolean is off it means the structure is dynamic and everything is displayed automatically. 
 
-To have an option to see the teams pages manually I also created another section of codes starting from line 898. This time "input_boolean.news_chip_all" becomes active.
+V2 now can show more logos at the top if more then 1 team has a schedule. 
 
-![](https://github.com/berkansezer77/home-assistant/blob/aa716e5b63b51fe2bab56821f6da78e2a1787f77/pages/football/Ekran%20Resmi%202022-08-18%2017.15.12.png)
+![image](https://user-images.githubusercontent.com/84282504/201651758-9735f7cb-d674-4350-aa54-a3d86bcbe90b.png)
+
 
 Becoming active means it will end the dynamic structure and everything will now be listed manually. When chips ara pressed It highlights and colorise the corresponding data. The pictures here are dynamic as well. The picture data comes from the last published rss feed. 
 
