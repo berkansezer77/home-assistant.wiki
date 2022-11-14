@@ -92,7 +92,6 @@ To create Booleans go to settings> devices and services> helpers. Then press "Cr
 
 8) If you have carefully followed recent steps and done the procedures correctly now the page should appear and the chips should navigate to the related parts. But for now it is not dynamic. To make it dynamic we neeed to add some automations. But before that I would like to give a brief explanation to the code that I created.
 
-As you can see I have 4 teams and 1 general news booleans. But total number of Booleans are 11. This is because I have two separate functions in the code. First section is dynamic. Whichever team has a match, only the information of that team is displayed on the screen. For example If Beşiktaş has a match, only Beşiktaş related content is displayed on the page. If none of the teams above has a match day which means it is an empty day, then only general football news is displayed. The first  898 line of code includes the dynamic structure. It is controlled with boolean "input_boolean.news_chip_all". If this boolean is off it means the structure is dynamic and everything is displayed automatically. 
 
 V2 now can show more logos at the top if more then 1 team has a schedule. 
 
