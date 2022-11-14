@@ -60,7 +60,7 @@ This code contains the news for Turkish football team Beşiktaş. It is taking t
 
 So now we are ready for our rss feed. Remember, I have 4 teams listed on my page and 1 general news. So you need 5 rss feeds. Just like the one we created with the above code, create 4 more into configuration.yaml or sensor.yaml file then save and restart home Assistant. 
 
-Remember while writing to the configuration.yaml I named it as "Besiktas" on the second line. When Home Assistant restarts you can now see a new sensor created with the name "sensor.besiktas1", in HA developer settings. To make sure that it was created go to the developer tools and go to states, press Ctrl + F and search for sensor.besiktas(This is the manual name I have given to the sensor. If you want a different one just name it as you wish, maybe like : sensor.acmilan)
+Remember while writing to the configuration.yaml  (or sensor.yaml if you have separated) I named it as "Besiktas1" on the second line. When Home Assistant restarts you can now see a new sensor created with the name "sensor.besiktas1", in HA developer settings. To make sure that it was created go to the developer tools and go to states, press Ctrl + F and search for sensor.besiktas1(This is the manual name I have given to the sensor. If you want a different one just name it as you wish, maybe like : sensor.acmilan)
 
 ![image](https://user-images.githubusercontent.com/84282504/201669013-1ec4e00b-9756-464b-93b0-0a0d1b1502c1.png)
 
