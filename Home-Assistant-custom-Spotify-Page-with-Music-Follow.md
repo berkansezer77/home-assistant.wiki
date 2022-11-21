@@ -29,6 +29,7 @@ A custom Spotify page coded by Berkan Sezer.
 - Spotify card: https://community.home-assistant.io/t/spotify-lovelace-card/103525
 - Mini Media Player : https://github.com/kalkih/mini-media-player
 - Spotcast: https://github.com/fondberg/spotcast
+- Card Mod: https://github.com/thomasloven/lovelace-card-mod
 
 We also need Spotify integration naturally 
 
