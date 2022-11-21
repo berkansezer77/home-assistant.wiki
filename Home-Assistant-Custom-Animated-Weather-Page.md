@@ -36,3 +36,6 @@ After installing all the necessary components just copy and paste below code to 
 ll be ready. 
 
 Page Code : https://github.com/berkansezer77/home-assistant/blob/main/pages/weather-page/page-code
+
+You can download all gifs and icons used in the page plus many extra from below link.
+https://www.dropbox.com/s/6aynbjqo3hhe483/weather.zip?dl=0
