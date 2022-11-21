@@ -5,3 +5,34 @@ Custom Weather page with animated icons.
 - Animated weather pictures 
 
 ![ezgif-3-8a11ed4948](https://user-images.githubusercontent.com/84282504/203036386-d64ef33c-c196-4584-a91b-da74cb51c534.gif)
+
+![cloudy](https://user-images.githubusercontent.com/84282504/203037600-5a820acb-6089-479d-adb7-8259b1cbe369.gif)
+
+- 4 day forecast displayed
+
+- ability to receive data from your own sensors including the pws. 
+
+- Full dynamic structure
+
+## Before we start, we need some third party tools from Hacs:
+
+- Layout card : https://github.com/thomasloven/lovelace-layout-card
+
+- Button card: https://github.com/custom-cards/button-card
+
+- Mushroom cards: https://github.com/piitaya/lovelace-mushroom
+
+- Stack in card : https://github.com/custom-cards/stack-in-card
+
+- Platinum weather card : https://github.com/Makin-Things/platinum-weather-card
+
+- Card Mod: https://github.com/thomasloven/lovelace-card-mod
+
+You will also need a weather integration for forecast. The one I use is accuweather. For installation you can refer to youtube videos.
+
+- Accuweather installation Youtube: https://www.youtube.com/watch?v=DXehQBgdsHk
+
+After installing all the necessary components just copy and paste below code to your home assistant dashboard and the new page w
+ll be ready. 
+
+Page Code : https://github.com/berkansezer77/home-assistant/blob/main/pages/weather-page/page-code
