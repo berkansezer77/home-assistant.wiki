@@ -40,3 +40,11 @@ Page Code : https://github.com/berkansezer77/home-assistant/blob/main/pages/weat
 You can download all gifs and icons used in the page plus many extra from below link.
 https://www.dropbox.com/s/6aynbjqo3hhe483/weather.zip?dl=0
 
+# Main Page Code: 
+This is a separate page containing weather information. You can also shprtcut this page from the main page with some little icons and weather info. 
+
+![image](https://user-images.githubusercontent.com/84282504/203303079-97695e54-6770-4429-816b-73277122ce81.png)
+
+You can find the main page code down below :  
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/weather-page/main-page-code
