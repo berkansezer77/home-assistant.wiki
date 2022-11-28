@@ -7,6 +7,8 @@ Spotify Button
 
 ![image](https://user-images.githubusercontent.com/84282504/204285163-8718c7a0-abca-4049-9d5a-b7091592789a.png)
 
+![image](https://user-images.githubusercontent.com/84282504/204289579-e5407e5c-9e11-43a0-9e0b-9d887b2aeed9.png)
+
 # Page Properties:
 
 - Start Spotify song on your media player. Designed for Amazon Alexa but you can change it from (tap_action:) part. 
