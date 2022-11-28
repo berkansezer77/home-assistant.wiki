@@ -1,48 +1,32 @@
-type: custom:mushroom-template-card
-secondary: '{{ states(''media_player.spotify_berkan_sezer'')  }}'
-primary: Spotify
-icon: mdi
-fill_container: false
-multiline_secondary: false
-tap_action:
-  action: navigate
-  navigation_path: spotify
-layout: vertical
-picture: |
-  {% if is_state('media_player.spotify_berkan_sezer', 'playing') %}
-    /local/png/dot.png
-  {% elif is_state('media_player.spotify_berkan_sezer', 'idle') %}
-    /local/png/spotify2.png
-  {% elif is_state('media_player.spotify_berkan_sezer', 'paused') %}
-    /local/png/spotify2.png
-  {% elif is_state('media_player.spotify_berkan_sezer', 'off') %}
-    /local/png/spotify2.png
-  {% else %}
-    /local/icons/klima.png
-  {% endif %}
-style: |
-  mushroom-card {
-    background-size: 42px 42px;
-  }
-  mushroom-shape-icon {
-    --shape-color: none !important;
-  }  
-    ha-card { 
-      background: #1a1a2a;, 1.25);
-      {% if is_state('media_player.spotify_berkan_sezer', 'off') or is_state('media_player.spotify_berkan_sezer', 'idle') or is_state('media_player.spotify_berkan_sezer', 'paused') %}
-      background: #1a1a2a;, 1.25);
-      {% else %}
-        background-image: url( '{{ state_attr( "media_player.spotify_berkan_sezer", "entity_picture" ) }}' );
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
-        background-color: rgba(var(--rgb-card-background-color), 0.5);
-        background-blend-mode: overlay;
-        position: relative;
-      {% endif %}  
-      margin-top: 10px;
-      margin-left: auto;
-      margin-right: auto;
-      margin-bottom: 20px;
-      width: 95px;
-    }
+Spotify Button 
+
+![image](https://user-images.githubusercontent.com/84282504/204285116-301f9fa1-5ff8-4da6-ad1d-0521cd343b2e.png)
+
+![image](https://user-images.githubusercontent.com/84282504/204288564-e194b83f-32c0-4b83-9bde-a5fe725b2c26.png)
+
+
+![image](https://user-images.githubusercontent.com/84282504/204285163-8718c7a0-abca-4049-9d5a-b7091592789a.png)
+
+# Page Properties:
+
+- Start Spotify song on your media player. Designed for Amazon Alexa but you can change it from (tap_action:) part. 
+- Displays spotify artwork when music is being played. 
+- Spotify logo disappears while music is being played.
+- Stop spotify music with double tap
+
+## Before we start, we need some third party tools from Hacs:
+Mushroom cards: https://github.com/piitaya/lovelace-mushroom
+Spotcast: https://github.com/fondberg/spotcast
+Card Mod: https://github.com/thomasloven/lovelace-card-mod
+
+Ofcourse you also need Spotify integration to be installed on Home Assistant
+
+## Code: 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-button/button-code
+
+Note: transparent dot on line 22 can be downloaded from : 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-button/dot.png
+
+
