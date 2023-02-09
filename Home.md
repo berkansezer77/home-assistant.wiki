@@ -1,3 +1,11 @@
 Welcome to my Home Assistant Custom Setup Page. 
 
 
+On this page, you can find the links of the different Home Assistant pages that I have coded. 
+
+
+## Home Assistant Custom Animated Weather Page
+
+![cloudy](https://user-images.githubusercontent.com/84282504/203037600-5a820acb-6089-479d-adb7-8259b1cbe369.gif)
+
+https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Custom-Animated-Weather-Page
