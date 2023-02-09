@@ -1,1 +1,3 @@
-Welcome to the home-assistant wiki!
+Welcome to my Home Assistant Custom Setup Page. 
+
+
