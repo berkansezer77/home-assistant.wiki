@@ -20,11 +20,9 @@ https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-custom-Spoti
 
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Spotify-Button
 
-https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Spotify-Button
-
 ![image](https://user-images.githubusercontent.com/84282504/204285116-301f9fa1-5ff8-4da6-ad1d-0521cd343b2e.png)
 
-## https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Custom-Football-Page
+## Home Assistant Custom Football Page
 
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Custom-Football-Page
 
