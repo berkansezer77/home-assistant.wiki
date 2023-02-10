@@ -2,7 +2,7 @@
 ![1_resized](https://user-images.githubusercontent.com/84282504/218118563-09956d9b-b39f-478a-b1e8-eb7bd1759f14.gif)
 
 ## Page Properties:
-<img src="https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png" width="500" height="250">
+<img src="https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png" width="1080" height="1090">
 ![image](https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png)
 - automatically resizeable, swipeable cards
 - Light, volume and scene control
