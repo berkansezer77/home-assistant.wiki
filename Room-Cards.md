@@ -18,3 +18,21 @@
 - All motion movements, devices updates, applications running on your android tv, sensor status, light and volume control exists in these cards
 - With a press to the Spotify button, the music will start playing on the last motion detected room. 
 - Full climate control avaliable withing one single card. 
+
+## Before we start, we need some third party tools from Hacs:
+
+- Layout card : https://github.com/thomasloven/lovelace-layout-card
+- Button card: https://github.com/custom-cards/button-card
+- Mushroom cards: https://github.com/piitaya/lovelace-mushroom
+- Swipe card: https://github.com/bramkragten/swipe-card
+- Spotify card: https://community.home-assistant.io/t/spotify-lovelace-card/103525
+- Spotcast: https://github.com/fondberg/spotcast
+- Card Mod: https://github.com/thomasloven/lovelace-card-mod
+- Vertical Stack in Card: https://github.com/ofekashery/vertical-stack-in-card
+
+Simple 2X - 2 Room Cards: 
+
+![image](https://user-images.githubusercontent.com/84282504/218134748-5a5362c1-9847-4305-ba6d-07cb04f5e975.png)
+
+[Page Code](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/simple-2x-version-page-code)
+
