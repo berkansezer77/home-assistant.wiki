@@ -40,3 +40,10 @@
 ![image](https://user-images.githubusercontent.com/84282504/218138002-97fcad33-c07f-476a-aa01-78dd791e3e07.png)
 
 [Page Code ](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/simple-3x-version-page-code)
+
+## Full Code - 2x and 3x Room Cards: 
+
+![image](https://user-images.githubusercontent.com/84282504/218139903-5ebe9a58-5057-42b4-a006-8757bad7ca0b.png)
+
+[Page Code](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/full-version-page-code)
+
