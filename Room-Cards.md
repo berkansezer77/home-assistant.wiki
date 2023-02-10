@@ -2,8 +2,7 @@
 ![1_resized](https://user-images.githubusercontent.com/84282504/218118563-09956d9b-b39f-478a-b1e8-eb7bd1759f14.gif)
 
 ## Page Properties:
-[[[https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png|width=100px](https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png)]]
-<img src="https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png" width="1080" height="1090">
+<img src="https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png" width="300">
 ![image](https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png)
 - automatically resizeable, swipeable cards
 - Light, volume and scene control
