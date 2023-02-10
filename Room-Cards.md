@@ -30,18 +30,19 @@
 
 ## Simple 2X - 2 Room Cards: 
 
-![image](https://user-images.githubusercontent.com/84282504/218134748-5a5362c1-9847-4305-ba6d-07cb04f5e975.png)
+<img src="https://user-images.githubusercontent.com/84282504/218134748-5a5362c1-9847-4305-ba6d-07cb04f5e975.png" width="250">
 
 [Page Code](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/simple-2x-version-page-code)
 
 ## Simple 3X - 3 Room Cards: 
-![image](https://user-images.githubusercontent.com/84282504/218138002-97fcad33-c07f-476a-aa01-78dd791e3e07.png)
+
+<img src="https://user-images.githubusercontent.com/84282504/218138002-97fcad33-c07f-476a-aa01-78dd791e3e07.png" width="250">
 
 [Page Code ](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/simple-3x-version-page-code)
 
 ## Full Code - 2x and 3x Room Cards: 
 
-![image](https://user-images.githubusercontent.com/84282504/218139903-5ebe9a58-5057-42b4-a006-8757bad7ca0b.png)
+<img src="https://user-images.githubusercontent.com/84282504/218139903-5ebe9a58-5057-42b4-a006-8757bad7ca0b.png" width="250">
 
 [Page Code](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/full-version-page-code)
 
