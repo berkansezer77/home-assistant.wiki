@@ -1,5 +1,4 @@
 # Room Cards for Home Assistant
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
 <img src="https://user-images.githubusercontent.com/84282504/218118563-09956d9b-b39f-478a-b1e8-eb7bd1759f14.gif" width="100" height="100">
 ![1_resized](https://user-images.githubusercontent.com/84282504/218118563-09956d9b-b39f-478a-b1e8-eb7bd1759f14.gif)
 
