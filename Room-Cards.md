@@ -28,6 +28,10 @@
 - Card Mod: https://github.com/thomasloven/lovelace-card-mod
 - Vertical Stack in Card: https://github.com/ofekashery/vertical-stack-in-card
 
+## You can download all gifs and icons used in the page plus many extra from below link.
+
+[Download Link](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/room-cards.zip)
+
 ## Simple 2X - 2 Room Cards: 
 
 <img src="https://user-images.githubusercontent.com/84282504/218134748-5a5362c1-9847-4305-ba6d-07cb04f5e975.png" width="250">
