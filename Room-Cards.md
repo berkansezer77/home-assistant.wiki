@@ -1,5 +1,5 @@
 # Room Cards for Home Assistant
-<img src="https://user-images.githubusercontent.com/84282504/218134748-5a5362c1-9847-4305-ba6d-07cb04f5e975.png" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/84282504/218134748-5a5362c1-9847-4305-ba6d-07cb04f5e975.png" width="500" height="250">
 ![1_resized](https://user-images.githubusercontent.com/84282504/218118563-09956d9b-b39f-478a-b1e8-eb7bd1759f14.gif)
 
 ## Page Properties:
