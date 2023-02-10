@@ -32,6 +32,14 @@
 
 [Download Link](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/room-cards.zip)
 
+## Code Explanation:
+
+If you are a beginner in coding, don't worry. You can find all the explanations of the codes I used in the below link. All the details such as what and where to put are in the description section. After reading this guide, you can create your own page much more easily. 
+
+[Room Cards 2X Manual ](https://github.com/berkansezer77/home-assistant/wiki/Room-Cards-2X-Manual)
+
+
+
 ## Simple 2X - 2 Room Cards: 
 
 <img src="https://user-images.githubusercontent.com/84282504/218134748-5a5362c1-9847-4305-ba6d-07cb04f5e975.png" width="250">
