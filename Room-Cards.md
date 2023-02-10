@@ -5,6 +5,7 @@
 
 ## Page Properties:
 
+![image](https://user-images.githubusercontent.com/84282504/218131996-6ba5ad8e-4f69-4334-a023-9bcc0807c13c.png)
 - automatically resizeable, swipeable cards
 - Light, volume and scene control
 - Room cards that display album cover when spotify plays
