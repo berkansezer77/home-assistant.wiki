@@ -31,7 +31,7 @@
 - Vertical Stack in Card: https://github.com/ofekashery/vertical-stack-in-card
 
 ## Simple 2X - 2 Room Cards: 
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
+![](https://user-images.githubusercontent.com/84282504/218134748-5a5362c1-9847-4305-ba6d-07cb04f5e975.png | width=100)
 ![image](https://user-images.githubusercontent.com/84282504/218134748-5a5362c1-9847-4305-ba6d-07cb04f5e975.png)
 
 [Page Code](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/simple-2x-version-page-code)
