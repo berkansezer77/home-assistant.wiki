@@ -497,4 +497,4 @@ This one is a simple command. It says if the living room lights are on(group.sal
 
 with yours.So generally if the lights are on and media player is not playing it will show my livingroom picture. 
 
- ![Backup-–-Home-Assistant](https://user-images.githubusercontent.com/84282504/218270028-ddf0021f-db0c-4c42-85f5-315e0505e820.gif)
+![3](https://user-images.githubusercontent.com/84282504/218270056-caf179a1-7544-4f06-8e00-85ba8fbe3cb4.gif)
