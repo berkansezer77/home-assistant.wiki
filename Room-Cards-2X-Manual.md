@@ -8,24 +8,17 @@ First:
 
 I used swipe cards in this section. First section contains information for house total temperature, total number of lights and house total lux. 
 
-`      - type: custom:swipe-card
-        slideToClickedSlide: false
-        parameters:
-          roundLengths: false
-          effect: slide
-          speed: 65
-          spaceBetween: 20
-          threshold: 7
-          coverflowEffect:
-            rotate: 80
-            depth: 300
-          autoHeight: false
-          allowSlidePrev: true
-          preventClicks: true
-        spaceBetween: 8
-        scrollbar: null
-        hide: false
-        snapOnRelease: false
-        cards:
-          - type: horizontal-stack
-            cards:`
+![image](https://user-images.githubusercontent.com/84282504/218224674-c59b0536-f462-4f1e-be49-9b3c6bd2979a.png)
+
+The first one is total devices that are at "On" status. To get the total number for the whole house we need to create a sensor for that. 
+
+`
+- platform: template
+  sensors:
+    ev_genel_cihazlar:
+      value_template: >-
+        {% set lights = ['light.all_house_lights',],
+        ['switch.all_house_switches',],['switch.termosifon_plug',],['input_boolean.bedroom_klima',]
+        %} {{ expand(lights) | selectattr('state','eq','on') | list |
+        count }}   
+`
