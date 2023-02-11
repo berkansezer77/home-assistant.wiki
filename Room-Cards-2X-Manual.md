@@ -118,6 +118,17 @@ First chip is for Lightbar below room cards. It is invisible which means a condi
 ![image](https://user-images.githubusercontent.com/84282504/218228715-52e0ccb8-b47e-4b59-a776-75e106b6b1b9.png)
 ![image](https://user-images.githubusercontent.com/84282504/218228722-90fbc6bc-9fc7-436a-bbeb-a9974e60a068.png)
 
+So when the input_boolean.mobile_w_dashboard_lightbar is clicked the lightbar comes in front as in the 1.st picture. When the button is off it goes away. 
+
+### Line 153...
+This button disables the info section inside the room card. I have created an input boolean named "input_boolean.mobile_w_dashboard_volume" from Create Helper section in helpers on HA menu. This button disables the section seen in the above picture. 
+
+![image](https://user-images.githubusercontent.com/84282504/218228999-e9d66244-96a8-4640-9083-683ae14d6446.png)
+
+When it is off the card size shotens. 
+
+![image](https://user-images.githubusercontent.com/84282504/218229030-30b9cf9f-5a0c-4490-828e-b1f47a951698.png)
+
 
 
 
