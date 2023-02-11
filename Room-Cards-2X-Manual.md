@@ -552,3 +552,44 @@ If none of these circumstances above apply(% else %) just use a simple backgroun
 
 So thanks for reading up to here. I have explained nearly everything for the first cards. The other cards are nearly the same with some minor differences. From now on I am only going to explain those differences but again the card structure explained here applies to all other cards. 
 
+### Line 1121... 
+
+Second room cards(Mutfak) starts.
+
+There is one major difference here.
+
+```ruby
+                            picture: >
+                              {% if is_state('group.mutfak', 'off') and
+                              is_state('switch.termosifon_socket', 'on') and
+                              is_state('input_boolean.termosifon_dugme', 'off')
+                              %} 
+                                /local/room-cards/waterheater.png
+                              {% elif is_state('group.mutfak', 'on') and
+                              is_state('input_boolean.termosifon_dugme', 'on')
+                              and is_state('switch.termosifon_socket', 'on') %}
+                                /local/room-cards/waterheaterred.png
+                              {% elif is_state('group.mutfak', 'off') and
+                              is_state('input_boolean.termosifon_dugme', 'on')
+                              and is_state('switch.termosifon_socket', 'on') %}
+                                /local/room-cards/waterheaterred.png
+                              {% else %}
+                                /local/room-cards/fridge.png
+                              {% endif %}  
+```
+
+On line 1146 I used a changeable icon. Mutfak means Kitchen. There is water heater in the kitchen. Sometimes I accidentally turn off the heater and as a result I was welcomed with cold water when I intend to take a shower. So to prevent this I wanted to see the heater icon in the card too and used above code. Group mutfak is Kitchen lights, termosifon dugme is Water heater(on and off only) and termosifon dugme is heaters working situation(whether if the heater is boiling the water or not at that moment). 
+
+So when the lights are off and the heater boils the water it will display as this. 
+
+![image](https://user-images.githubusercontent.com/84282504/218274003-ac216a00-644a-4b33-a14d-58e77275be63.png)
+
+When the lights are off and heater is on but not boiling water it will display as 👍 
+![image](https://user-images.githubusercontent.com/84282504/218274026-9bb0f5a1-7768-49bc-80ca-ccbd29b65b6e.png)
+
+And when light are on and the heater is on but not the boiler. Then: 
+
+![image](https://user-images.githubusercontent.com/84282504/218274070-bd69457d-289f-499a-b170-ea68bf6976e2.png)
+
+
+
