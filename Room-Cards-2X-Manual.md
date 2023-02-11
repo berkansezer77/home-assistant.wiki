@@ -138,9 +138,51 @@ The lightbar can only control smart bulbs. So you might notice that not all of m
 
 ### Line 167...
 ![image](https://user-images.githubusercontent.com/84282504/218230616-d838cfcf-fc9d-4ec0-b5bb-194c36a8deb7.png)
-This button shows the volume control. 
+This button shows the volume control for media players. 
 
+![image](https://user-images.githubusercontent.com/84282504/218231309-3124cc70-7bf7-4345-bc40-b1c00f9c269b.png)
 
+Again it is only available in the rooms where there is a suitable media player. 
+
+### Automation
+
+Lightbar and volume controls are two separate menus one under the other. Since both of them are open at the same time will create visual pollution, we will make a small automation to prevent this. With this automation we will make, when one opens, we will ensure that the other is closed.
+
+```ruby
+alias: Room Cards - Mobile W Dashboard -Button Change
+description: ""
+trigger:
+  - platform: state
+    entity_id:
+      - input_boolean.mobile_w_dashboard_volume
+    to: "on"
+    id: Volume ON
+  - platform: state
+    entity_id:
+      - input_boolean.mobile_w_dashboard_lightbar
+    to: "on"
+    id: Lightbar ON
+condition: []
+action:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: Volume ON
+        sequence:
+          - service: input_boolean.turn_off
+            data: {}
+            target:
+              entity_id: input_boolean.mobile_w_dashboard_lightbar
+      - conditions:
+          - condition: trigger
+            id: Lightbar ON
+        sequence:
+          - service: input_boolean.turn_off
+            data: {}
+            target:
+              entity_id: input_boolean.mobile_w_dashboard_volume
+mode: single
+```
 
 
  
