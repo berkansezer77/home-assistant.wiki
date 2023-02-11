@@ -1,4 +1,6 @@
 
+<a href="https://www.buymeacoffee.com/berkansezer" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
+
 ![1_resized](https://user-images.githubusercontent.com/84282504/218118563-09956d9b-b39f-478a-b1e8-eb7bd1759f14.gif)
 
 ## Page Properties:
@@ -32,6 +34,10 @@
 
 [Download Link](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/room-cards.zip)
 
+## Alternative:
+
+https://www.dropbox.com/s/vj8p1yfe3wnbn8j/room-cards.zip?dl=0
+
 ## Code Explanation:
 
 If you are a beginner in coding, don't worry. You can find all the explanations of the codes I used in the below link. All the details such as what and where to put are in the description section. After reading this guide, you can create your own page much more easily. 
@@ -58,5 +64,5 @@ If you are a beginner in coding, don't worry. You can find all the explanations 
 
 [Page Code ](https://github.com/berkansezer77/home-assistant/blob/main/pages/room-cards/simple-3x-version-page-code)
 
-
+<a href="https://www.buymeacoffee.com/berkansezer" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
 
