@@ -346,6 +346,25 @@ After restart you should have a new sensor called "sensor.last_motion" and it wi
 
 ![image](https://user-images.githubusercontent.com/84282504/218233387-be855740-2f53-4600-955c-82b30c7527a4.png)
 
-Now with the newly sensor created and the automation. The spotify button now should play the music on the last movement detected room. 
+Now with the newly sensor created and the automation, the spotify button should play the music on the last movement detected room. 
 
- 
+Now we can move to the room cards.
+
+### Line 219...
+I am using grid layout to align cards. 
+
+### Line 223...
+First card starts from this line inside a vertical-stack-in-card. It has four rows. 
+
+1) Swipe cards. (starting from line 225)
+2) Info part (Starting from line 811)
+3) Light Bar (Starting from line 1016)
+4) Volume Bar ) Starting from line 1046)
+
+### Line 236...
+
+This is the important part. This section has "autoHeight: true" command which lets swipe cards to use "height:" commands individually. This allows swipe cards to expand downwards to different lengths automatically.
+
+![image](https://user-images.githubusercontent.com/84282504/218234128-e27ee65c-337b-49c0-b886-61f216efca87.png)
+
+
