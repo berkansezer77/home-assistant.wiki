@@ -113,7 +113,7 @@ This menu has 4 chips.
 3 conditional chips and 1 spotify chip.
 
 ### Line 134...
-![image](https://user-images.githubusercontent.com/84282504/218228715-52e0ccb8-b47e-4b59-a776-75e106b6b1b9.png)
+![image](https://user-images.githubusercontent.com/84282504/218231176-85208767-854a-4c28-a03c-56c50b918da5.png)
 First chip is for Lightbar below room cards. It is invisible which means a conditional card is being used. To control the light part I have created an input boolean named "input_boolean.mobile_w_dashboard_lightbar". With this I can open lightbar section below the room cards. 
 
 ![image](https://user-images.githubusercontent.com/84282504/218228722-90fbc6bc-9fc7-436a-bbeb-a9974e60a068.png)
@@ -121,9 +121,7 @@ First chip is for Lightbar below room cards. It is invisible which means a condi
 So when the input_boolean.mobile_w_dashboard_lightbar is clicked the lightbar comes in front as in the 1.st picture. When the button is off it goes away. 
 
 ### Line 153...
-![image](https://user-images.githubusercontent.com/84282504/218230754-8e6490bd-66a3-4a1e-a7dd-ba7b73b899a7.png)
-
-This button disables the info section inside the room card. I have created an input boolean named "input_boolean.mobile_w_dashboard_volume" from Create Helper section in helpers on HA menu. This button disables the section seen in the below picture. 
+![image](https://user-images.githubusercontent.com/84282504/218231202-74c155c8-bc86-4b67-86b6-0440b41eabbe.png)This button disables the info section inside the room card. I have created an input boolean named "input_boolean.mobile_w_dashboard_volume" from Create Helper section in helpers on HA menu. This button disables the section seen in the below picture. 
 
 ![image](https://user-images.githubusercontent.com/84282504/218228999-e9d66244-96a8-4640-9083-683ae14d6446.png)
 
