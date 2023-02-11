@@ -367,4 +367,15 @@ This is the important part. This section has "autoHeight: true" command which le
 
 ![image](https://user-images.githubusercontent.com/84282504/218234128-e27ee65c-337b-49c0-b886-61f216efca87.png)
 
+### Line 244...
+This is the place where first swipe cards starts. The first card contains information about the lights and light power that are turned on in the livingroom. The sofa icon also contains entity id for all living rooms lights. So when I press the icon it simply opens all the lights in the living room. 
 
+![image](https://user-images.githubusercontent.com/84282504/218234303-06f27ed8-17cc-45be-86b2-1e0d87d5d840.png)
+
+I have also added a double tap capability to the icon. When I do that the media player in the living room will start playing Spotify. 
+
+![image](https://user-images.githubusercontent.com/84282504/218234328-de3e0376-280c-4699-888f-43489efafb2c.png)
+
+![2](https://user-images.githubusercontent.com/84282504/218234448-5d19b6a6-4b9b-4ebf-a727-23dca6f06a86.gif)
+
+As you can see when the music starts an animated icon will appear and the media art work will cover the room card. To stop the music just double press the music icon. 
