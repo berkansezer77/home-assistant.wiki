@@ -187,5 +187,135 @@ Now with the help of this automation whenever we press the boolean the other one
 
 ![Backup-–-Home-Assistant](https://user-images.githubusercontent.com/84282504/218232141-95f40bf7-281f-492d-8dd4-50a65f876c53.gif)
 
+### Line 181...
+![image](https://user-images.githubusercontent.com/84282504/218232256-ffe50501-9292-41e5-bc17-3196cad452fb.png) This last spotify button will play the music on the last motion detected rooms media player. To achieve this again we need some elements. First of all create an input boolean named "input_boolean.spotify_play_last_motion_room". 
+
+So here is the automation:
+
+```ruby
+alias: Spotify - Play based on room presence
+description: ""
+trigger:
+  - platform: state
+    entity_id:
+      - input_boolean.spotify_play_last_motion_room
+    to: "on"
+    id: "on"
+condition: []
+action:
+  - choose:
+      - conditions:
+          - condition: and
+            conditions:
+              - condition: trigger
+                id: "on"
+              - condition: state
+                state: Ofis Sensör Motion
+                entity_id: sensor.last_motion
+        sequence:
+          - service: media_player.play_media
+            data:
+              media_content_id: Shuffle and play lounge mix
+              media_content_type: custom
+            target:
+              entity_id:
+                - media_player.office_dot
+      - conditions:
+          - condition: and
+            conditions:
+              - condition: trigger
+                id: "on"
+              - condition: state
+                entity_id: sensor.last_motion
+                state: Salon Sensör motion
+        sequence:
+          - service: scene.turn_on
+            data: {}
+            target:
+              entity_id: scene.anfi_ac
+          - service: media_player.play_media
+            data:
+              media_content_id: Shuffle and play lounge mix
+              media_content_type: custom
+            target:
+              entity_id:
+                - media_player.berkan_s_echo_dot
+      - conditions:
+          - condition: and
+            conditions:
+              - condition: trigger
+                id: "on"
+              - condition: state
+                entity_id: sensor.last_motion
+                state: Mutfak Hareket Sensörü motion
+        sequence:
+          - service: scene.turn_on
+            data: {}
+            target:
+              entity_id: scene.anfi_ac
+          - service: media_player.play_media
+            data:
+              media_content_id: Shuffle and play lounge mix
+              media_content_type: custom
+            target:
+              entity_id: media_player.berkan_s_2nd_echo_dot
+      - conditions:
+          - condition: and
+            conditions:
+              - condition: trigger
+                id: "on"
+              - condition: state
+                entity_id: sensor.last_motion
+                state: Yatak Odası Sensor Motion
+        sequence:
+          - service: scene.turn_on
+            data: {}
+            target:
+              entity_id: scene.anfi_ac
+          - service: media_player.play_media
+            data:
+              media_content_id: Shuffle and play lounge mix
+              media_content_type: custom
+            target:
+              entity_id: media_player.bedroom_echo
+      - conditions:
+          - condition: and
+            conditions:
+              - condition: trigger
+                id: "on"
+              - condition: state
+                entity_id: sensor.last_motion
+                state: Salon Sensör Motion
+        sequence:
+          - service: scene.turn_on
+            data: {}
+            target:
+              entity_id: scene.anfi_ac
+          - service: media_player.play_media
+            data:
+              media_content_id: Shuffle and play lounge mix
+              media_content_type: custom
+            target:
+              entity_id: media_player.fire_tv_192_168_1_86
+      - conditions:
+          - condition: and
+            conditions:
+              - condition: trigger
+                id: "on"
+              - condition: state
+                entity_id: sensor.last_motion
+                state: Banyo Sensor Motion
+        sequence:
+          - service: media_player.play_media
+            data:
+              media_content_id: Shuffle and play lounge mix
+              media_content_type: custom
+            target:
+              entity_id: media_player.bathroom_dot
+    default: []
+mode: single
+
+```
+
 
  
