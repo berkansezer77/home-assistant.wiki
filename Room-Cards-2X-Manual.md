@@ -399,8 +399,7 @@ You can move the icons around by editing "mushroom-shape-avatars" margin-top and
 ### Line 810...
 Okay now we have finished swipe cards section and we now move to the info part. I used two different sections here first one is sensors and the second one is scenes. 
 
-![image](https://user-images.githubusercontent.com/84282504/218265353-65d9015f-2e1c-4280-ab2a-f378c0adbf45.png)
-![image](https://user-images.githubusercontent.com/84282504/218265388-348b213a-a79b-4433-bfce-771b8c83a249.png)
+![image](https://user-images.githubusercontent.com/84282504/218265353-65d9015f-2e1c-4280-ab2a-f378c0adbf45.png)![image](https://user-images.githubusercontent.com/84282504/218265388-348b213a-a79b-4433-bfce-771b8c83a249.png)
 
 
 
