@@ -499,6 +499,11 @@ with yours.So generally if the lights are on and media player is not playing it 
 
 ![3](https://user-images.githubusercontent.com/84282504/218270056-caf179a1-7544-4f06-8e00-85ba8fbe3cb4.gif)
 
+To know the exact name of the media player for Spotify go to developer tools and choose states and select your Spotify Media Player. A list will appear. Scrool Down and look for source. 
+
+![image](https://user-images.githubusercontent.com/84282504/218271104-cd8c5816-468a-4fe8-b5a0-dd961b64c494.png)
+
+
 ### Line 1087...
 
 ```ruby
@@ -507,6 +512,20 @@ with yours.So generally if the lights are on and media player is not playing it 
                 is_state('media_player.spotify_berkan_sezer', 'playing') %}
                   background-image: url( '{{ state_attr( "media_player.spotify_berkan_sezer", "entity_picture" ) }}' );
 ```
-Ok now. We use another state. This time if Spotify is playing on Salon Dot and Spotify itself is playing it will change the background regardless of any circumstance(ex. wont matter if lights are on or off) with Spotify Album art work. Meaning it will change the background with the album cover that is currently playing. 
+Ok now. We use another state. This time if Spotify is playing on Salon Dot(My Alexa Media Player Name) and Spotify itself is playing it will change the background regardless of any circumstance(ex. wont matter if lights are on or off) with Spotify Album art work. Meaning it will change the background with the album cover that is currently playing. 
 
 ![41](https://user-images.githubusercontent.com/84282504/218270768-3f3167f3-1781-4c16-84a3-d85b6b6613ec.gif)
+
+### Line 1097...
+
+```ruby
+                {% elif state_attr('media_player.spotify_berkan_sezer',
+                'source') == 'Everywhere' and
+                is_state('media_player.spotify_berkan_sezer', 'playing') %}
+                  background-image: url( '{{ state_attr( "media_player.spotify_berkan_sezer", "entity_picture" ) }}' );
+```
+Now this line changes the background of the card with Spotify album artwork. But what is the difference from the previous one ? The previous one was only changing the background if only the Spotify source was Salon Dot(my Living Room Media Player name). But Alexa Media Players have a function to play the music all around the house. In my case I have grouped all my media players and have given them the name "Everywhere" group. When I tell my Alexa to play the music on everywhere group it starts to play on every Alexa speaker around the house. So with the above code, if the media player is played on everywhere group the card will show spotify art image. 
+
+![image](https://user-images.githubusercontent.com/84282504/218271304-ced86eeb-aedd-4642-a291-6bf3198d692c.png)
+![image](https://user-images.githubusercontent.com/84282504/218271317-ad395266-9bc3-4ae2-be27-f54af01b8bd7.png)
+
