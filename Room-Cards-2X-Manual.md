@@ -390,6 +390,19 @@ Third Swipe Card is an air conditioner control card. Again because it is a Tuya 
 
 Line 606...
 
+![image](https://user-images.githubusercontent.com/84282504/218264298-eda13c46-9918-4a86-8f4c-e43151bd20dd.png)
+
 Last Swipe Card for activation of the radio channels on Alexa Media Players. 
 
 You can move the icons around by editing "mushroom-shape-avatars" margin-top and margin-left commands. Height and width commands changes the icon size. 
+
+### Line 810...
+Okay now we have finished swipe cards section and we now move to the info part. I used two different sections here first one is sensors and the second one is scenes. 
+
+![image](https://user-images.githubusercontent.com/84282504/218265353-65d9015f-2e1c-4280-ab2a-f378c0adbf45.png)
+![image](https://user-images.githubusercontent.com/84282504/218265388-348b213a-a79b-4433-bfce-771b8c83a249.png)
+
+
+
+
+
