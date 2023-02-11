@@ -580,6 +580,23 @@ There is one major difference here.
 
 On line 1146 I used a changeable icon. Mutfak means Kitchen. There is water heater in the kitchen. Sometimes I accidentally turn off the heater and as a result I was welcomed with cold water when I intend to take a shower. So to prevent this I wanted to see the heater icon in the card too and used above code. Group mutfak is Kitchen lights, termosifon dugme is Water heater(on and off only) and termosifon dugme is heaters working situation(whether if the heater is boiling the water or not at that moment). 
 
+```ruby
+                            card_mod:
+                              style: |
+                                ha-card { 
+                                  --icon-size: 88px;
+                                  background: none;
+                                  background-size: 55px 40px;
+                                  {% if is_state('group.mutfak', 'on') or is_state('switch.termosifon_socket', 'on')  %}
+                                  {% else %}
+                                    filter: grayscale(100%);
+                                  {% endif %}      
+                                }  
+
+```
+This line_("or is_state('switch.termosifon_socket', 'on')")_ helps the heater icon remain colored even when the lights are off. So with the help of line 1145 and line 1181 I can see my devices status within the card.
+
+
 So when the heater is on and the lights are off and not boiling the water, it will display as this: 
 
 ![image](https://user-images.githubusercontent.com/84282504/218276347-99a8a671-9646-434c-aa36-c28cbb330693.png)
