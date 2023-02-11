@@ -121,14 +121,30 @@ First chip is for Lightbar below room cards. It is invisible which means a condi
 So when the input_boolean.mobile_w_dashboard_lightbar is clicked the lightbar comes in front as in the 1.st picture. When the button is off it goes away. 
 
 ### Line 153...
-This button disables the info section inside the room card. I have created an input boolean named "input_boolean.mobile_w_dashboard_volume" from Create Helper section in helpers on HA menu. This button disables the section seen in the above picture. 
+![image](https://user-images.githubusercontent.com/84282504/218230754-8e6490bd-66a3-4a1e-a7dd-ba7b73b899a7.png)
+
+This button disables the info section inside the room card. I have created an input boolean named "input_boolean.mobile_w_dashboard_volume" from Create Helper section in helpers on HA menu. This button disables the section seen in the below picture. 
 
 ![image](https://user-images.githubusercontent.com/84282504/218228999-e9d66244-96a8-4640-9083-683ae14d6446.png)
 
-When it is off the card size shotens. 
+When it is off the card size shortens. 
 
 ![image](https://user-images.githubusercontent.com/84282504/218229030-30b9cf9f-5a0c-4490-828e-b1f47a951698.png)
 
+This section also holds "Scene cards" so when it is off you want be able to see them as well. 
+
+![image](https://user-images.githubusercontent.com/84282504/218229765-f59a6e38-0850-4ef2-b5a8-8f065c0897bf.png)
+
+The lightbar can only control smart bulbs. So you might notice that not all of my rooms have smart bulbs. These rooms only have switches so lightbar won't show up on them.
+
+![image](https://user-images.githubusercontent.com/84282504/218230365-108587fb-5268-4252-999b-39cba76d2f0d.png)
+
+![image](https://user-images.githubusercontent.com/84282504/218230616-d838cfcf-fc9d-4ec0-b5bb-194c36a8deb7.png)
+
+
+### Line 167...
+
+This button shows the volume control. 
 
 
 
