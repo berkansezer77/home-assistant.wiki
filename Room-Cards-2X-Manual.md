@@ -379,3 +379,17 @@ I have also added a double tap capability to the icon. When I do that the media 
 ![2](https://user-images.githubusercontent.com/84282504/218234448-5d19b6a6-4b9b-4ebf-a727-23dca6f06a86.gif)
 
 As you can see when the music starts an animated icon will appear and the media art work will cover the room card. To stop the music just double press the music icon. 
+
+### Line 299...
+
+Second swipe card. Remote controls can be found here. In my setup my projector, volume, hdmi and amplifier can be controlled from here. Because I use a Tuya Ir Remote, it is actually not being supported by Home Assistance but only scene control can be activated. So with this limitation I had to to use tap and double tap actions (Lıne 361 and 367) together to turn on and off the device. 
+
+### Line 522...
+
+Third Swipe Card is an air conditioner control card. Again because it is a Tuya based controller only "On" and "Off" commands are available which I achieve through tap controls. 
+
+Line 606...
+
+Last Swipe Card for activation of the radio channels on Alexa Media Players. 
+
+You can move the icons around by editing "mushroom-shape-avatars" margin-top and margin-left commands. Height and width commands changes the icon size. 
