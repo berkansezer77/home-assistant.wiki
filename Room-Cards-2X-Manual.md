@@ -491,4 +491,10 @@ Okay we have couple of commands here which changes the inline view of our living
                   background-blend-mode: overlay;
                   position: relative;
 ```
-This one is a simple command. It says if the living room lights are on(group.salon 'on') and media player in the living room (media_player.berkan_s_echo_dot) is on any status rather then playing(generally means not playing) use background browsermode5.png(my living room picture) on 
+This one is a simple command. It says if the living room lights are on(group.salon 'on') and media player in the living room (media_player.berkan_s_echo_dot) is on any status rather then playing(generally means not playing) use background browsermode5.png(my living room picture) You can change this with your own picture. Just replace this line
+
+`/local/room-cards/browsermode5.png'` 
+
+with yours.So generally if the lights are on and media player is not playing it will show my livingroom picture. 
+
+ ![Backup-–-Home-Assistant](https://user-images.githubusercontent.com/84282504/218270028-ddf0021f-db0c-4c42-85f5-315e0505e820.gif)
