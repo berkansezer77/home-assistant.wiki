@@ -627,9 +627,22 @@ This line contains a new media player card. It is based on mushroom media-player
 
 ### Line 2090...
 
-This is where Bedroom card starts. Bedroom card has one climate card inside for bedroom aircondition. The card is expandable. On line 2181 there is a double tap action to toggle an input boolean named _"input_boolean.kaira_expand"_ I used a conditonal card on Line 2235 for the climate control. The climate control will only show when "input_boolean.kaira_expand" is on "On" status. so if you double click the icon the menu will expand within the card. 
-
-
+This is where Bedroom card starts. Bedroom card has one climate card inside for bedroom aircondition. The card is expandable. On line 2181 there is a double tap action to toggle an input boolean named _"input_boolean.kaira_expand"_ I used a conditonal card on Line 2235 for the climate control. The climate control will only show when "input_boolean.kaira_expand" is on "On" status. so if you double click the air conditioner icon the menu will expand within the card. Also single click as written on line 2179 will also turn on the air conditioner. 
 
 ![6](https://user-images.githubusercontent.com/84282504/218278027-15f2dfd4-de9b-4623-b152-50fb23844aa9.gif)
 
+### Line 2501...
+
+Where Antre card starts.
+
+### Line 2757...
+
+Where Banyo card start.
+
+### Line 2965...
+
+Where Giysi card start
+
+### Line 3108...
+
+Where Koridor card start.
