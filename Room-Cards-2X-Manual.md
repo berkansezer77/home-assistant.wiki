@@ -610,10 +610,19 @@ When the lights are on or off and the boiling water resumes , it will display as
 ![image](https://user-images.githubusercontent.com/84282504/218276604-9c3fce1b-eec4-42dc-8535-229e0ff9f16a.png) 
 ![image](https://user-images.githubusercontent.com/84282504/218276627-8c6cd14a-0f2b-4711-9055-d655c64f22d7.png)
 
+### Line 1120...
+
+This is the place for my heater in the kitchen. I can turn it off and on with a simple click to the icon. Due to its status the icons will change too.
+
+### Line 1486...
+
+This is where ofis room card starts. 
+
+### Line 1554...
+
+This line contains a new media player card. It is based on mushroom media-player-card. Completly transparent card and displays music art work. Media controls such as rewind, forward, stop, play and volume controls exist here.  
 
 
-
-
-
+![5](https://user-images.githubusercontent.com/84282504/218277432-312e61e2-cfe0-4694-b43a-9704ffca4f69.gif)
 
 
