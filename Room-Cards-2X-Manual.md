@@ -185,7 +185,7 @@ mode: single
 ```
 Now with the help of this automation whenever we press the boolean the other one turns off. Lets suppose we clicked the lightbar then the automation closes the volumebar. To close the lightbar again just press the lightbar chip once more. 
 
-[Backup-–-Home-Assistant.webm](https://user-images.githubusercontent.com/84282504/218232056-e574c52e-027c-44cf-af7f-fb278e38f23a.webm)
+![Backup-–-Home-Assistant](https://user-images.githubusercontent.com/84282504/218232141-95f40bf7-281f-492d-8dd4-50a65f876c53.gif)
 
 
  
