@@ -495,6 +495,18 @@ This one is a simple command. It says if the living room lights are on(group.sal
 
 `/local/room-cards/browsermode5.png'` 
 
-with yours.So generally if the lights are on and media player is not playing it will show my livingroom picture. 
+with yours.So generally if the lights are on and media player is not playing it will show my livingroom picture. This code will center the image. 
 
 ![3](https://user-images.githubusercontent.com/84282504/218270056-caf179a1-7544-4f06-8e00-85ba8fbe3cb4.gif)
+
+### Line 1087...
+
+```ruby
+                {% elif state_attr('media_player.spotify_berkan_sezer',
+                'source') == 'Salon Dot' and
+                is_state('media_player.spotify_berkan_sezer', 'playing') %}
+                  background-image: url( '{{ state_attr( "media_player.spotify_berkan_sezer", "entity_picture" ) }}' );
+```
+Ok now. We use another state. This time if Spotify is playing on Salon Dot and Spotify itself is playing it will change the background regardless of any circumstance(ex. wont matter if lights are on or off) with Spotify Album art work. Meaning it will change the background with the album cover that is currently playing. 
+
+![41](https://user-images.githubusercontent.com/84282504/218270768-3f3167f3-1781-4c16-84a3-d85b6b6613ec.gif)
