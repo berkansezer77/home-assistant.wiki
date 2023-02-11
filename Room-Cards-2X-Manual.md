@@ -116,6 +116,8 @@ This menu has 4 chips.
 First chip is for Lightbar below room cards. It is invisible which means a conditional card is being used. To control the light part I have created an input boolean named "input_boolean.mobile_w_dashboard_lightbar". With this I can open lightbar section below the room cards. 
 
 ![image](https://user-images.githubusercontent.com/84282504/218228384-b1167c06-7a8e-4a32-b7e8-75e69ff7c027.png)
+![image](https://user-images.githubusercontent.com/84282504/218228676-165d8343-68c2-4836-83be-441d8b1b96ff.png)
+
 
 
 
