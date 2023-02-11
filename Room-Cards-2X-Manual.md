@@ -1,3 +1,5 @@
+<a href="https://www.buymeacoffee.com/berkansezer" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
+
 Okay let's start from the topbar. 
 
 It has 2 sections.
@@ -646,3 +648,58 @@ Where Giysi card start
 ### Line 3108...
 
 Where Koridor card start.
+
+Last info: 
+
+How do I understand if air condition or water heater is active ? 
+
+Well I am using a smart plug. When any of the device starts lets say water heater boils the water, it starts to consume a certain amount of electricty. Because my plugs have energy metering I can understand that heater is boiling water. Well again I used an automation and an input boolean here. 
+
+The name of the boolean is : 
+input_boolean.termosifon_dugme
+
+and the automation is : 
+
+```ruby
+alias: Boolean - Termosifon
+description: ""
+trigger:
+  - platform: numeric_state
+    entity_id: sensor.termosifon_priz_energy
+    id: "on"
+    above: "100"
+  - platform: numeric_state
+    entity_id: sensor.termosifon_priz_energy
+    id: "off"
+    below: "100"
+condition: []
+action:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: "on"
+        sequence:
+          - service: input_boolean.turn_on
+            data: {}
+            target:
+              entity_id: input_boolean.termosifon_dugme
+      - conditions:
+          - condition: trigger
+            id: "off"
+        sequence:
+          - service: input_boolean.turn_off
+            data: {}
+            target:
+              entity_id: input_boolean.termosifon_dugme
+    default: []
+mode: single
+
+```
+
+So when the smart plug state is above 100w then the boolean will turn on meaning the device is active. 
+
+Well hope this helps. I tried to explain every detail of the code ı have written here. 
+
+Have a nice day. 
+
+<a href="https://www.buymeacoffee.com/berkansezer" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
