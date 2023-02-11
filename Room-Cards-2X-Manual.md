@@ -190,7 +190,9 @@ Now with the help of this automation whenever we press the boolean the other one
 ### Line 181...
 ![image](https://user-images.githubusercontent.com/84282504/218232256-ffe50501-9292-41e5-bc17-3196cad452fb.png) This last spotify button will play the music on the last motion detected rooms media player. To achieve this again we need some elements. First of all create an input boolean named "input_boolean.spotify_play_last_motion_room". 
 
-So here is the automation:
+First step:
+
+Create an automation: 
 
 ```ruby
 alias: Spotify - Play based on room presence
@@ -316,6 +318,34 @@ action:
 mode: single
 
 ```
+This automation simply gives a command to the appropriate Alexa Media Player to play Lounge Mix album. When the boolean "input_boolean.spotify_play_last_motion_room" is turned on the music will start on the last motion detected room. 
 
+Okay but what about the part for the last movement detected room ? 
+
+Second Step: 
+
+Create a motion sensor group in helpers section. You can include all your motion sensors. In my example newly created group have a name "binary_sensor.hue_motion_sensor". Now enter the below code to your sensor yaml. Remember to change the sensor group name if you named it differently .
+
+![image](https://user-images.githubusercontent.com/84282504/218233288-6a54e602-e5ad-4ba5-a007-de7f3d57d986.png)
+
+
+```ruby
+- platform: template
+  sensors:
+    last_motion:
+      friendly_name: 'Last Motion'
+      value_template: >    
+        {% set t = expand('binary_sensor.hue_motion_sensor') | map(attribute='last_changed') | max %}
+        {% set s = (expand('binary_sensor.hue_motion_sensor') | selectattr('last_changed', 'eq', t) | list)[0] %}
+        {% if( s | selectattr('state', 'eq', 'on') ) -%}
+        {{s.name}}
+        {%- endif %}
+```
+
+After restart you should have a new sensor called "sensor.last_motion" and it will show the last movement detected room. 
+
+![image](https://user-images.githubusercontent.com/84282504/218233387-be855740-2f53-4600-955c-82b30c7527a4.png)
+
+Now with the newly sensor created and the automation. The spotify button now should play the music on the last movement detected room. 
 
  
