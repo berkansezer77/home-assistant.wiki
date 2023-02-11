@@ -580,16 +580,23 @@ There is one major difference here.
 
 On line 1146 I used a changeable icon. Mutfak means Kitchen. There is water heater in the kitchen. Sometimes I accidentally turn off the heater and as a result I was welcomed with cold water when I intend to take a shower. So to prevent this I wanted to see the heater icon in the card too and used above code. Group mutfak is Kitchen lights, termosifon dugme is Water heater(on and off only) and termosifon dugme is heaters working situation(whether if the heater is boiling the water or not at that moment). 
 
-So when the lights are off and the heater boils the water it will display as this. 
+So when the heater is on and the lights are off and not boiling the water, it will display as this: 
 
-![image](https://user-images.githubusercontent.com/84282504/218274003-ac216a00-644a-4b33-a14d-58e77275be63.png)
+![image](https://user-images.githubusercontent.com/84282504/218276347-99a8a671-9646-434c-aa36-c28cbb330693.png)
 
-When the lights are off and heater is on but not boiling water it will display as 👍 
-![image](https://user-images.githubusercontent.com/84282504/218274026-9bb0f5a1-7768-49bc-80ca-ccbd29b65b6e.png)
+When the lights and the heater is on but not boiling the water, it will display as : 
 
-And when light are on and the heater is on but not the boiler. Then: 
+![image](https://user-images.githubusercontent.com/84282504/218276393-b2653273-39d1-46a0-9adc-f9cc36ae82bf.png)
 
-![image](https://user-images.githubusercontent.com/84282504/218274070-bd69457d-289f-499a-b170-ea68bf6976e2.png)
+When the lights are on or off and the boiling water resumes , it will display as: 
+
+![image](https://user-images.githubusercontent.com/84282504/218276604-9c3fce1b-eec4-42dc-8535-229e0ff9f16a.png) 
+![image](https://user-images.githubusercontent.com/84282504/218276627-8c6cd14a-0f2b-4711-9055-d655c64f22d7.png)
+
+
+
+
+
 
 
 
