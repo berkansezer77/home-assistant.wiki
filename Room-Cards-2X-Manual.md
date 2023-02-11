@@ -527,5 +527,5 @@ Ok now. We use another state. This time if Spotify is playing on Salon Dot(My Al
 Now this line changes the background of the card with Spotify album artwork. But what is the difference from the previous one ? The previous one was only changing the background if only the Spotify source was Salon Dot(my Living Room Media Player name). But Alexa Media Players have a function to play the music all around the house. In my case I have grouped all my media players and have given them the name "Everywhere" group. When I tell my Alexa to play the music on everywhere group it starts to play on every Alexa speaker around the house. So with the above code, if the media player is played on everywhere group the card will show spotify art image. 
 
 ![image](https://user-images.githubusercontent.com/84282504/218271304-ced86eeb-aedd-4642-a291-6bf3198d692c.png)
-![image](https://user-images.githubusercontent.com/84282504/218271317-ad395266-9bc3-4ae2-be27-f54af01b8bd7.png)
+<img src="https://user-images.githubusercontent.com/84282504/218271317-ad395266-9bc3-4ae2-be27-f54af01b8bd7.png" width="250">
 
