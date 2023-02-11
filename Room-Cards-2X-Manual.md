@@ -42,3 +42,47 @@ As you can see I have 2 separate devices besides my lights and switches which is
         count }}   
 ```
 
+To group lights and switches just use the ui. Go to automations>helpers and press +Create Helper. Select Group and then light group. Choose your lights which are connected to Home Assistant. After that your new group sensor will be created. Mine is "light.all_house_lights" in this example. Do the same process for switches. 
+
+Okay if you are good to go just copy above code and paste it to your configuration.yaml (or sensor.yaml if you have a separated). Restart Home Assistant and after everything is back you should have a new sensor named sensor.ev_genel_cihazlar(that is the name I have given. If you want something different name it yourself). This sensor will give you the number of total devices that are at "ON" status all over your house. 
+
+![image](https://user-images.githubusercontent.com/84282504/218226304-52a2e750-1514-42c5-a279-e49f7ef15d22.png)
+
+Second one(Line 74) is the house total temperature. 
+
+![image](https://user-images.githubusercontent.com/84282504/218226355-591d39fe-a2cf-4413-97d6-d7baf3d3f46f.png)
+
+To get this we need to put create a sensor using our temperature sensors around the house. We need the total number. In my example I have 7 sensors all around my house. So I wrote a simple code to get the total house temperature which is: 
+
+```ruby
+- platform: template
+  sensors:
+    genel_sicaklik:
+      value_template: >-
+        {% set livingroom = states('sensor.hue_motion_temp_salon') | float %}
+        {% set kitchen = states('sensor.hue_motion_temp_mutfak') | float %}
+        {% set bedroom = states('sensor.hue_motion_temp_yatak_odasi') | float %}
+        {% set office = states('sensor.hue_motion_temp_ofis') | float %}
+        {% set dressingroom = states('sensor.hue_motion_temp_soyunma_odasi') | float %}
+        {% set bathroom = states('sensor.hue_motion_temp_banyo') | float %}
+        {% set antre = states('sensor.hue_motion_antre') | float %}        
+        {{ ((livingroom + kitchen + bedroom + office + dressingroom + bathroom + antre) / 7) | round(1, default=0) }}
+```
+As you can see 7 of my room temperatures have been listed and at the last row it was divided by 7 to get the average number. This code returns a fractional number such as 22.7. If you want this as flat you can use below formula. 
+
+```ruby
+- platform: template
+  sensors:
+    genel_sicaklik:
+      value_template: >-
+        {% set livingroom = states('sensor.hue_motion_temp_salon') | float(0) %}
+        {% set kitchen = states('sensor.hue_motion_temp_mutfak') | float(0) %}
+        {% set bedroom = states('sensor.hue_motion_temp_yatak_odasi') | float(0) %}
+        {% set office = states('sensor.hue_motion_temp_ofis') | float(0) %}
+        {% set dressingroom = states('sensor.hue_motion_temp_soyunma_odasi') | float(0) %}
+        {% set bathroom = states('sensor.hue_motion_temp_banyo') | float(0) %}
+        {% set antre = states('sensor.hue_motion_antre') | float(0) %}        
+        {{ ((livingroom + kitchen + bedroom + office + dressingroom + bathroom + antre) / 7) | round(0, default=0) }}
+```
+This should give you a flat outcome such as 22 degrees. 
+
