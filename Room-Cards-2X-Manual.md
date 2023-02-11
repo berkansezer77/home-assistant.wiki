@@ -100,10 +100,23 @@ Ok the last info here is for the lux value. The code that is to be written to co
         {% set dressingroom = states('sensor.hue_motion_sensor_1_illuminance') | float %}
         {{ ((livingroom + kitchen + bedroom + office + dressingroom) / 5) | round(1, default=0) }} 
 ```
-If you notices in the code althought I have 7 rooms with lux sensor in my house the outcome in the code is being divided into 5. This is because 2 of my sensors are located in rooms where there is not much light in any time of the day such as my bathroom. In short the bathroom don't have a windows and is always dark. So I eliminated them.
+If you noticed, although I have 7 rooms with lux sensors in my house, the outcome in the code is being divided into 5. This is because 2 of my sensors are located in rooms where there is not much light in any time of the day, such as my bathroom. In short the bathroom don't have a window and is always dark. So I am only focused on the parts where there is sufficient amount of light during the daytime. 
+
+### Line 130...
 
 So the first section has beee completed. If we swipe to the other side a new menu comes in front. 
 
 ![image](https://user-images.githubusercontent.com/84282504/218227672-feea39b9-c456-485e-a461-e54fd04c7eff.png)
+
+This menu has 4 chips. 
+
+3 conditional chips and 1 spotify chip.
+
+### Line 134...
+First chip is for Lightbar below room cards. It is invisible which means a conditional card is being used. To control the light part I have created an input boolean named "input_boolean.mobile_w_dashboard_lightbar". With this I can open lightbar section below the room cards. 
+
+![image](https://user-images.githubusercontent.com/84282504/218228384-b1167c06-7a8e-4a32-b7e8-75e69ff7c027.png)
+
+
 
  
