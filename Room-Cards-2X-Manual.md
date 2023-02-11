@@ -113,8 +113,7 @@ This menu has 4 chips.
 3 conditional chips and 1 spotify chip.
 
 ### Line 134...
-![image](https://user-images.githubusercontent.com/84282504/218231176-85208767-854a-4c28-a03c-56c50b918da5.png)
-First chip is for Lightbar below room cards. It is invisible which means a conditional card is being used. To control the light part I have created an input boolean named "input_boolean.mobile_w_dashboard_lightbar". With this I can open lightbar section below the room cards. 
+![image](https://user-images.githubusercontent.com/84282504/218231249-9e2b596b-cfee-40d3-9f54-9d35122dcf24.png)First chip is for Lightbar below room cards. It is invisible which means a conditional card is being used. To control the light part I have created an input boolean named "input_boolean.mobile_w_dashboard_lightbar". With this I can open lightbar section below the room cards. 
 
 ![image](https://user-images.githubusercontent.com/84282504/218228722-90fbc6bc-9fc7-436a-bbeb-a9974e60a068.png)
 
