@@ -86,3 +86,24 @@ As you can see 7 of my room temperatures have been listed and at the last row it
 ```
 This should give you a flat outcome such as 22 degrees. 
 
+Ok the last info here is for the lux value. The code that is to be written to configuration.yaml or sensor yaml is : 
+
+```ruby
+- platform: template
+  sensors:
+    genel_lux:
+      value_template: >-
+        {% set livingroom = states('sensor.hue_motion_sensor_3_light_level_2') | float %}
+        {% set kitchen = states('sensor.hue_motion_sensor_2_light_level') | float %}
+        {% set bedroom = states('sensor.light_level_2') | float %}
+        {% set office = states('sensor.hue_motion_sensor_3_light_level_3') | float %}
+        {% set dressingroom = states('sensor.hue_motion_sensor_1_illuminance') | float %}
+        {{ ((livingroom + kitchen + bedroom + office + dressingroom) / 5) | round(1, default=0) }} 
+```
+If you notices in the code althought I have 7 rooms with lux sensor in my house the outcome in the code is being divided into 5. This is because 2 of my sensors are located in rooms where there is not much light in any time of the day such as my bathroom. In short the bathroom don't have a windows and is always dark. So I eliminated them.
+
+So the first section has beee completed. If we swipe to the other side a new menu comes in front. 
+
+![image](https://user-images.githubusercontent.com/84282504/218227672-feea39b9-c456-485e-a461-e54fd04c7eff.png)
+
+ 
