@@ -12,13 +12,8 @@ I used swipe cards in this section. First section contains information for house
 
 The first one is total devices that are at "On" status. To get the total number for the whole house we need to create a sensor for that. 
 
-`
-- platform: template
-  sensors:
-    ev_genel_cihazlar:
-      value_template: >-
-        {% set lights = ['light.all_house_lights',],
-        ['switch.all_house_switches',],['switch.termosifon_plug',],['input_boolean.bedroom_klima',]
-        %} {{ expand(lights) | selectattr('state','eq','on') | list |
-        count }}   
-`
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
