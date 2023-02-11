@@ -113,9 +113,9 @@ This menu has 4 chips.
 3 conditional chips and 1 spotify chip.
 
 ### Line 134...
+![image](https://user-images.githubusercontent.com/84282504/218228715-52e0ccb8-b47e-4b59-a776-75e106b6b1b9.png)
 First chip is for Lightbar below room cards. It is invisible which means a conditional card is being used. To control the light part I have created an input boolean named "input_boolean.mobile_w_dashboard_lightbar". With this I can open lightbar section below the room cards. 
 
-![image](https://user-images.githubusercontent.com/84282504/218228715-52e0ccb8-b47e-4b59-a776-75e106b6b1b9.png)
 ![image](https://user-images.githubusercontent.com/84282504/218228722-90fbc6bc-9fc7-436a-bbeb-a9974e60a068.png)
 
 So when the input_boolean.mobile_w_dashboard_lightbar is clicked the lightbar comes in front as in the 1.st picture. When the button is off it goes away. 
@@ -139,11 +139,8 @@ The lightbar can only control smart bulbs. So you might notice that not all of m
 
 ![image](https://user-images.githubusercontent.com/84282504/218230365-108587fb-5268-4252-999b-39cba76d2f0d.png)
 
-![image](https://user-images.githubusercontent.com/84282504/218230616-d838cfcf-fc9d-4ec0-b5bb-194c36a8deb7.png)
-
-
 ### Line 167...
-
+![image](https://user-images.githubusercontent.com/84282504/218230616-d838cfcf-fc9d-4ec0-b5bb-194c36a8deb7.png)
 This button shows the volume control. 
 
 
