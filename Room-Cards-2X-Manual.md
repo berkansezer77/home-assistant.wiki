@@ -529,3 +529,26 @@ Now this line changes the background of the card with Spotify album artwork. But
 ![image](https://user-images.githubusercontent.com/84282504/218271304-ced86eeb-aedd-4642-a291-6bf3198d692c.png)
 <img src="https://user-images.githubusercontent.com/84282504/218271317-ad395266-9bc3-4ae2-be27-f54af01b8bd7.png" width="250">
 
+### Line 1107...
+
+```ruby
+                {% elif states('sensor.hue_motion_temp_salon')|float < 21 and
+                is_state('group.salon', 'off') %}
+                  background:  url( '/local/room-cards/coldanimation.gif' ) no-repeat center 0px;
+```
+
+Okay Now a simple template. "sensor.hue_motion_temp_salon" is the entity name of my living rooms temperature sensor. This little template just says "If the living room temperature is under 21(float <21) and the living room lights are off change the background with an animation. 
+
+![WhatsApp Görsel 2023-02-11 saat 20 45 29](https://user-images.githubusercontent.com/84282504/218272991-7ca43f24-f2fb-4b9f-8841-52c07481ff2a.jpg)
+
+```ruby
+                {% else %}
+                  background: rgba(var(--rgb-primary-text-color), 0.035);
+                {% endif %} height: auto;}
+```
+### Line 1116...
+
+If none of these circumstances above apply(% else %) just use a simple background semi transparent color. 
+
+So thanks for reading up to here. I have explained nearly everything for the first cards. The other cards are nearly the same with some minor differences. From now on I am only going to explain those differences but again the card structure explained here applies to all other cards. 
+
