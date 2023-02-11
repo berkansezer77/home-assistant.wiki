@@ -401,7 +401,94 @@ Okay now we have finished swipe cards section and we now move to the info part. 
 
 ![image](https://user-images.githubusercontent.com/84282504/218265353-65d9015f-2e1c-4280-ab2a-f378c0adbf45.png)![image](https://user-images.githubusercontent.com/84282504/218265388-348b213a-a79b-4433-bfce-771b8c83a249.png)
 
+You can swipe to the left to access scenes section easily. 
 
+### Line 828...
 
+As you can see I used conditional cards in this section. This means things like motion movements will only be visible when motion happens. 
 
+### Line 854...
 
+Ok now this is where I track if Netflix is on. This is an Android TV integration and to track usage I need some templates again. I created a virtual switch here for tracking netflix named "switch.netflix_on_menu". Just copy and paste below code to your configuration.yaml. Although I have a seperate sensor.yaml this time I wrote this to configuration.yaml. 
+
+```ruby
+switch:
+  - platform: template
+    switches:
+      netflix_on_menu:
+        value_template: "{{ is_state_attr('media_player.fire_tv_192_168_1_86', 'app_id', 'com.netflix.ninja') }}"
+        turn_on:
+          service: switch.turn_on
+          target:
+            entity_id: switch.target
+        turn_off:
+          service: switch.turn_off
+          target:
+            entity_id: switch.target
+```
+Okay this template is quite simple. "media_player.fire_tv_192_168_1_86" is my Android Tv entity. So the formula simply says turn on the switch when "192.168.1.86"(Android TV) is "On" and app_id is "com.netflix.ninja"(Netflix ID). Okay so how do we find the app id? Simple. Turn on your Android TV and launch the application (ex.Netflix). Now go to the developers tool. Go to States. Select your android TV. A menu will open. Scroll down and you will see app_id. 
+
+![image](https://user-images.githubusercontent.com/84282504/218266066-cf39a35c-075d-4ab5-b00c-a1876078cab7.png)
+
+As you can see in the picture it is "com.netflix.ninja" for Netflix. 
+
+Okay after restart you will see a new switch named "switch.netflix_on_menu". This switch is turned on when we launch Netflix.
+
+One quick tip. The icon appears even if you are not playing anything and are only in the netflix menu. If you only want the logo to appear when a movie or TV show is playing, you can use the template below.
+
+```ruby
+switch:
+  - platform: template
+    switches:
+      netflix_usage:
+        value_template: "{{ is_state('media_player.fire_tv_192_168_1_86', 'playing') and is_state_attr('media_player.fire_tv_192_168_1_86', 'app_id', 'com.netflix.ninja') }}"
+        turn_on:
+          service: switch.turn_on
+          target:
+            entity_id: switch.target
+        turn_off:
+          service: switch.turn_off
+          target:
+            entity_id: switch.target
+```
+Okay so I am tracking tivimate, Amazon prime and youtube on this section. You now know how to do that. 
+
+### Line 870...
+
+I have added my media player(Alexa Echo dot) here. When it plays something green music icon will rotate in the screen. The rotation is possible with the code on Line 890. I have also added two tap functions to this. 
+
+Line 877.... With a single tap to the green music icon, the media player will move to the next track. 
+Line 883... With a double tap to the green music icon, the media player will stop the music. 
+
+### Line 954...
+
+Second line, Scene section are starting from here.
+
+![image](https://user-images.githubusercontent.com/84282504/218266719-02dfb0cf-31ba-4686-a67c-3a646507a1aa.png)
+
+### Line 1023...
+ Lightcard is here. This card is for the livingroom so I need to control all living room lights. To do that just group your kivingroom lights. In my example it is "light.salon". This group controls all my 15 smart bulbs ib my living room so with the slider I can control their brightness. If you want you can also enter color control as well. 
+
+### Line 1053...
+Media Player's volume control is here. 
+
+Line 1075...
+
+We have opened a vertical stack in line 223 and now this is the end part of this verticak stack which means our first room card. 
+
+### Line 1077...
+
+Okay we have couple of commands here which changes the inline view of our living room(Salon in my example) card. Lets start explaining from the first one. 
+
+```ruby
+                {% if is_state('group.salon', 'on') and not
+                is_state('media_player.berkan_s_echo_dot', 'playing')  %}
+                  background:  url( '/local/room-cards/browsermode5.png' ) no-repeat center 0px;
+                  background-position: center;
+                  background-repeat: no-repeat;
+                  background-size: cover;
+                  background-color: rgba(var(--rgb-card-background-color), 0.7);
+                  background-blend-mode: overlay;
+                  position: relative;
+```
+This one is a simple command. It says if the living room lights are on(group.salon 'on') and media player in the living room (media_player.berkan_s_echo_dot) is on any status rather then playing(generally means not playing) use background browsermode5.png(my living room picture) on 
