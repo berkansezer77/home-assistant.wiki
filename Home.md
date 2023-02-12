@@ -7,7 +7,12 @@ Welcome to my Home Assistant Custom Setup Page.
 
 On this page, you can find the links of the different Home Assistant pages that I have coded. On these pages you can find not only the necessary codes, but also all the extra software. Everything from necessary special codes to media download links is available. In summary, you can get everything you need here.
 
+# Room Cards for Home Assistant
 
+![1_resized](https://user-images.githubusercontent.com/84282504/218118563-09956d9b-b39f-478a-b1e8-eb7bd1759f14.gif)
+<img src="https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png" width="250">
+
+https://github.com/berkansezer77/home-assistant/wiki/Room-Cards-for-Home-Assistant
 ## Home Assistant Custom Animated Weather Page
 
 ![cloudy](https://user-images.githubusercontent.com/84282504/203037600-5a820acb-6089-479d-adb7-8259b1cbe369.gif)
