@@ -16,10 +16,9 @@ On this page, you can find the links of the different Home Assistant pages that 
 <img src="https://user-images.githubusercontent.com/84282504/223102732-c3e5824b-918a-4676-a79f-31976ed0bbdd.png" width="650">
 
 https://github.com/berkansezer77/home-assistant/wiki/Modified-Mushroom-Climate-Card
-
-# # Room Cards for Home Assistant
 ***
 
+# # Room Cards for Home Assistant
 
 ![1_resized](https://user-images.githubusercontent.com/84282504/218118563-09956d9b-b39f-478a-b1e8-eb7bd1759f14.gif)
 <img src="https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png" width="250">
@@ -30,12 +29,13 @@ https://github.com/berkansezer77/home-assistant/wiki/Room-Cards-for-Home-Assista
 ![cloudy](https://user-images.githubusercontent.com/84282504/203037600-5a820acb-6089-479d-adb7-8259b1cbe369.gif)
 
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Custom-Animated-Weather-Page
+***
 
 # ## Home Assistant custom Spotify Page with Music Follow
-***https://github.com/berkansezer77/home-assistant/wiki/_new
 
+https://github.com/berkansezer77/home-assistant/wiki/_new
 
-# ![image](https://user-images.githubusercontent.com/84282504/201356400-3db02104-66ea-437d-a2ca-0893cd4ec706.png)
+<img src="https://user-images.githubusercontent.com/84282504/201356400-3db02104-66ea-437d-a2ca-0893cd4ec706.png" width="350">
 
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-custom-Spotify-Page-with-Music-Follow
 
@@ -45,6 +45,7 @@ https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-custom-Spoti
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Spotify-Button
 
 <img src="https://user-images.githubusercontent.com/84282504/204285116-301f9fa1-5ff8-4da6-ad1d-0521cd343b2e.png" width="350">
+***
 
 # ## Home Assistant Custom Football Page
 
