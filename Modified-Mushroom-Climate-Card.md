@@ -28,9 +28,9 @@ _**If you like you can support my work.**_
 
 ## Before we start, we need some third party tools from Hacs:
 
-Mushroom cards: https://github.com/piitaya/lovelace-mushroom
-Swipe card: https://github.com/bramkragten/swipe-card
-Vertical Stack in Card: https://github.com/ofekashery/vertical-stack-in-card
+- Mushroom cards: https://github.com/piitaya/lovelace-mushroom
+- Swipe card: https://github.com/bramkragten/swipe-card
+- Vertical Stack in Card: https://github.com/ofekashery/vertical-stack-in-card
 
 ## Code: 
 
