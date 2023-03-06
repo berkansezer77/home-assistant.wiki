@@ -7,7 +7,7 @@ Welcome to my Home Assistant Custom Setup Page.
 
 On this page, you can find the links of the different Home Assistant pages that I have coded. On these pages you can find not only the necessary codes, but also all the extra software. Everything from necessary special codes to media download links is available. In summary, you can get everything you need here.
 
-# Modified Mushroom Climate Card
+# # Modified Mushroom Climate Card
 
 ![2](https://user-images.githubusercontent.com/84282504/223102703-0c6a7240-a414-4622-a582-a2991364e85b.gif)
 
@@ -16,7 +16,7 @@ On this page, you can find the links of the different Home Assistant pages that 
 
 https://github.com/berkansezer77/home-assistant/wiki/Modified-Mushroom-Climate-Card
 
-# Room Cards for Home Assistant
+# # Room Cards for Home Assistant
 
 ![1_resized](https://user-images.githubusercontent.com/84282504/218118563-09956d9b-b39f-478a-b1e8-eb7bd1759f14.gif)
 <img src="https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png" width="250">
@@ -28,19 +28,19 @@ https://github.com/berkansezer77/home-assistant/wiki/Room-Cards-for-Home-Assista
 
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Custom-Animated-Weather-Page
 
-## Home Assistant custom Spotify Page with Music Follow
+# ## Home Assistant custom Spotify Page with Music Follow
 
 # ![image](https://user-images.githubusercontent.com/84282504/201356400-3db02104-66ea-437d-a2ca-0893cd4ec706.png)
 
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-custom-Spotify-Page-with-Music-Follow
 
-## Home Assistant Spotify Button
+# ## Home Assistant Spotify Button
 
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Spotify-Button
 
 ![image](https://user-images.githubusercontent.com/84282504/204285116-301f9fa1-5ff8-4da6-ad1d-0521cd343b2e.png)
 
-## Home Assistant Custom Football Page
+# ## Home Assistant Custom Football Page
 
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Custom-Football-Page
 
