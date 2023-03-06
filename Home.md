@@ -44,11 +44,11 @@ https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-custom-Spoti
 
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Spotify-Button
 
-<img src="https://user-images.githubusercontent.com/84282504/204285116-301f9fa1-5ff8-4da6-ad1d-0521cd343b2e.png" width="650">
+<img src="https://user-images.githubusercontent.com/84282504/204285116-301f9fa1-5ff8-4da6-ad1d-0521cd343b2e.png" width="350">
 
 # ## Home Assistant Custom Football Page
 
 
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Custom-Football-Page
 
-<img src="https://user-images.githubusercontent.com/84282504/201649942-3d6e8b49-8670-4af4-8bbd-148cb04c6db4.png" width="650">
+<img src="https://user-images.githubusercontent.com/84282504/201649942-3d6e8b49-8670-4af4-8bbd-148cb04c6db4.png" width="350">
