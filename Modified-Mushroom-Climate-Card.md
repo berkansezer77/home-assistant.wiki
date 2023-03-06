@@ -24,7 +24,7 @@ _**If you like you can support my work.**_
 
 - Open windows check option. If the windows are open while the thermostat are working, a window icon will appear and the red glowing light will turn into white indicating that there is a window open in the room.
 
-https://community-assets.home-assistant.io/original/4X/8/3/f/83fc5530cbf6852cd33e139a5c9ba454d5e6e9f9.png
+![image](https://user-images.githubusercontent.com/84282504/223102361-a3734bfc-3449-43f2-ad5f-6738b649a4da.png)
 
 ## Before we start, we need some third party tools from Hacs:
 
