@@ -10,8 +10,9 @@ On this page, you can find the links of the different Home Assistant pages that 
 # # Modified Mushroom Climate Card
 
 ![2](https://user-images.githubusercontent.com/84282504/223102703-0c6a7240-a414-4622-a582-a2991364e85b.gif)
-![1_resized](https://user-images.githubusercontent.com/84282504/218118563-09956d9b-b39f-478a-b1e8-eb7bd1759f14.gif)
-<img src="https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png" width="250">
+
+![1_resized](https://user-images.githubusercontent.com/84282504/223102703-0c6a7240-a414-4622-a582-a2991364e85b.gif)
+<img src="https://user-images.githubusercontent.com/84282504/223102732-c3e5824b-918a-4676-a79f-31976ed0bbdd.png" width="250">
 
 ![image](https://user-images.githubusercontent.com/84282504/223102732-c3e5824b-918a-4676-a79f-31976ed0bbdd.png)
 
