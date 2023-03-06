@@ -11,6 +11,7 @@ On this page, you can find the links of the different Home Assistant pages that 
 
 ![2](https://user-images.githubusercontent.com/84282504/223102703-0c6a7240-a414-4622-a582-a2991364e85b.gif)
 
+
 ![image](https://user-images.githubusercontent.com/84282504/223102732-c3e5824b-918a-4676-a79f-31976ed0bbdd.png)
 
 https://github.com/berkansezer77/home-assistant/wiki/Modified-Mushroom-Climate-Card
