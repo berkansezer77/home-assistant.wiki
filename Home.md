@@ -7,7 +7,7 @@ Welcome to my Home Assistant Custom Setup Page.
 
 On this page, you can find the links of the different Home Assistant pages that I have coded. On these pages you can find not only the necessary codes, but also all the extra software. Everything from necessary special codes to media download links is available. In summary, you can get everything you need here.
 
-Modified Mushroom Climate Card
+# Modified Mushroom Climate Card
 
 ![2](https://user-images.githubusercontent.com/84282504/223102703-0c6a7240-a414-4622-a582-a2991364e85b.gif)
 
