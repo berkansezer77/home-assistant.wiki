@@ -213,3 +213,77 @@ Enter this code to your configuration.yaml. Save it and on developers tool main 
 3) Line 73: Now we have the last conditional chip for displaying our Android TV when it is off. As you see box shadow is not placed in card mode starting from line 94. This shadow box gives ambilight kind of an effect to the tv display. But when the tv is off the ambilight should be off too.
 4) Line 107: This is where we place our firemote card. We have created one before. You can also create your own instance and place it here starting from line 111. 
 
+One last update: 
+
+In my instance everything on the firemote remote worked well with: 
+
+```ruby
+compatibility_mode: strong
+``` 
+
+But one thing went wrong. When I power up my Fire TV it worked succesfully. But when I tried to put it into sleep it didn't work. So I used an input boolean to override Firemote "power-button". The boolean I created is named "input_boolean.remote_power". I want that boolean to power off and on my firetv so I created an automation for that. 
+
+```ruby
+alias: Remote - Power
+description: ""
+trigger:
+  - platform: state
+    entity_id:
+      - input_boolean.remote_power
+    to: "on"
+    id: firetv-on
+  - platform: state
+    entity_id:
+      - input_boolean.remote_power
+    to: "off"
+    id: firetv-off
+  - platform: template
+    value_template: >-
+      {{ is_state('media_player.fire_tv_192_168_1_86', 'idle') or
+      is_state('media_player.fire_tv_192_168_1_86', 'paused')  or
+      is_state('media_player.fire_tv_192_168_1_86', 'unavailable') or
+      is_state('media_player.fire_tv_192_168_1_86', 'standby') }}
+    id: Firetv-status-On
+  - platform: template
+    value_template: "{{ is_state('media_player.fire_tv_192_168_1_86', 'off')  }}"
+    id: firetv-status-off
+condition: []
+action:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: firetv-on
+        sequence:
+          - service: androidtv.adb_command
+            data:
+              command: POWER
+            target:
+              entity_id: media_player.fire_tv_192_168_1_86
+      - conditions:
+          - condition: trigger
+            id: firetv-off
+        sequence:
+          - service: androidtv.adb_command
+            data:
+              command: SLEEP
+            target:
+              entity_id: media_player.fire_tv_192_168_1_86
+      - conditions:
+          - condition: trigger
+            id: Firetv-status-On
+        sequence:
+          - service: input_boolean.turn_on
+            data: {}
+            target:
+              entity_id: input_boolean.remote_power
+      - conditions:
+          - condition: trigger
+            id: firetv-status-off
+        sequence:
+          - service: input_boolean.turn_off
+            data: {}
+            target:
+              entity_id: input_boolean.remote_power
+mode: single
+
+``` 
