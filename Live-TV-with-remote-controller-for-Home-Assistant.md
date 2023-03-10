@@ -194,12 +194,16 @@ Question ? How does Home Assistant understand that Netflix is on ?
 I used a template switch. 
 
 ```ruby
-- platform: template
-  sensors:
-    ev_genel_cihazlar:
-      value_template: >-
-        {% set lights = ['light.all_house_lights',],
-        ['switch.all_house_switches',],['switch.termosifon_plug',],['input_boolean.bedroom_klima',]
-        %} {{ expand(lights) | selectattr('state','eq','on') | list |
-        count }}   
+  - platform: template
+    switches:
+      netflix_on_menu:
+        value_template: "{{ is_state_attr('media_player.fire_tv_192_168_1_86', 'app_id', 'com.netflix.ninja') }}"
+        turn_on:
+          service: switch.turn_on
+          target:
+            entity_id: switch.target
+        turn_off:
+          service: switch.turn_off
+          target:
+            entity_id: switch.target
 ```
