@@ -39,7 +39,7 @@ Screenshots:
 
 <img src="https://user-images.githubusercontent.com/84282504/224308616-bdd5e49e-a20b-4b1d-8a5f-2dd90d816232.png" width="250">
 <img src="https://user-images.githubusercontent.com/84282504/224308853-395383c0-a86a-47d4-8a5c-eb75448e43fe.png" width="250">
-<img src="https://user-images.githubusercontent.com/84282504/224308977-cfa4c80b-3089-47fc-a1cd-3e201e35aacb.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/224309199-7ac03fb9-4f2b-4acd-9089-2a376ab8a874.png" width="250">
 
 
 
