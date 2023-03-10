@@ -33,6 +33,7 @@ Well they are included as well. Just check below. 🎉
 - Send text to Android TV. 
 - Launch apps or movies from outside your home. 
 - You can even assign buttons for other devices to your remote. For example you can turn your air conditioner on and off from the remote through using scripts.  
+- Posters with a click to start the show or movie. 
 
 Note: The view on your TV are still images not continuous video stream and there is a 3s delay. Netflix doesn't allow you to see any view when activated even when you are on the menu screen. So I used a blank netflix image. Prime video and Disney Plus lets you to see the menu and start a show but again due to copyright issues playing content images are still not being streamed. 
 
@@ -309,3 +310,51 @@ Now my remote responds to my power actions very smoothly.
 
 ![image](https://user-images.githubusercontent.com/84282504/224337674-0fb007d5-9ceb-471c-beb4-1482e94671bb.png)
 
+## Use the card with Browser Mode : 
+
+You might want to use this remote card with browser modes pop up card. You can find a sample configuration in below page. 
+
+https://github.com/berkansezer77/home-assistant/blob/main/pages/livetv-with-remote-controller/browser-mode-popup
+
+Browser Mode is very easy. Just install it from Hacs and register your device. 
+
+![image](https://user-images.githubusercontent.com/84282504/224341302-f3c53325-1681-4397-9e1e-1753a79f67e0.png)
+
+
+You have to register for every other device individually. 
+
+## Use it with Netflix Movie Posters. (Works onlu on Netflix)
+
+You can have Movie Posters in the page. 
+
+<img src="https://user-images.githubusercontent.com/84282504/224343576-13274741-695d-41c0-be00-4c2977fa5795.png" width="250">
+
+This is very easy too. All you need is a script containing the id of the show and the shows poster where you can easily find from the internet. 
+
+Page Code is located at: 
+
+[Remote Controller with posters](https://github.com/berkansezer77/home-assistant/blob/main/pages/livetv-with-remote-controller/with-movie-posters)
+
+The example script is : 
+
+```ruby
+alias: Start Colony
+sequence:
+  - service: androidtv.adb_command
+    data:
+      command: >-
+        am start -n com.netflix.ninja/.MainActivity -a
+        android.intent.action.VIEW -e amzn_deeplink_data 80077417
+    target:
+      entity_id: media_player.fire_tv_192_168_1_86
+mode: single
+icon: mdi:television
+
+``` 
+Okay this the script code for Netflix show "Colony". The id for the show is "80077417". You can find the is on the shows main page on Netflix. Just search the Netflix for show "Colony" and when you find it just click. The browser tab should be like this: 
+
+![image](https://user-images.githubusercontent.com/84282504/224344922-6adcc9d3-ec24-4363-9f1d-9ad526faa127.png)
+
+As you can see the show id "80077417"is at the end of the line. Create your script with this id and use it in the above code. 
+
+Hope you enjoy.
