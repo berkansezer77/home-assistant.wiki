@@ -122,6 +122,8 @@ MENU
 
 So suppose we want to use those available commands in a script. Let's create one for "UP" arrow and place it in the remote. Go to the script section of your Home Assistant instance. Then create new. 
 
+Your script should be like this:
+
 ```ruby
 alias: Test Up Arrow
 sequence:
@@ -133,5 +135,34 @@ sequence:
 mode: single
 icon: mdi:arrow-up
 ```
-Your script should be like this
+
+Run the script if it is succesful then you can now place it into your remote. 
+
+Placing is very easy. Your new script entity name is: 
+
+"script.test_up_arrow"
+
+So we skip the "script." part and take the name "test_up_arrow" and place it into our firemote code. To do that press code editor athe cards page 
+
+![image](https://user-images.githubusercontent.com/84282504/224325869-f5e3ac48-47e6-49c2-9c31-ea13e32a8253.png)
+
+Your before code should be like this : 
+
+![image](https://user-images.githubusercontent.com/84282504/224325979-fea805bb-e401-408c-8f52-43177d295629.png)
+
+Now we should override the "up-button". To do that just place this code like that : 
+
+```ruby
+button_overrides:
+  up-button:
+    script: test_up_arrow"
+```
+
+Now the up button on the remote is placed with our script. With this method you can even power on your air conditioner from the remote. Just create a script for turning it on and off and override the button you like on the remote. 
+
+Overrideable buttons on the firemote card: 
+
+<img src="https://user-images.githubusercontent.com/84282504/224326688-5d930998-33a2-4a2c-b07f-a25e84aaacee.png" width="250">
+
+
 
