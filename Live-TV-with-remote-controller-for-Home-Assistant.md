@@ -46,7 +46,7 @@ Screenshots:
 - Vertical Stack in Card: [Vertical Stack in Card](https://github.com/ofekashery/vertical-stack-in-card)
 - Fireremote Card : [FireRemote Card](https://github.com/PRProd/HA-Firemote/)
 
-## You can download all gifs and icons used in the page plus many extra from below link.
+## Download Multimedia files
 
 
 
