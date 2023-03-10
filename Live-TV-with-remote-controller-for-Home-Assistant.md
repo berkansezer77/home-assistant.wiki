@@ -87,6 +87,10 @@ Okay now from entity at the top choose your android TV.
 
 ![image](https://user-images.githubusercontent.com/84282504/224319595-00e5cd49-ffd1-453f-8414-d7e212e21840.png)
 
+After you selected your instance the remote should come at the right. Not it is time to test the buttons. If a button does not respond on your Android TV you should try other methods in "Compatibility Mode"section.
+
+![image](https://user-images.githubusercontent.com/84282504/224320416-e94917b4-0e74-4983-b609-951b835d0a4f.png)
+  
 
 
 
