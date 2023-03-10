@@ -13,14 +13,14 @@ On this page, you can find the links of the different Home Assistant pages that 
 <img src="https://user-images.githubusercontent.com/84282504/224300442-dbf770ea-8f72-466d-b318-ca9d4f4ab96d.png" width="450">
 
 # Installation
-How do I install this theme?
+**How do I install this theme?**
 This not a python or anything else coded software but just a code. 
 
-This is hard because I don't have any code knowledge.
+**This is hard because I don't have any code knowledge.**
 Don't worry. I have a manual for setup. Everything is explained there and it is super easy to install. 
 
-Where are the codes ? 
+**Where are the codes ? **
 Everything you need is in this wiki page. 🎉
 
-I don't have the multimedia files you used. ? 
+**I don't have the multimedia files you used. ? **
 Well they are included as well. Just check below. 🎉
