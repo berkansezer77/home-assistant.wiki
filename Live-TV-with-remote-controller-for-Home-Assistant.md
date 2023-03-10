@@ -164,5 +164,42 @@ Overrideable buttons on the firemote card:
 
 <img src="https://user-images.githubusercontent.com/84282504/224326688-5d930998-33a2-4a2c-b07f-a25e84aaacee.png" width="250">
 
+So your final code should be like : 
 
+```ruby
+type: custom:firemote-card
+entity: media_player.fire_tv_192_168_1_86
+device_type: fire_tv_cube_third_gen
+compatibility_mode: default
+app_launch_1: prime-video
+app_launch_2: netflix
+app_launch_3: disney-plus
+app_launch_4: hulu
+button_overrides:
+  up-button:
+    script: test_up_arrow  
+```
 
+## Code explanation: 
+
+Code is very simple. Just 146 lines. 
+
+I used 3 conditional cards here for the tv display.
+
+1) Line 5. İt displays everything when Android Tv is on and Netflix off. 
+2) Line 40. Netflix doesn't allow you to display anything when activated due to copyrights. So in order to have blank screen I decided to display a Netflix logo when it is on. 
+
+Question ? How does Home Assistant understand that Netflix is on ? 
+
+I used a template switch. 
+
+```ruby
+- platform: template
+  sensors:
+    ev_genel_cihazlar:
+      value_template: >-
+        {% set lights = ['light.all_house_lights',],
+        ['switch.all_house_switches',],['switch.termosifon_plug',],['input_boolean.bedroom_klima',]
+        %} {{ expand(lights) | selectattr('state','eq','on') | list |
+        count }}   
+```
