@@ -14,13 +14,28 @@ On this page, you can find the links of the different Home Assistant pages that 
 
 # Installation
 **How do I install this theme?**
+
 This not a python or anything else coded software but just a code. 
 
 **This is hard because I don't have any code knowledge.**
+
 Don't worry. I have a manual for setup. Everything is explained there and it is super easy to install. 
 
 **Where are the codes ? **
+
 Everything you need is in this wiki page. 🎉
 
 **I don't have the multimedia files you used. ? **
+
 Well they are included as well. Just check below. 🎉
+
+## Page Properties:
+
+- LiveTV. See what is on your AndroidTV screen. (Streaming services like Netflix don't allow to passthrough images due to copyrights)
+- Works with any Android TV and Fire TV. 
+- Customizable buttons. Use your own created scripts with the remote controller.
+- Fully control your AndroidTV from your remote. 
+- Send text to Android TV. 
+- Launch apps or movies from outside your home. 
+
+Note: The view on your TV are still images not continuous video stream and there is a 3s delay. Netflix doesn't allow you to see any view when activated even when you are on the menu screen. So I used a blank netflix image. Prime video and Disney Plus lets you to see the menu and start a show but again due to copyright issues playing content images are still not being streamed. 
