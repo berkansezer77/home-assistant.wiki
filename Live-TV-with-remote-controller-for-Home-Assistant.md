@@ -83,6 +83,9 @@ When you select it a first screen comes like this :
 
 <img src="https://user-images.githubusercontent.com/84282504/224319021-44103371-f443-4283-84f0-cee0bbdebbdd.png" width="250">
 
+Okay now from entity at the top choose your android TV. 
+
+![image](https://user-images.githubusercontent.com/84282504/224319595-00e5cd49-ffd1-453f-8414-d7e212e21840.png)
 
 
 
