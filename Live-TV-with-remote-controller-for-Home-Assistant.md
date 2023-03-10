@@ -49,6 +49,7 @@ Note: The view on your TV are still images not continuous video stream and there
 - Fireremote Card : [FireRemote Card](https://github.com/PRProd/HA-Firemote/)
 - Generic Camera : [Generic Camera](https://www.home-assistant.io/integrations/generic/)
 - Android TV integration : [Android TV](https://www.home-assistant.io/integrations/androidtv/)
+- Card Mod: [Card-Mode](https://github.com/thomasloven/lovelace-card-mod)
 
 ## Download Multimedia files:
 
@@ -329,7 +330,7 @@ You can have Movie Posters in the page.
 
 <img src="https://user-images.githubusercontent.com/84282504/224343576-13274741-695d-41c0-be00-4c2977fa5795.png" width="250">
 
-This is very easy too. All you need is a script containing the id of the show and the shows poster where you can easily find from the internet. 
+This is very easy too. All you need is a script containing the id of the show and the shows poster where you can easily find from the internet. You will also need swiper card from Hacs too.
 
 Page Code is located at: 
 
