@@ -90,7 +90,13 @@ Okay now from entity at the top choose your android TV.
 After you selected your instance the remote should come at the right. Not it is time to test the buttons. If a button does not respond on your Android TV you should try other methods in "Compatibility Mode"section.
 
 ![image](https://user-images.githubusercontent.com/84282504/224320416-e94917b4-0e74-4983-b609-951b835d0a4f.png)
-  
+
+Try all of those events. One will suit you. Don't forget to test multiple buttons to see if all of them are full working. 
+
+Now in the app launch button choose your Android TV apps you would like to see on the remote. These apps should start on your Android TV when you pressed them. They are also highlited when they are activated.
+
+![image](https://user-images.githubusercontent.com/84282504/224322310-079f6bed-408f-481b-96a4-fae7892d172f.png)
+ 
 
 
 
