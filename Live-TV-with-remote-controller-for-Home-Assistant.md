@@ -41,5 +41,12 @@ Screenshots:
 <img src="https://user-images.githubusercontent.com/84282504/224308853-395383c0-a86a-47d4-8a5c-eb75448e43fe.png" width="250">
 <img src="https://user-images.githubusercontent.com/84282504/224309199-7ac03fb9-4f2b-4acd-9089-2a376ab8a874.png" width="250">
 
+## Before we start, we need some third party tools from Hacs:
+
+- Vertical Stack in Card: [Vertical Stack in Card](https://github.com/ofekashery/vertical-stack-in-card)
+- Fireremote Card : [FireRemote Card](https://github.com/PRProd/HA-Firemote/)
+
+## You can download all gifs and icons used in the page plus many extra from below link.
+
 
 
