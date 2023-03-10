@@ -87,7 +87,7 @@ Okay now from entity at the top choose your android TV.
 
 ![image](https://user-images.githubusercontent.com/84282504/224319595-00e5cd49-ffd1-453f-8414-d7e212e21840.png)
 
-After you selected your instance the remote should come at the right. Not it is time to test the buttons. If a button does not respond on your Android TV you should try other methods in "Compatibility Mode"section.
+After you selected your instance the remote should come at the right. Not it is time to test the buttons. If a button does not respond on your Android TV you should try other methods in "Compatibility Mode" section.
 
 ![image](https://user-images.githubusercontent.com/84282504/224320416-e94917b4-0e74-4983-b609-951b835d0a4f.png)
 
@@ -97,8 +97,41 @@ Now in the app launch button choose your Android TV apps you would like to see o
 
 ![image](https://user-images.githubusercontent.com/84282504/224322310-079f6bed-408f-481b-96a4-fae7892d172f.png)
  
+Scale part is the place where you choose how big your remote picture should appear on your screen. 
 
+## _Button Overrides_
 
+Okay this where fun begins. You can customise any buttons on the remote with your own scripts. If none of the methods on the "Compatibility Mode" suited your needs you can then try button overrides. 
 
+The buttons that can be overwritten has been described at the bottom of this page. 
 
+https://github.com/PRProd/HA-Firemote/
+
+Available key commands for Android TV Adb commands are:
+
+POWER
+SLEEP
+HOME
+UP
+DOWN
+LEFT
+RIGHT
+CENTER
+BACK
+MENU
+
+So suppose we want to use those available commands in a script. Let's create one for "UP" arrow and place it in the remote. Go to the script section of your Home Assistant instance. Then create new. 
+
+```ruby
+alias: Test Up Arrow
+sequence:
+  - service: androidtv.adb_command
+    data:
+      command: UP
+    target:
+      entity_id: media_player.fire_tv_192_168_1_86
+mode: single
+icon: mdi:arrow-up
+```
+Your script should be like this
 
