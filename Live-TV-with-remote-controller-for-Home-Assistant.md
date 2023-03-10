@@ -241,11 +241,12 @@ trigger:
     value_template: >-
       {{ is_state('media_player.fire_tv_192_168_1_86', 'idle') or
       is_state('media_player.fire_tv_192_168_1_86', 'paused')  or
-      is_state('media_player.fire_tv_192_168_1_86', 'unavailable') or
       is_state('media_player.fire_tv_192_168_1_86', 'standby') }}
     id: Firetv-status-On
   - platform: template
-    value_template: "{{ is_state('media_player.fire_tv_192_168_1_86', 'off')  }}"
+    value_template: >-
+      {{ is_state('media_player.fire_tv_192_168_1_86', 'off') or
+      is_state('media_player.fire_tv_192_168_1_86', 'unavailable') }}
     id: firetv-status-off
 condition: []
 action:
@@ -286,4 +287,25 @@ action:
               entity_id: input_boolean.remote_power
 mode: single
 
+
 ``` 
+
+As you can see this boolean, when turned on, powers the firetv and when turned off it puts firetv to sleep. But my Firetv can also go to sleep after a certain period. In that case the boolean will also stay turned on although the firetv is off. This will cause an unresponsive touch when I click the power button on the remote. I have to press again. So in order to prevent that I also used template conditions for my boolean. When the firetv is on "Standby", "İdle" or in "Pause" mode the bollean should turn on. When in "off" and "unavaliable" the boolean should turn off. 
+
+So final step I created a script with that boolean.
+
+```ruby
+alias: Remote - Power
+sequence:
+  - service: input_boolean.toggle
+    data: {}
+    target:
+      entity_id: input_boolean.remote_power
+mode: single
+
+```  
+
+Now my remote responds to my power actions very smoothly. 
+
+![image](https://user-images.githubusercontent.com/84282504/224337674-0fb007d5-9ceb-471c-beb4-1482e94671bb.png)
+
