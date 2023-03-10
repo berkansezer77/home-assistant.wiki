@@ -32,21 +32,60 @@ Well they are included as well. Just check below. 🎉
 - Fully control your AndroidTV from your remote. 
 - Send text to Android TV. 
 - Launch apps or movies from outside your home. 
+- You can even assign buttons for other devices to your remote. For example you can turn your air conditioner on and off from the remote through using scripts.  
 
 Note: The view on your TV are still images not continuous video stream and there is a 3s delay. Netflix doesn't allow you to see any view when activated even when you are on the menu screen. So I used a blank netflix image. Prime video and Disney Plus lets you to see the menu and start a show but again due to copyright issues playing content images are still not being streamed. 
 
-Screenshots: 
+## Screenshots: 
 
 <img src="https://user-images.githubusercontent.com/84282504/224309384-1ace6ae1-afd4-47a7-aaa2-da36f2303036.png" width="250">
 <img src="https://user-images.githubusercontent.com/84282504/224308853-395383c0-a86a-47d4-8a5c-eb75448e43fe.png" width="250">
 <img src="https://user-images.githubusercontent.com/84282504/224309199-7ac03fb9-4f2b-4acd-9089-2a376ab8a874.png" width="250">
 
-## Before we start, we need some third party tools from Hacs:
+## What we need ?:
 
 - Vertical Stack in Card: [Vertical Stack in Card](https://github.com/ofekashery/vertical-stack-in-card)
 - Fireremote Card : [FireRemote Card](https://github.com/PRProd/HA-Firemote/)
+- Generic Camera : [Generic Camera](https://www.home-assistant.io/integrations/generic/)
+- Android TV integration : [Android TV](https://www.home-assistant.io/integrations/androidtv/)
 
-## Download Multimedia files
+## Download Multimedia files:
+
+- Files are located at: [Multimedia files](https://github.com/berkansezer77/home-assistant/blob/main/pages/livetv-with-remote-controller/remote-card.zip)
+
+Page Code: 
+
+- To install the page you need this code: [Page Code](https://github.com/berkansezer77/home-assistant/blob/main/pages/livetv-with-remote-controller/pagecode)
+
+## Manual:
+
+To get live images from your Android TV first the Android Tv integration has to be installed. Then we need to install Generic camera to get live images from the tv. You can find the links above in the what we need section.
+
+My Generic Camera configuration: 
+
+<img src="https://user-images.githubusercontent.com/84282504/224317357-7bdda2e4-1084-4948-b499-3a6090bf715c.png" width="250">
+
+Note: On the top of the page at the still image section enter this : 
+
+http://192.168.1.68:8123{{ states.media_player.fire_tv_192_168_1_86.attributes.entity_picture }} 
+
+192.168.1.68:8123 is my home assistant adress. Change it with yours. And also my firetv entity is "media_player.fire_tv_192_168_1_86" change it with yours too. 
+
+When done click submit. Now you should see the image from your android TV. 
+
+## Firemote installation:  
+
+This is an easy one. Install it from Hacs. When finished the firemote card should appear on your card section. 
+
+<img src="https://user-images.githubusercontent.com/84282504/224318829-48e9a082-3a96-4c6e-a7cc-3b8ea4282cf2.png" width="250">
+
+When you select it a first screen comes like this : 
+
+<img src="https://user-images.githubusercontent.com/84282504/224319021-44103371-f443-4283-84f0-cee0bbdebbdd.png" width="250">
+
+
+
+
 
 
 
