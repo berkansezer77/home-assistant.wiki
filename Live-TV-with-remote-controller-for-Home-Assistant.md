@@ -10,4 +10,4 @@ On this page, you can find the links of the different Home Assistant pages that 
 ***
 # # Live TV with remote controller for Home Assistant
 
-<img src="https://user-images.githubusercontent.com/84282504/224297888-3c0a1741-4807-4f62-9776-3bc6fa4396d0.png" width="450">
+<img src="https://user-images.githubusercontent.com/84282504/224300442-dbf770ea-8f72-466d-b318-ca9d4f4ab96d.png" width="450">
