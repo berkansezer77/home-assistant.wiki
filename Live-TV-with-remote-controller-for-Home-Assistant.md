@@ -14,7 +14,6 @@ On this page, you can find the links of the different Home Assistant pages that 
 
 # Installation
 **How do I install this theme?**
-
 This not a python or anything else coded software but just a code. 
 
 **This is hard because I don't have any code knowledge.**
