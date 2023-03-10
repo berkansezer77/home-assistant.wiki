@@ -186,8 +186,8 @@ Code is very simple. Just 146 lines.
 
 I used 3 conditional cards here for the tv display.
 
-1) Line 5. İt displays everything when Android Tv is on and Netflix off. 
-2) Line 40. Netflix doesn't allow you to display anything when activated due to copyrights. So in order to have blank screen I decided to display a Netflix logo when it is on. 
+1) Line 5: İt displays everything when Android Tv is on and Netflix off. 
+2) Line 40: Netflix doesn't allow you to display anything when activated due to copyrights. So in order to have blank screen I decided to display a Netflix logo when it is on. 
 
 Question ? How does Home Assistant understand that Netflix is on ? 
 
@@ -207,3 +207,9 @@ I used a template switch.
           target:
             entity_id: switch.target
 ```
+
+Enter this code to your configuration.yaml. Save it and on developers tool main page click "Template Entities". Your new switch should appear after that. With this switch whenever Netflix is started the switch should turn on and when it is closed the switch will also be closed. 
+
+3) Line 73: Now we have the last conditional chip for displaying our Android TV when it is off. As you see box shadow is not placed in card mode starting from line 94. This shadow box gives ambilight kind of an effect to the tv display. But when the tv is off the ambilight should be off too.
+4) Line 107: This is where we place our firemote card. We have created one before. You can also create your own instance and place it here starting from line 111. 
+
