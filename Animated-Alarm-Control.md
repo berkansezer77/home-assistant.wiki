@@ -16,7 +16,6 @@ With this code you can animate the whole topbar while the alarm is on "Arming" s
 ## What we need ?:
 
 - Mushroom cards: https://github.com/piitaya/lovelace-mushroom
-- Swipe card: https://github.com/bramkragten/swipe-card
 - Vertical Stack in Card: https://github.com/ofekashery/vertical-stack-in-card
 - Card Mod: https://github.com/thomasloven/lovelace-card-mod
 
