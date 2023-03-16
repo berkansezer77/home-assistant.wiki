@@ -9,7 +9,7 @@ On this page, you can find the links of the different Home Assistant pages that 
 
 # # Animated Alarm Control
 
-![image](https://user-images.githubusercontent.com/84282504/225625632-6c3d6717-b4f2-4834-a7b5-b5a479ba94ca.png)
+![1](https://user-images.githubusercontent.com/84282504/225629236-e2c05132-97a1-489b-9e5a-ae77b8c859b5.gif)
 
 With this code you can animate the whole topbar while the alarm is on "Arming" state. When it is armed, the topbar color becomes red and stays that way until the alarm is off.
 
