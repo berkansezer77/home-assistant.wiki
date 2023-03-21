@@ -238,6 +238,11 @@ You can also use this card with browser mode.
 
 <img src="https://user-images.githubusercontent.com/84282504/226641790-5524e0fc-3501-4db6-b8cd-3af3171a77d8.png" width="250">
 
+Browser ready code is also in my page files.
+
+[Spotify-Card with Browser Mode](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/spotify-card-with-browser-mode)
+
+
 If you enjoy my work check out my other pojects and please star this page on github. 
 
 Enjoy....
