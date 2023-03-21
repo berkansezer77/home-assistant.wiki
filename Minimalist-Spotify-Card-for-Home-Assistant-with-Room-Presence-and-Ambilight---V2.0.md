@@ -44,7 +44,7 @@ Well they are included as well. Just check below. 🎉
 - [Card Mod](https://github.com/thomasloven/lovelace-card-mod)
 - [Stack in Card](https://github.com/custom-cards/stack-in-card)
 - [Mini Media Player](https://github.com/kalkih/mini-media-player)
-- [Spotify Playlist Card](https://github.com/bramkragten/swipe-card)
+- [Spotify Playlist Card](https://github.com/custom-cards/spotify-card)
 - [Spotcast](https://github.com/fondberg/spotcast )
 - [Mushroom Card](https://github.com/piitaya/lovelace-mushroom)
 
