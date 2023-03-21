@@ -40,19 +40,17 @@ Well they are included as well. Just check below. 🎉
 
 ## Before we start, we need some third party tools from Hacs:
 
-- Swipe card: https://github.com/bramkragten/swipe-card
-- Card Mod: https://github.com/thomasloven/lovelace-card-mod
-- Stack in Card: https://github.com/custom-cards/stack-in-card
-- Mushroom cards: https://github.com/piitaya/lovelace-mushroom
-- Mini Media Player: https://github.com/kalkih/mini-media-player
-- Spotify Playlist Card:  https://github.com/custom-cards/spotify-card 
-- Spotcast: https://github.com/fondberg/spotcast
+- [Swipe card](https://github.com/bramkragten/swipe-card)
+- [Card Mod](https://github.com/thomasloven/lovelace-card-mod)
+- [Stack in Card](https://github.com/custom-cards/stack-in-card)
+- [Mini Media Player](https://github.com/kalkih/mini-media-player)
+- [Spotify Playlist Card](https://github.com/bramkragten/swipe-card)
+- [Spotcast](https://github.com/fondberg/spotcast )
+- [Mushroom Card](https://github.com/piitaya/lovelace-mushroom)
 
 You will also need the Spotify integration to be installed in Home Assistant.
 [Link: ](https://www.home-assistant.io/integrations/spotify/)
-## You can download all gifs and icons used in the page plus many extra from below link.
 
-[Download Link](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/spotify-card.zip)
 
 ## Screenshots: 
 
@@ -60,3 +58,12 @@ You will also need the Spotify integration to be installed in Home Assistant.
 <img src="https://user-images.githubusercontent.com/84282504/226495338-6b36471c-b58d-4911-8d5b-d1ba5b5aa70a.png" width="250">
 <img src="https://user-images.githubusercontent.com/84282504/226497014-9525db8a-9373-40e6-a560-38329a56e24d.gif" width="250">
 
+## Download Multimedia files:
+
+- Files are located at: [Multimedia files](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/spotify-card.zip)
+
+Page Code: 
+
+- To install the page you need this code: [Page Code](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/page-code)
+
+## Manual:
