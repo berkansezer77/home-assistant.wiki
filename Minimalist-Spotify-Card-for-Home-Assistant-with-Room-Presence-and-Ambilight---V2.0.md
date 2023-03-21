@@ -236,7 +236,7 @@ You can also use this card with browser mode.
 
 ![image](https://user-images.githubusercontent.com/84282504/226641604-9837d37a-292d-4fd8-8cdc-71dc38be6db9.png)
 
-<img src="https://user-images.githubusercontent.com/84282504/226641790-5524e0fc-3501-4db6-b8cd-3af3171a77d8.png" width="350">
+<img src="https://user-images.githubusercontent.com/84282504/226641790-5524e0fc-3501-4db6-b8cd-3af3171a77d8.png" width="450">
 
 Browser ready code is also in my page files.
 
