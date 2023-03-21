@@ -131,5 +131,9 @@ In line 98 the css code lets the media player chip to feature a box shadow and c
 
 ![image](https://user-images.githubusercontent.com/84282504/226592120-57f1fd7e-28ef-4f9d-b43d-2f5b748df173.png)
 
+## Spotify Cover:
+
+If there is nothing currently playing a welcome screen will activate. 
+
 
 
