@@ -139,7 +139,9 @@ If there is nothing currently playing a welcome screen will activate.
 
 The codes for this screen starts from line 337.
 
-There is one important conditional card rule here. To let the page understand that spotify card is not playing anything we have to create a boolean and use an automation for that. The boolean I used is named "input_boolean.modern_dashboard_spotify_card_update_spotify_status". This boolean is only activated when Spotify is in "Paused" or "Playing" status. When it is at "idle", "unalable" or "standby" the boolean turns off. When the boolean is on(meaning spotify is on paused or playing) the welcome screen shown above will disappear and media player screen will show on the page. 
+There is one important conditional card rule here. To let the page understand that spotify card is not playing anything we have to create a boolean and use an automation for that. The boolean I used is named "input_boolean.modern_dashboard_spotify_card_update_spotify_status". This boolean is only activated when Spotify is in "Paused" or "Playing" status. When it is at "idle", "unalable" or "standby" the boolean turns off. 
+
+When the boolean is on(meaning spotify is on paused or playing) the welcome screen shown above will disappear and media player screen will show on the page. 
 
 <img src="https://user-images.githubusercontent.com/84282504/226594628-3762610d-3ca2-4cc3-a43e-6035834999d2.png" width="250">
 
@@ -149,4 +151,8 @@ Just create this automation. Link is below.
 
 ### One little note: 
 
-This automation lets the boolean to 
+This automation lets the boolean to track spotify status. But sometimes Spotify will not not update it straight away. Sometimes it might be laggy. If you run into any trouble like this just create another automation to force Spotify update its status in every 3 seconds. Link is below for this automation 
+
+[Force Spotify to update it's status](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/force-spotify-to-update-status)
+
+
