@@ -91,16 +91,21 @@ As you can see when you tap the playlist chip once it activates the Spotify card
 
 ![image](https://user-images.githubusercontent.com/84282504/226586064-1c8f7e11-a423-49ed-8f0b-069e767045e3.png)
 
-As you can see the conditional card is used here with the boolean I created. 
+The conditional card is used here with the boolean I created. 
 
 There is also another tapping feature in this "Playlist chip"
 
 ![image](https://user-images.githubusercontent.com/84282504/226586435-40cc0891-625c-4d66-812e-27330b7a6bff.png)
 
-As seein the picture I created another boolean named "input_boolean.modern_dashboard_spotify_card_hide_media_players". When you double tap the Playlist tap it hides  all the media players. 
+In line 46 I created another boolean named "input_boolean.modern_dashboard_spotify_card_hide_media_players". This helps the chip to display a double tap feature. When you tap it twice it hides all the media players at the top bar. 
 
 <img src="https://user-images.githubusercontent.com/84282504/226586758-ae2ad4f3-f9dd-46dd-9fea-a4321edda7e5.png" width="250">
 <img src="https://user-images.githubusercontent.com/84282504/226586816-c55896eb-7e9b-49ec-8787-5fc86494acb3.png" width="250">
+
+To re-activate the hidden media players you have to double click song name twice. 
+
+![image](https://user-images.githubusercontent.com/84282504/226587821-bcd7a4d8-0f42-4733-8713-7023ab17f5df.png)
+
 
 
 
