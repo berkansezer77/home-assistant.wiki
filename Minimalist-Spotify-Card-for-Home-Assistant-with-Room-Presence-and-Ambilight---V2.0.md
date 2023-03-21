@@ -155,4 +155,6 @@ This automation lets the boolean to track spotify status. But sometimes Spotify 
 
 [Force Spotify to update it's status](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/force-spotify-to-update-status)
 
+## Welcome Screen background animation:
 
+I used a welcome screen background animation. Css code for this animation starts from line 355. 
