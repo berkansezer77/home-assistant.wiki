@@ -159,5 +159,34 @@ This automation lets the boolean to track spotify status. But sometimes Spotify 
 
 I used a welcome screen background animation. Css code for this animation starts from line 355. The basics of this css is quite simple actually. It creates a blurred image behind the real image and animates according to it. To see that clearly just go to line  364 and change "blur(100)px" to "blur(10)px". You shall now see the shadow of the behind picture very clearly. 
 
-![image](https://user-images.githubusercontent.com/84282504/226613510-fafce709-04a3-4f7f-811f-f1a4a2f5b5fd.png)
+<img src="https://user-images.githubusercontent.com/84282504/226613510-fafce709-04a3-4f7f-811f-f1a4a2f5b5fd.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/226613930-7e790d01-862b-4e12-878a-6d9400a946fb.png" width="250">
+
+It can be seen very clearly from the above pictures. When we minimize the effect the background picture can easily be seen. But with the 100 blur it transforms into a light show. In my instance the backrground picture is "background: url('/local/png/red.jpg') " on line 362. But you can also use your own background image too. just replace "red.jpg" with yours. "Saturate(200%)" gives a saturation effect to the pictures used(red.jpg).  Line 363 "animation: Gradient 20s ease infinite;" is the part where "red.jpg" is animated. "Ease infinite" lets  a continuous loop to the animation. If you delete this part the animation of the red background will stop and there will only be a static red background behind the picture.
+
+ Line 412 is the place of spotify post place
+
+![image](https://user-images.githubusercontent.com/84282504/226617473-22b8aa4a-2cdc-4647-958e-20e788274f75.png)
+
+This is not a text but an image. 
+
+Double clicking this spotify text will also hide boolean " input_boolean.modern_dashboard_spotify_card_hide_media_players" which is related with the above media players. 
+
+![image](https://user-images.githubusercontent.com/84282504/226617956-91769ea3-3d9d-4ebf-ab35-caa87ab20bb7.png)
+
+Line 446 is the the place where play sign appears. 
+
+![image](https://user-images.githubusercontent.com/84282504/226618130-257230e1-bc80-4422-afbb-39abcea92a83.png)
+
+## Room Presence Music:
+
+This feature is activated with an automation. It is a simple and easy one. What it does is when it is activated through a button the automation checks the sensor and finds out the last room you entered. After that, with a help of an automation it starts to play Spotify music on that rooms media player.
+
+To achieve that we need 3 things: 
+
+- A input Button named "input_button.modern_dashboard_spotify_last_room_music"
+- [Last Room Motion template sensor](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/last-room-motion)
+- [Last Room Music Automation](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/last-room-music-automation)
+
+
 
