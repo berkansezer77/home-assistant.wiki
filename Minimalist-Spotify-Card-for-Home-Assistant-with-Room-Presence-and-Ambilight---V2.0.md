@@ -137,3 +137,16 @@ If there is nothing currently playing a welcome screen will activate.
 
 <img src="https://user-images.githubusercontent.com/84282504/226495334-d192e575-a72f-4218-a733-9d0714e11a46.png" width="250">
 
+The codes for this screen starts from line 337.
+
+There is one important conditional card rule here. To let the page understand that spotify card is not playing anything we have to create a boolean and use an automation for that. The boolean I used is named "input_boolean.modern_dashboard_spotify_card_update_spotify_status". This boolean is only activated when Spotify is in "Paused" or "Playing" status. When it is at "idle", "unalable" or "standby" the boolean turns off. When the boolean is on(meaning spotify is on paused or playing) the welcome screen shown above will disappear and media player screen will show on the page. 
+
+<img src="https://user-images.githubusercontent.com/84282504/226594628-3762610d-3ca2-4cc3-a43e-6035834999d2.png" width="250">
+
+Just create this automation. Link is below.
+
+[Spotify Status Update Automation](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/spotify-update-automation)
+
+### One little note: 
+
+This automation lets the boolean to 
