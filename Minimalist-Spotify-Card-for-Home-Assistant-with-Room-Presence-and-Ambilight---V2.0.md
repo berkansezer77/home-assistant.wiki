@@ -184,9 +184,22 @@ This feature is activated with an automation. It is a simple and easy one. What 
 
 To achieve that we need 3 things: 
 
+- Spotcast integration to be installed.
 - A input Button named "input_button.modern_dashboard_spotify_last_room_music"
 - [Last Room Motion template sensor](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/last-room-motion)
 - [Last Room Music Automation](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/last-room-music-automation)
+
+1) Ceate your button from helpers section of Home Assistant.
+2) Enter template sensor code into configuration.yaml or sensor.yaml(if you have a seperate sensor.yaml section). 
+
+Reload Template entities in developers tools section of HA. 
+
+![image](https://user-images.githubusercontent.com/84282504/226622661-a7617a63-8783-4dbf-a487-f5144e1ba3a8.png)
+
+3) Create the given automation above. Don't forget to change motion sensor names with your own ones. This autoamtion is based on my setup. 
+
+Now everything is ready. When we press the play icon on the Play icon the music will automatically start on the last room we entered. Don't forget that we can also start music individually from the topbar media player icons. Just tap any media player icon you want the music to start and it will execute straight away. Double tapping the icon will also stop the media player. 
+
 
 
 
