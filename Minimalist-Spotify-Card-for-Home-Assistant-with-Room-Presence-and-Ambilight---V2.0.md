@@ -79,6 +79,7 @@ Line 3.
 
 I used a swipe card here to navigate between my media players. Media Players are starting at line 29 and going until line 336. 
 
+### Hide - Show Spotify Card:
 The first one at line 29 activates Spotify Card at the bottom of the page (code starting from line 610). So I used a conditional card for activating the Spotify - Card. 
 
 <img src="https://user-images.githubusercontent.com/84282504/226583621-412ce6da-f19c-4f49-9c8e-c3dcbadb2980.png" width="250">
@@ -93,6 +94,7 @@ As you can see when you tap the playlist chip once it activates the Spotify card
 
 The conditional card is used here with the boolean I created. 
 
+### Hide - Show Media Players:
 There is also another tapping feature in this "Playlist chip"
 
 ![image](https://user-images.githubusercontent.com/84282504/226586435-40cc0891-625c-4d66-812e-27330b7a6bff.png)
@@ -107,3 +109,4 @@ To reactivate the media player chips just click song name twice.
 ![image](https://user-images.githubusercontent.com/84282504/226589668-f3a8f1f9-ba97-4bf3-933c-a0b3cf3cfe92.png)
  
 ![gif4](https://user-images.githubusercontent.com/84282504/226589408-6e3ba928-2256-45cd-b11e-b8abb44c8acc.gif)
+
