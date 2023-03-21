@@ -158,3 +158,6 @@ This automation lets the boolean to track spotify status. But sometimes Spotify 
 ## Welcome Screen background animation:
 
 I used a welcome screen background animation. Css code for this animation starts from line 355. The basics of this css is quite simple actually. It creates a blurred image behind the real image and animates according to it. To see that clearly just go to line  364 and change "blur(100)px" to "blur(10)px". You shall now see the shadow of the behind picture very clearly. 
+
+![image](https://user-images.githubusercontent.com/84282504/226613510-fafce709-04a3-4f7f-811f-f1a4a2f5b5fd.png)
+
