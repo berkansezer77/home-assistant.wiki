@@ -56,9 +56,12 @@ You will also need the Spotify integration to be installed in Home Assistant.
 
 <img src="https://user-images.githubusercontent.com/84282504/226496244-d3505e0e-7c88-46b0-aa0d-1681512bb89c.gif" width="250">
 <img src="https://user-images.githubusercontent.com/84282504/226495338-6b36471c-b58d-4911-8d5b-d1ba5b5aa70a.png" width="250">
-<img src="https://user-images.githubusercontent.com/84282504/226497014-9525db8a-9373-40e6-a560-38329a56e24d.gif" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/226581606-1c9a2ec3-d4ae-4171-9b5d-89b61d33fc64.gif" width="250">
+
+
 
 ## Download Multimedia files:
+
 
 - Files are located at: [Multimedia files](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/spotify-card.zip)
 
