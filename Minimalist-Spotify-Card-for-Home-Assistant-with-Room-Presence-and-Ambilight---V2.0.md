@@ -102,4 +102,8 @@ In line 46 I created another boolean named "input_boolean.modern_dashboard_spoti
 <img src="https://user-images.githubusercontent.com/84282504/226586758-ae2ad4f3-f9dd-46dd-9fea-a4321edda7e5.png" width="250">
 <img src="https://user-images.githubusercontent.com/84282504/226586816-c55896eb-7e9b-49ec-8787-5fc86494acb3.png" width="250">
 
+To reactivate the media player chips just click song name twice.
+
+![image](https://user-images.githubusercontent.com/84282504/226589668-f3a8f1f9-ba97-4bf3-933c-a0b3cf3cfe92.png)
+ 
 ![gif4](https://user-images.githubusercontent.com/84282504/226589408-6e3ba928-2256-45cd-b11e-b8abb44c8acc.gif)
