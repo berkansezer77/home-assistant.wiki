@@ -6,22 +6,25 @@ _**If you like you can support my work.**_
 <img src="https://user-images.githubusercontent.com/84282504/226495337-b787bd17-de30-48cf-a60b-0829c90062e1.png" width="350">
 
 
-# Installation
+### # Installation
 **How do I install this theme?**
 
 This not a python or anything else coded software but just a code. 
 
-**This is hard because I don't have any code knowledge.**
+### **This is hard because I don't have any code knowledge.**
 
 Don't worry. I have a manual for setup. Everything is explained there and it is super easy to install. 
 
-**Where are the codes ? **
+### **Where are the codes ? **
 
 Everything you need is in this wiki page. 🎉
 
-**I don't have the multimedia files you used. ? **
-
+### **I don't have the multimedia files you used. ? **
 Well they are included as well. Just check below. 🎉
+
+### Why they are boarders appearing on the page ? 
+Use it with Mushroom Shadow theme in order to get rid of the borders. 
+
 ## Page Properties:
 
 - Room Presence. Start the music in your last entered room
