@@ -6,7 +6,7 @@ _**If you like you can support my work.**_
 <img src="https://user-images.githubusercontent.com/84282504/226495337-b787bd17-de30-48cf-a60b-0829c90062e1.png" width="350">
 
 
-### # Installation
+# ### # Installation
 **How do I install this theme?**
 
 This not a python or anything else coded software but just a code. 
