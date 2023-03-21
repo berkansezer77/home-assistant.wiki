@@ -5,7 +5,7 @@ _**If you like you can support my work.**_
 Welcome to my Home Assistant Custom Setup Page. 
 
 
-On this page, you can find the links of the different Home Assistant pages that I have coded. On these pages you can find not only the necessary codes, but also all the extra software. Everything from necessary special codes to media download links is available. In summary, you can get everything you need here.
+On this page, you can find the links of the different Home Assistant pages that I have coded. On these pages you can find not only the necessary codes, but also all the extra software. Everything from necessary special codes to media download links is available. In summary, you can get everything you need in here.
 
 If you like anything here, be sure to 🌟 my repo!
 # Minimalist Spotify Card for Home Assistant with Room Presence and Ambilight V2.0
