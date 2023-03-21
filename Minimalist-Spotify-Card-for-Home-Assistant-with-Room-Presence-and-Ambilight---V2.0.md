@@ -70,3 +70,39 @@ Page Code:
 - To install the page you need this code: [Page Code](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/page-code)
 
 ## Manual:
+
+Okay this is a minimalist Spotify Card. Let's start with code explanation and go line by line. 
+
+Line 3. 
+
+![image](https://user-images.githubusercontent.com/84282504/226582419-2260de02-d415-4849-af84-77829f65b571.png)
+
+I used a swipe card here to navigate between my media players. Media Players are starting at line 29 and going until line 336. 
+
+The first one at line 29 activates Spotify Card at the bottom of the page (code starting from line 610). So I used a conditional card for activating the Spotify - Card. 
+
+<img src="https://user-images.githubusercontent.com/84282504/226583621-412ce6da-f19c-4f49-9c8e-c3dcbadb2980.png" width="250">
+
+The name of the boolean for displaying the Spotify Card is "input_boolean.modern_dashboard_spotify_card". 
+
+![image](https://user-images.githubusercontent.com/84282504/226584613-04be095a-3d2b-4126-b78c-eced460ed91e.png)
+
+As you can see when you tap the playlist chip once it activates the Spotify card. If you tap it again it hides the card. 
+
+![image](https://user-images.githubusercontent.com/84282504/226586064-1c8f7e11-a423-49ed-8f0b-069e767045e3.png)
+
+As you can see the conditional card is used here with the boolean I created. 
+
+There is also another tapping feature in this "Playlist chip"
+
+![image](https://user-images.githubusercontent.com/84282504/226586435-40cc0891-625c-4d66-812e-27330b7a6bff.png)
+
+As seein the picture I created another boolean named "input_boolean.modern_dashboard_spotify_card_hide_media_players". When you double tap the Playlist tap it hides  all the media players. 
+
+<img src="https://user-images.githubusercontent.com/84282504/226586758-ae2ad4f3-f9dd-46dd-9fea-a4321edda7e5.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/226586816-c55896eb-7e9b-49ec-8787-5fc86494acb3.png" width="250">
+
+
+
+
+
