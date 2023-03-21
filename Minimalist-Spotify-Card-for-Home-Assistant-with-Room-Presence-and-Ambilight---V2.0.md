@@ -135,5 +135,5 @@ In line 98 the css code lets the media player chip to feature a box shadow and c
 
 If there is nothing currently playing a welcome screen will activate. 
 
-
+<img src="https://user-images.githubusercontent.com/84282504/226495334-d192e575-a72f-4218-a733-9d0714e11a46.png" width="250">
 
