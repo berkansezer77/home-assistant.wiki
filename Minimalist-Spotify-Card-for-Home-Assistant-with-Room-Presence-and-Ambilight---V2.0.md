@@ -219,6 +219,21 @@ The media player card has a same understanding with the welcome page. It is appl
 
 ![gif5](https://user-images.githubusercontent.com/84282504/226632702-31eb669c-5581-4e08-9725-f4bf0841c1b1.gif)
 
+But when you change it back to 100px it blurs the whole image and only colors will be visible. 
+
+![gif6](https://user-images.githubusercontent.com/84282504/226633596-7a576964-db00-49a4-8be2-95ba07e40c81.gif)
+
+Since it uses the album cover, the colors on the page match perfectly with the music.
+
+"animation: Gradient 12s linear infinite;" is where the animation starts. change 12s to your like to slow or fast movements of the background picture. 
+
+"background-size: 70% 70%;" is the size of the background picture. If you change it to a number like "100% %100" the picture will grow and this will let the lights to cover all page. Try it yourself.
+
+Line 670 is the rotation path. 
+
+If you enjoy my work check out my other pojects and please star this page on github. 
+
+Enjoy....
 
 
 
