@@ -3,6 +3,8 @@ _**If you like you can support my work.**_
 <a href="https://www.buymeacoffee.com/berkansezer" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a> 
 
 <img src="https://user-images.githubusercontent.com/84282504/226495334-d192e575-a72f-4218-a733-9d0714e11a46.png" width="450">
+![gif1](https://user-images.githubusercontent.com/84282504/226496190-bda1461a-0d4b-4501-b7ed-c52d0dd717e5.gif)
+
 
 # Installation
 **How do I install this theme?**
@@ -21,7 +23,6 @@ Everything you need is in this wiki page. 🎉
 
 Well they are included as well. Just check below. 🎉
 ## Page Properties:
-<img src="https://user-images.githubusercontent.com/84282504/218132463-67a84862-12d5-4575-bbf6-b84ec9dfe18e.png" width="250">
 
 - Room Presence. Start the music in your last entered room
 - Media Player controls
