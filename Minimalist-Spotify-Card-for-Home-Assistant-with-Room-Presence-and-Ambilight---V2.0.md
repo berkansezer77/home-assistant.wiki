@@ -110,3 +110,26 @@ To reactivate the media player chips just click song name twice.
  
 ![gif4](https://user-images.githubusercontent.com/84282504/226589408-6e3ba928-2256-45cd-b11e-b8abb44c8acc.gif)
 
+### Media Player Chips: 
+
+Media player Chip codes are starting from line 66. They all have some basic features. If you have "Spotcast" service installed from hacs, you can start a music straight away with the clicked media player. 
+
+  
+![image](https://user-images.githubusercontent.com/84282504/226591154-c96d0c5f-7eee-483e-810b-5b6d56e1c34e.png)
+
+In line 77 a single tap action starts music on my Echo dot at living room(salon). A force start feature is also implemented.
+
+![image](https://user-images.githubusercontent.com/84282504/226591570-d123b51c-8904-4895-b2f7-b08a57bf7d42.png)
+
+A double tap also stops the media player from playing the music. 
+
+With the card mod I also added some css styles. 
+
+![image](https://user-images.githubusercontent.com/84282504/226591843-20b8e66d-e364-42d0-907b-64e1e1099971.png)
+
+In line 98 the css code lets the media player chip to feature a box shadow and changes inner color to black if its status is currently "playing". 
+
+![image](https://user-images.githubusercontent.com/84282504/226592120-57f1fd7e-28ef-4f9d-b43d-2f5b748df173.png)
+
+
+
