@@ -35,7 +35,6 @@ Well they are included as well. Just check below. 🎉
 - See which media player is currentlu playing
 - Rewind - Forward your music.
 - Developed on the basis of Amazon Echo devices but you can also use it with any other media player type.
-- Transfer your music into any of media players.
 - Can easily be installed with the given manual
 
 ## Before we start, we need some third party tools from Hacs:
