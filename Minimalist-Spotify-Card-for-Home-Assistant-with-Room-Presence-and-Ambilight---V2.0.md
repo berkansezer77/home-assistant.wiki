@@ -201,5 +201,24 @@ Reload Template entities in developers tools section of HA.
 Now everything is ready. When we press the play icon on the Play icon the music will automatically start on the last room we entered. Don't forget that we can also start music individually from the topbar media player icons. Just tap any media player icon you want the music to start and it will execute straight away. Double tapping the icon will also stop the media player. 
 
 
+## Media Player:
+
+When music starts a media player will appear in the page. That media player starts from the line 477. It will only appear when Spotify is on "Paused" or "Playing" status. This is because the media player has an album art cover. This album art cover only appears when Spotify is in "Paused" or "Playing" status. When it goes to "Idle" the album art disappears. So in my setup when it passed to idle the welcome screen will appear. 
+
+The media player has controls of play, pause,stop, next and volume. It is a mushroom based media player card. 
+
+Line 569 has the progress bar card. Due to mushroom media player has not progress bar but mini player does it is being used in here. 
+
+![image](https://user-images.githubusercontent.com/84282504/226630142-2724233b-bcb3-4290-9547-0f72fb0fcea2.png) 
+
+You can change the color of the bar in line 595. Just change "amber" to any color you like. 
+
+## Card Mode animation (line 641): 
+
+The media player card has a same understanding with the welcome page. It is applied to the whole card with the help of card mode. Card mode copies album art work. It creates a second one behind the album art cover. When you change line 654 "blur(100px)" to "blur(1px)" you can easily see the album art cover behind the media player. 
+
+![gif5](https://user-images.githubusercontent.com/84282504/226632702-31eb669c-5581-4e08-9725-f4bf0841c1b1.gif)
+
+
 
 
