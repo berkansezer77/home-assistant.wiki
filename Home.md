@@ -10,9 +10,11 @@ On this page, you can find the links of the different Home Assistant pages that 
 # Modern Dashboard Lite Version
 
 <img src="https://user-images.githubusercontent.com/84282504/229321319-b8bacabf-8d2a-4b48-8176-a2632cf95ec7.png" width="450">
-<img src="https://user-images.githubusercontent.com/84282504/229321875-9d08767a-cb03-4d1d-8c69-c2a27a1379cb.png" width="350">
+<img src="https://user-images.githubusercontent.com/84282504/229322661-fd1f176a-51e4-4bf9-a545-7eb2496caced.png" width="350">
 <img src="https://user-images.githubusercontent.com/84282504/229322058-5955f1b9-9df2-45aa-9127-eaa443c18337.png" width="350">
 <img src="https://user-images.githubusercontent.com/84282504/229322395-1c4367ae-471b-4a12-b166-954e4857261b.png" width="350">
+<img src="https://user-images.githubusercontent.com/84282504/229322682-f954c151-985b-47f9-89f1-edae6b666650.png" width="350">
+
 
 ## Code and the wiki: 
 
