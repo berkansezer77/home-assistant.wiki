@@ -16,6 +16,18 @@ On this page, you can find the links of the different Home Assistant pages that 
 
 [Minimalist Spotify Card Manual ](https://github.com/berkansezer77/home-assistant/wiki/Minimalist-Spotify-Card-for-Home-Assistant-with-Room-Presence-and-Ambilight---V2.0)
 
+# Modern Dashboard Lite Version
+
+<img src="https://user-images.githubusercontent.com/84282504/229321319-b8bacabf-8d2a-4b48-8176-a2632cf95ec7.png" width="450">
+<img src="https://user-images.githubusercontent.com/84282504/229321567-2462917d-da42-4578-ab69-51e0ff00b368.png" width="350">
+<img src="https://user-images.githubusercontent.com/84282504/229321875-9d08767a-cb03-4d1d-8c69-c2a27a1379cb.png" width="350">
+<img src="https://user-images.githubusercontent.com/84282504/229322058-5955f1b9-9df2-45aa-9127-eaa443c18337.png" width="350">
+<img src="https://user-images.githubusercontent.com/84282504/229322395-1c4367ae-471b-4a12-b166-954e4857261b.png" width="350">
+
+## Code and the wiki: 
+
+Coming Soon!!!!
+
 # Animated Alarm Control
 
 ![1](https://user-images.githubusercontent.com/84282504/225629408-8cba065a-7c61-4b35-a5a4-a2ee19f34461.gif)
