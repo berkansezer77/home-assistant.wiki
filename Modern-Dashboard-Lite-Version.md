@@ -34,6 +34,7 @@ This is a single page design but it has many hidden sections and contains all th
 
 - One single page for your home.
 - Wonderful colors.
+- Ambilight effect on everywhere.
 - Glowing lights all around the page, dynamic to the state of the devices. 
 - Hidden sections through Swipe Card. 
 - Shows the room, with the most recent motion recorded with photos
@@ -90,35 +91,42 @@ This Project has been dividen into 5 main parts for easy editing.
 
 ## Codes: 
 
-- [Part 1](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/page-code-part-1)
-- [Part 2](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/page-code-part-2)
-- [Part 3](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/page-code-part-3)
-- [Part 4](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/page-code-part-4)
-- [Part 5](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/page-code-part-5)
+- [Part 1](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-1)
+- [Part 2](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-2)
+- [Part 3](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-3)
+- [Part 4](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-4)
+- [Part 5](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-5)
 
-### General Raw Config File: 
-(11575 Lines)
+### General Raw Config File: (11575 Lines)
 
 - [Raw Config](https://github.com/berkansezer77/home-assistant/commit/e05afb6a9d50df21fcdabde63b8978e09f0eae43)
 
-## Screenshots: 
-
-<img src="https://user-images.githubusercontent.com/84282504/226496244-d3505e0e-7c88-46b0-aa0d-1681512bb89c.gif" width="250">
-<img src="https://user-images.githubusercontent.com/84282504/226495338-6b36471c-b58d-4911-8d5b-d1ba5b5aa70a.png" width="250">
-<img src="https://user-images.githubusercontent.com/84282504/226581606-1c9a2ec3-d4ae-4171-9b5d-89b61d33fc64.gif" width="250">
-
-
-
 ## Download Multimedia files:
 
+- Files are located at: [Multimedia files](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/md-lite.zip) 
+Size: 15mb 
 
-- Files are located at: [Multimedia files](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/spotify-card.zip)
+## Screenshots: 
 
-Page Code: 
+<img src="https://user-images.githubusercontent.com/84282504/230177840-b167c6e2-c66c-494f-90e7-d8284b166eab.png" width="350">
+<img src="https://user-images.githubusercontent.com/84282504/230177862-a638a128-f25d-4a0f-ba42-02dc4c5afc3f.png" width="350">
+<img src="https://user-images.githubusercontent.com/84282504/230177912-411ee73e-28c1-44ca-8901-daeebe371fee.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177919-8b18f539-a7eb-4a8d-becd-997faac0258c.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177924-3ca019a3-9deb-42c8-8f5d-ff4a20d478c6.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177926-1ca3d9e2-d000-4a72-9931-a5070e55ab16.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177929-cfa08b9d-14e7-483a-be66-d507f9d1f16f.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177930-3f98a524-6539-4a59-a55b-c065e283b8cd.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177964-9334c161-9705-4e81-ac33-fa6a797b9555.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177971-88f90ceb-9e3e-4ff5-ae34-e9fcda0ab5a5.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177974-075dc91a-6ebc-4978-a8c5-c07a87a60bfe.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177976-126c36ca-4555-45b2-bb3c-3a33990412b9.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177978-5baded75-69d3-4b87-88ba-60b5291c2ddb.png" width="250">
+<img src="https://user-images.githubusercontent.com/84282504/230177984-b565f3e5-2b44-4635-b159-57facf264dcc.png" width="250">
 
-- To install the page you need this code: [Page Code](https://github.com/berkansezer77/home-assistant/blob/main/pages/spotify-card-v2/page-code)
 
-## Manual:
+
+
+
 
 
 
