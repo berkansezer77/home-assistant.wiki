@@ -91,11 +91,11 @@ This Project has been dividen into 5 main parts for easy editing.
 
 ## Codes: 
 
-- [Part 1](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-1)
-- [Part 2](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-2)
-- [Part 3](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-3)
-- [Part 4](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-4)
-- [Part 5](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-5)
+- [Part 1](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/page-code-part-1)
+- [Part 2](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/page-code-part-2)
+- [Part 3](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/page-code-part-3)
+- [Part 4](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/page-code-part-4)
+- [Part 5](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/page-code-part-5)
 
 ### General Raw Config File: (11575 Lines)
 
