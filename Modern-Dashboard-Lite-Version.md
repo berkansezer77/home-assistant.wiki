@@ -54,7 +54,7 @@ This is a single page design but it has many hidden sections and contains all th
 - Media Player control
 - Room cards. 
 - Light control based on room presence
-- Multimedia files are included. I have also added additional multimedia files for you customise your screen. 
+- Multimedia files are included. I have also added additional multimedia files for you to customise your screen. 
 - Installation manual for every part. The manuel overviews the code line by line.
 
 
