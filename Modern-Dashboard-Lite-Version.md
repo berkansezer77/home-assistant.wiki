@@ -82,11 +82,11 @@ You will also need the Spotify integration to be installed in Home Assistant.
 
 This Project has been dividen into 5 main parts for easy editing. 
 
-- [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive)
-- [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive)
-- [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive)
-- [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive)
-- [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive)
+- [Manual Part 1](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-1)
+- [Manual Part 2](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-2)
+- [Manual Part 3](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-3)
+- [Manual Part 4](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-4)
+- [Manual Part 5](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Lite---Part-5)
 
 
 ## Codes: 
