@@ -2,7 +2,7 @@ _**If you like you can support my work.**_
 
 <a href="https://www.buymeacoffee.com/berkansezer" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a> 
 
-<img src="https://user-images.githubusercontent.com/84282504/230177840-b167c6e2-c66c-494f-90e7-d8284b166eab.png" width="350">
+<img src="https://user-images.githubusercontent.com/84282504/230177862-a638a128-f25d-4a0f-ba42-02dc4c5afc3f.png" width="350">
 
 
 # ### # Installation
