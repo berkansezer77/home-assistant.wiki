@@ -88,4 +88,7 @@ Line 486 is where I sent my mobile phone(iOS) a emergency sms to make sound on p
                                               volume: 1
 ```
 
-With the above code starting at line 489 I can use this service to notify my companion app at my phone. 
+With the above code starting at line 489 I can use this service to notify my companion app at my phone. Rhysb also added some little information to the css code explaining what the line is for. 
+
+![image](https://user-images.githubusercontent.com/84282504/230478247-50732e9a-cb02-4333-a873-e0deb70bea7b.png)
+
