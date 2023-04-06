@@ -422,6 +422,30 @@ So when you have multiple room lights turned on you may have some difficulties t
 
 ![2gif](https://user-images.githubusercontent.com/84282504/230497888-2322706a-e04e-4687-93e8-e5afa6a8a1cd.gif)
 
+Now the light cards are colored. 
+
+![image](https://user-images.githubusercontent.com/84282504/230498040-1e2283e6-5f29-46ff-a36e-e9f203b51260.png)
+
+I used specific colors for different rooms. The color for the living room is blue. 
+
+![image](https://user-images.githubusercontent.com/84282504/230498179-47869804-a987-452d-98e7-107c45a7c4cb.png)
+
+You can change the color from Line 2684. The rgba color code is easy to find. Just write color picker to Google and replace the first three lines to color picker at google. 
+
+![image](https://user-images.githubusercontent.com/84282504/230498423-9f806dde-cd68-42a0-95a3-910acafbb927.png)
+
+![image](https://user-images.githubusercontent.com/84282504/230498461-4b37fa08-b4c2-4b00-b49c-7397e1847b63.png)
+
+On Line 4199 I created a light card for my switch. If you can notice, this card has no light card because it is a switch. 
+
+I also created cards for my devices like water heating. Line 4119 represents my water heater.  
+
+![image](https://user-images.githubusercontent.com/84282504/230498881-ac99eb6d-aa0b-490d-9d74-0b5f78a9c5ab.png)
+
+this line shows the device when water heater is not boiling water. But Line 4159 will be shown if the heater is boiling water and the water heater picture will turn into red from white.
+
+So this is the part one. Part 2 is also coming soon.
+
 
 
 
