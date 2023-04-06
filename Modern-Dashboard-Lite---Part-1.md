@@ -417,7 +417,10 @@ Line 2671 is where the css magic happens. As you can see my cards have no backgr
 
 ![image](https://user-images.githubusercontent.com/84282504/230496820-9eed7754-bbe7-469a-b008-df610c3e6fe0.png)
 
-So when you have 
+So when you have multiple room lights turned on you may have some difficulties to identify which light belongs to which room. Don't worry I have also implemented a secret boolean to prevent this. As you can see on line 2676 a boolean will change the color of the light to the color of the specific room. The boolean I used here is named "input_boolean.modern_dashboard_lights_background_light" and this is being activated through a single click to the light picture. 
+
+
+![2gif](https://user-images.githubusercontent.com/84282504/230497888-2322706a-e04e-4687-93e8-e5afa6a8a1cd.gif)
 
 
 
