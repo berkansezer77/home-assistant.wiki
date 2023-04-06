@@ -31,6 +31,10 @@ Your configuration sample should be like for Kiosk mode to function properly.
 
 ![image](https://user-images.githubusercontent.com/84282504/230361805-2d5ca6bc-9f1d-4320-9042-69d159002892.png)
 
+Line 38 is the place where person card starts. First card is for myself. I used browser mode to display this card. When you click the person chip a browser mode popup appear and person card will be inside of that popup. 
+
+![image](https://user-images.githubusercontent.com/84282504/230362338-49617c39-87f4-4c79-aabf-28beaf5bc957.png)
+
 
 
 
