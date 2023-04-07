@@ -35,27 +35,27 @@ This is a single page design but it has many hidden sections and contains all th
 - One single page for your home.
 - Wonderful colors.
 - Ambilight effect on everywhere.
-- Glowing lights all around the page, dynamic to the state of the devices. 
-- Hidden sections through Swipe Card. 
-- Shows the room, with the most recent motion recorded with photos
+- Glowing lights all around the page, dynamic to the state of the devices.
+- Hidden sections through Swipe Card.
+- Last motion detected room is shown with art effected pictures
 - Secret Light Control.
 - Exclusive person card (Thanks to Rhysb).
 - Animated design.
-- Live dynamic cards. 
-- Individual light control. Easy to change light attributes with card. 
-- Live Android Tv control with remote. See what is on your screen. 
+- Live dynamic cards.
+- Individual light control. Everything you need for controlling your lights in your house.
+- Live Android Tv control with remote. See what is on your TV screen.
 - Full page display thanks to Kiosk Mode.
 - Netflix Card (Start shows on your Android Tv from your Dashboard)
 - What to wear suggestions (with pictures) for your home depending on house temperature.
 - Animated Weather Card.
-- Easy calendar and camera access. 
+- Easy calendar and camera access.
 - Live birthday Card with pictures.
 - Animated Spotify Card.
-- Media Player control
-- Room cards. 
-- Light control based on room presence
-- Multimedia files are included. I have also added additional multimedia files for you to customise your screen. 
-- Installation manual for every part. The manuel overviews the code line by line.
+- Control all your Media Players
+- Room cards.
+- Light control based on room presence. Close all house lights expect the room you are in.
+- Multimedia files are included. I have also added additional multimedia files for you to customise your screen.
+- Installation manual for every part. The manuel overviews the code line by line. Even the templates are given and briefly explained.
 
 
 ## Before we start, we need some third party tools from Hacs:
