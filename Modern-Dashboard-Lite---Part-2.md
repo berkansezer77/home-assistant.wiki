@@ -188,3 +188,51 @@ Clicking on the picture will toggle "input_boolean.modern_dashboard_vitrin_motio
 
 ![3gif](https://user-images.githubusercontent.com/84282504/230716910-bed51319-2a02-401c-81c5-60b3d76037b3.gif)
 
+Line 81 is the play icon.
+
+![image](https://user-images.githubusercontent.com/84282504/230716997-1b9bf416-7f1d-4261-b9d7-c8047b0da78b.png)
+
+This icon has one simple function. It plays music on the last motion detected room meaning the room you are in. Of course this will be useful if you are alone in the house. If there are other people last motion detected room will consistently change. But even in that case you can use media players in this card to start or stop music. 
+
+So Play button has 2 conditions to appear in the page. 
+
+1)  "input_boolean.modern_dashboard_simple_version_spotify_update_status" should be off meaning spotify should not be playing anything. 
+2)  "input_boolean.modern_dashboard_spotify" Spotify page should be on meaning tv section must be off.
+
+Line 92 is where an input button is being used for playing the music. When you press the the play icon the button will activate an automation. 
+
+[Room Presence Spotify Automation ](https://github.com/berkansezer77/home-assistant/blob/main/pages/modern-dashboard/room-presence-spotify-automation)
+
+You can find the automation above and change it to your like. After that the play button will be able to play the music on the room where motion is last detected. 
+
+Line 113. Now we have the media player card here. 2 Conditions 
+
+1) Spotify should be playing
+2) Spotify boolean should be on
+
+input_boolean.modern_dashboard_simple_version_spotify_update_status is being explained in the upper parts of this manual. So it is easy to implement. 
+
+Line 208 is the place for progress bar. Because the mushroom media player has no progress a mini media player is being used here. 
+
+![image](https://user-images.githubusercontent.com/84282504/230718182-cf00615a-e2ab-4893-bd7a-76438f0d24ef.png)
+
+Line 251 it is the place where Spotify card displays. It is being activated with "input_boolean.modern_dashboard_spotify_card" and this booleans is activated through  a single click to playlist icon.
+
+![image](https://user-images.githubusercontent.com/84282504/230718240-41ff356d-a0cb-4d85-b76f-482653411607.png)
+
+Line 284 is where css magic happens starts.
+
+Line 300. I placed a code here to deactivate all the ambilight features behind the cards when alarm is on "arming" or "armed" status. 
+
+So normally the card will show like this : 
+
+![image](https://user-images.githubusercontent.com/84282504/230718320-e9978c7b-e3d0-4968-a65f-854e24c0cdec.png)
+
+But when alarm is activated : 
+
+![image](https://user-images.githubusercontent.com/84282504/230718331-1527bc1f-b143-406b-a0af-6001544e8131.png)
+
+
+ 
+
+
