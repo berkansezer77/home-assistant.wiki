@@ -111,5 +111,80 @@ Okay now Spotify section in itself has 3 main parts.
 
 ![image](https://user-images.githubusercontent.com/84282504/230716041-9eb0e53e-28e7-4d6f-8b7c-19aeabd90a8c.png)
 
+You can display room cards here by simply clicking the dog icon. Line 19 is the place where we achieve this. A boolean again is being used here named "input_boolean.modern_dashboard_vitrin_motion_gif" 
 
+## Room Presence Motion
+
+Line 26 consists the pictures of the rooms. Let's examine the template here : 
+
+```ruby
+            {% if is_state('input_boolean.modern_dashboard_vitrin_motion_gif',
+            'on') and is_state('sensor.recent_motion1', 'Soyunma Odası Sensor
+            Motion') %}
+              /local/png/md-lite/art/giysi.jpg
+```
+Okay here is two conditions for a room card to appear on the screen.
+
+1) 'input_boolean.modern_dashboard_vitrin_motion_gif' should be on. 
+2) "sensor.recent_motion1" should point Soyunma Odası Sensor Motion
+
+Let's explain the second one briefly. I have hue motion sensors in my house. So I created a template sensor to know which room has the last motion detected status. 
+
+To create this sensor first group your motion sensors(can be different brands) from the UI(helpers section) and then just enter the above line into sensor.yaml 
+
+```ruby
+- platform: template
+  sensors:
+    recent_motion1:
+      friendly_name: 'Recent Motion'
+      value_template: >-
+        {% set x = expand('binary_sensor.hue_motion_sensors')
+                    | selectattr('state', 'eq', 'on')
+                    | sort(reverse=true, attribute='last_changed')
+                    | list %}
+        {% if (x | count > 0) and (((as_timestamp(now()) - as_timestamp(x[0].last_changed)) | int) < 1) %}
+          {% if (area_name(x[0].entity_id) != None) %}
+            {{ area_name(x[0].entity_id) }}
+          {% else %}
+            {{ x[0].name }}
+          {% endif %}
+        {% else %}
+          {{ states('sensor.recent_motion1') }}
+        {% endif %}
+``` 
+Okay after refreshing template entites on developers tools 
+![image](https://user-images.githubusercontent.com/84282504/230716463-77679e47-ff8a-4867-bf12-eafdf640cfb4.png)
+
+a new sensor will appear as "sensor.recent_motion1". This new sensor will tell you which room has the last motion detected.
+
+When you check from developers tools - states. The new sensor will show the name of the sensor where last motion is detected. 
+
+![image](https://user-images.githubusercontent.com/84282504/230716545-03c0bd98-639e-4dc9-9894-c0b7599e9060.png)
+
+Son in my case it is "Ofis Sensor Motion" which is the name of my office Hue sensor. 
+
+![image](https://user-images.githubusercontent.com/84282504/230716588-03a6081f-d539-4e65-ab43-863b4407e0b8.png)
+
+This how you create a room presence sensor. 
+
+So let's go back to the code. 
+
+Line 31
+
+```ruby
+            {% elif is_state('input_boolean.modern_dashboard_vitrin_motion_gif',
+            'on') and is_state('sensor.recent_motion1', 'Ofis Sensör Motion') %}
+              /local/png/md-lite/art/ofis.JPG
+```
+
+This will turn on office picture if the last motion is being detected at there. The outcome should be like this. 
+
+![image](https://user-images.githubusercontent.com/84282504/230716703-c7012e6e-e768-49ce-916a-2b1c5591af07.png)
+
+So as long as "input_boolean.modern_dashboard_vitrin_motion_gif" is on you can see motion detected room pictures and it will be dynamic meaning it will always refresh.
+
+Clicking on the picture will toggle "input_boolean.modern_dashboard_vitrin_motion_gif" and will turn it off so the dog icon will re appear again.
+
+
+![3gif](https://user-images.githubusercontent.com/84282504/230716910-bed51319-2a02-401c-81c5-60b3d76037b3.gif)
 
