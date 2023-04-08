@@ -257,6 +257,40 @@ but if you change blur(70px) value on line 306 to blur(0px) then you will see th
 
 So this is the trick here. A blurred image created from the main image will make the ambilight effect when blurred. 
 
+Line 416 is the place where menu under the image will start. 
 
+![image](https://user-images.githubusercontent.com/84282504/230719915-38c98563-13e3-4f66-875e-e63da7720ac5.png)
+![image](https://user-images.githubusercontent.com/84282504/230719923-68ee42a1-bf4c-41fb-a21a-71e260947c8d.png)
+
+You can swipe between the menus. Main menu will open spotify and the other one is the sub menu of spotify including the media players. The playlist here(line 550) opens the spotify card below. 
+
+![image](https://user-images.githubusercontent.com/84282504/230720033-0162d990-c7fb-4867-b9bb-8a40fb4ecd97.png)
+
+Other lines include the media players at my home. Single tap will start spotcast and double tap will stop the media player from playing whatever it is playing. 
+
+Line 878 is where the TV section starts. 
+
+There is no need to explain every single code here because a manual on this allready exist. 
+
+Please check my "Live TV with remote controller for Home Assistant" project at 
+
+https://github.com/berkansezer77/home-assistant/wiki/Live-TV-with-remote-controller-for-Home-Assistant
+
+A manual is detaiily explaining the codes used in this section. 
+
+line 1022 is the place where a sub menu and menu will be displayed just like in Line 416.
+
+![image](https://user-images.githubusercontent.com/84282504/230720642-eca7b1b8-53de-42cf-a457-8ac2062da78b.png)
+![image](https://user-images.githubusercontent.com/84282504/230720646-da52c7b9-c648-495f-9af5-5823344385e6.png)
+
+on Line 1329 I place firemote remote to control the tv. You can access the remote by swiping from right to left 
+
+![image](https://user-images.githubusercontent.com/84282504/230720692-9da304b8-6904-4385-91fa-53934b151df2.png)
+
+Line 1372 is the end line css for all card display. 
+
+Line 1388 will place a background to the card if the android tv is on. 
+
+![image](https://user-images.githubusercontent.com/84282504/230720755-6f973a60-7ef4-457c-9089-66b4bc63db05.png)
 
 
