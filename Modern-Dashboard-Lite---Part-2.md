@@ -232,7 +232,31 @@ But when alarm is activated :
 
 ![image](https://user-images.githubusercontent.com/84282504/230718331-1527bc1f-b143-406b-a0af-6001544e8131.png)
 
+Other sections will transform a secret blurred image behind the room cards to visualize the experience. 
 
- 
+For example : 
+
+
+```ruby
+          {% elif is_state('input_boolean.modern_dashboard_vitrin_motion_gif', 'on') and is_state('sensor.recent_motion1', 'Ofis Sensör Motion') %}
+            background: url('/local/png/md-lite/art/ofis.JPG') center no-repeat; 
+            animation: Gradient 12s linear infinite;
+            box-shadow: none; 
+            filter: blur(70px) saturate(200%);
+            border: none !important;
+            background-size: 80% 80%;
+            position: absolute;
+``` 
+With this code on Line 302, if the last motion detected room is Office the pictures should look like this 
+
+![image](https://user-images.githubusercontent.com/84282504/230719760-ca8723db-72fe-4531-9018-89c79af50d6a.png)
+
+but if you change blur(70px) value on line 306 to blur(0px) then you will see the background like this : 
+
+![image](https://user-images.githubusercontent.com/84282504/230719799-cc8ffdc5-f20e-476d-9ab0-6744c03f335a.png)
+
+So this is the trick here. A blurred image created from the main image will make the ambilight effect when blurred. 
+
+
 
 
