@@ -278,3 +278,6 @@ action:
 mode: single
 
 ```
+5) Music Follow - input_boolean.notify_home7
+
+My music follows me around the houuse. I use a simple automation for that. 
