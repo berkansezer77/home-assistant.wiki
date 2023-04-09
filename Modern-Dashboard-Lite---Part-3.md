@@ -18,7 +18,7 @@ First boolean list used here.
 
 Every button has different functions and belongs to automations running in the background. 
 
-Sleep - input_boolean.notify_home3
+# Sleep - input_boolean.notify_home3
 
 Puts the into slepp mode.
 
@@ -131,7 +131,7 @@ action:
 mode: single
 
 ```
-2 - Movie Time - input_boolean.notify_home 
+# 2 - Movie Time - input_boolean.notify_home 
 
 When something on Android TV starts playing on certain streaming services, the living room lights will change to movie time. 
 
@@ -176,7 +176,7 @@ mode: single
 ```
 When playing it will activate scene "Movie Time". when paused it will change the lights to ambiance mode by activating "Scene Ambiance". Just create your scenes and use in this automation. 
 
-3) TRV Open - input_boolean.trv_close_open
+# 3) TRV Open - input_boolean.trv_close_open
 
 Changes my TRV controls between 5 - 45. 
 
@@ -237,7 +237,7 @@ mode: single
 ```
 I control my heating with this chip. You can also automate it to turn off upon leaving your house.
 
-4) Alarm - input_boolean.notify_home4
+# 4) Alarm - input_boolean.notify_home4
 
 No need for keypads or anything else. I turn on and off my alarm using this button. 
 
@@ -278,7 +278,7 @@ action:
 mode: single
 
 ```
-5) Music Follow - input_boolean.notify_home7
+# 5) Music Follow - input_boolean.notify_home7
 
 My music follows me around the houuse. I use a simple automation for that. 
 
@@ -399,11 +399,11 @@ mode: single
 
 ```
 
-6) Face Recognition. 
+# 6) Face Recognition. 
 
 This is a very complex subject. I am using face recognition on my house. It helps me to unlock my door key while entering the house. I am running the system on a seperate machine with docker and seperate version of Home Assistant. The connection is done with "Remote Home Assistant" integration. I will make a detailed explanation of this later. 
 
-7) Traffic Mode
+# 7) Traffic Mode
 
 Okay this template is simple but I will explain deeply. 
 
