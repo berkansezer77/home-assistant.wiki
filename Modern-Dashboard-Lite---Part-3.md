@@ -405,3 +405,301 @@ This is a very complex subject. I am using face recognition on my house. It help
 
 7) Traffic Mode
 
+Okay this template is simple but I will explain deeply. 
+
+First everything is connected to a boolean named "input_boolean.trafik_ev_is". There are three automations and one template sensor running in the background. All of them are pretty easy. 
+
+1) Template sensor : 
+
+This sensor writes the name of the last motion detected sensor. First group your motion sensors from the helpers section in Home Assistant. I have grouped mine under the name "binary_sensor.hue_motion_sensors". 
+
+![image](https://user-images.githubusercontent.com/84282504/230787646-79ddfa18-bad1-4965-8e2a-93c6ccd18040.png)
+
+![image](https://user-images.githubusercontent.com/84282504/230787660-de4a2f53-3519-4f0c-81dd-42fe372aeef3.png)
+
+so after adding this group you should see your new sensor "binary_sensor.hue_motion_sensors". 
+
+now write down your code into your sensor.yaml 
+
+
+```ruby
+- platform: template
+  sensors:
+    recent_motion1:
+      friendly_name: 'Recent Motion'
+      value_template: >-
+        {% set x = expand('binary_sensor.hue_motion_sensors')
+                    | selectattr('state', 'eq', 'on')
+                    | sort(reverse=true, attribute='last_changed')
+                    | list %}
+        {% if (x | count > 0) and (((as_timestamp(now()) - as_timestamp(x[0].last_changed)) | int) < 1) %}
+          {% if (area_name(x[0].entity_id) != None) %}
+            {{ area_name(x[0].entity_id) }}
+          {% else %}
+            {{ x[0].name }}
+          {% endif %}
+        {% else %}
+          {{ states('sensor.recent_motion1') }}
+        {% endif %}
+
+```
+
+After that refresh "Template Entites" from developers tools > Yaml sectıon
+
+![image](https://user-images.githubusercontent.com/84282504/230787895-ad135b1f-5a16-4f92-bb8b-d229f4efa48c.png)
+
+Now you should have a new sensor called "sensor.recent_motion1" this wll show you the name of the last motion detected sensor
+
+![image](https://user-images.githubusercontent.com/84282504/230788109-22c363b4-c8f2-42d8-8860-3f401e85493f.png)
+
+Okay we are all set now lets go to our traffic sensor. 
+
+First of all you need to have a "Travel Time" integration installed. I have "Google Maps Travel Time" installed. Alternatively you can use "Waze" or "Here Maps" integrations. 
+
+First we neeed to create our first automation to make the announcement of the current travel time to our commute. 
+
+```ruby
+alias: Trafik - First Time Boolean on Announce
+description: ""
+trigger:
+  - platform: state
+    entity_id:
+      - input_boolean.trafik_ev_is
+    to: "on"
+condition: []
+action:
+  - service: notify.alexa_media
+    data:
+      target: >-
+        {% if is_state('sensor.recent_motion1', 'Soyunma Odası Sensor Motion')
+        %}
+            media_player.bedroom_echo
+        {% elif is_state('sensor.recent_motion1', 'Ofis Sensör Motion') %}
+           media_player.office_dot
+        {% elif is_state('sensor.recent_motion1', 'Salon Sensör motion') %}
+           media_player.berkan_s_echo_dot
+        {% elif is_state('sensor.recent_motion1', 'Mutfak Hareket Sensörü
+        motion') %}
+           media_player.berkan_s_2nd_echo_dot
+        {% elif is_state('sensor.recent_motion1', 'Yatak Odası Sensor Motion')
+        %}
+           media_player.bedroom_echo
+        {% elif is_state('sensor.recent_motion1', 'Banyo Sensor Motion') %}
+          media_player.bathroom_dot
+        {% elif is_state('sensor.recent_motion1', 'Antre Hue Hareket Sensörü')
+        %}
+          media_player.berkan_s_echo_dot
+        {% else %}
+          media_player.berkan_s_echo_dot
+        {% endif %}
+      message: >-
+        Currently taffic to work looks 
+               {% if states("sensor.google_ev_is") | float >= 45 %}Terrible
+              {% elif states("sensor.google_ev_is") | float < 45 and states("sensor.google_ev_is") | float >= 35 %}slow
+             
+              {% elif states("sensor.google_ev_is") | float < 35 and states("sensor.google_ev_is") | float >= 1 %}pretty good. 
+                
+              {% else %}
+                No idea
+              {% endif %}
+        It takes {{ states.sensor.google_ev_is.attributes.duration_in_traffic }}
+        to get there.
+      data:
+        type: announce
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 2
+      milliseconds: 0
+  - service: notify.colakgenel
+    data:
+      title: Merhaba
+      message: ""
+      data:
+        photo:
+          - file: www/png/md-lite/traffic.jpg
+            caption: >-
+
+              İşe olan uzaklığın tam olarak
+              {{states.sensor.google_ev_is.attributes.duration_in_traffic }}. 
+              Trafik  {% if states("sensor.google_ev_is") | float >= 45
+              %}Felaket {% elif states("sensor.google_ev_is") | float < 45 and
+              states("sensor.google_ev_is") | float >= 35 %}yavaş {% elif
+              states("sensor.google_ev_is") | float < 35 and
+              states("sensor.google_ev_is") | float >= 1 %}akıcı.  {% else %}
+                No idea
+              {% endif %}
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 5
+      milliseconds: 0
+  - service: automation.turn_off
+    data:
+      stop_actions: false
+    target:
+      entity_id: automation.atrafik_ev_first_time_boolean_on_announce
+mode: single
+
+
+```
+
+
+Okay so this is simple. When the boolean is turned on 
+
+![image](https://user-images.githubusercontent.com/84282504/230788418-f373dd08-d84b-4c25-b254-f22cb91876f7.png)
+
+Then it makes announcement on my media players(I am using Alexa integration) 
+
+But there is a catch here. As a target device we use the template sensor we created. sensor.recent_motion1 uses the last room where motion detected. So let's say as an example if the last room where motion detected was "Office" then the announcement will be made throught the media player located at the office. 
+
+![image](https://user-images.githubusercontent.com/84282504/230788511-b58132a0-8f78-4039-8784-53e5440bd48f.png)
+
+Let's say you are in a room where there is no media player. Don't worry you can then locate the announcement to the nearest room. For example in my dressing room I have no media players present, so I choose my bedroom media player next door to make the announcement. This way I can easily hear the announcement. 
+
+![image](https://user-images.githubusercontent.com/84282504/230788569-3aac05a4-fea8-435f-8501-a6b99b50b575.png)
+
+Message is a template. Very easy. If the sensor of the travel time value is under 45 Alexa will read it as "Terrible" if it is over 35 it will be considered as Slow. 
+
+Second service here will inform me about the traffic time from instagram as well. You need to have Telegram Home Assistant integration to be installed as well. 
+
+![image](https://user-images.githubusercontent.com/84282504/230790202-564bbe00-02f6-49d5-ba29-60b0e178b531.png)
+
+
+So we now heard and read the announcement of our Traffic Time. Now it is time for Home Assistant to constantly check the traffice until the button is turned off. We need a second automation for that.
+
+```ruby
+alias: Trafik - Ev - İş Duyuru
+description: ""
+trigger:
+  - platform: template
+    value_template: "{{ 1 < states('sensor.google_ev_is')|float(0) < 35 }}"
+    id: "35"
+  - platform: template
+    value_template: "{{ 35 < states('sensor.google_ev_is')|float(0) < 46 }}"
+    id: "45"
+condition:
+  - condition: state
+    entity_id: input_boolean.trafik_ev_is
+    state: "on"
+action:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: "35"
+        sequence:
+          - service: notify.alexa_media
+            data:
+              target: media_player.everywhere
+              message: >-
+                Currently taffic to work looks 
+                       {% if states("sensor.google_ev_is") | float >= 45 %}Terrible
+                      {% elif states("sensor.google_ev_is") | float < 45 and states("sensor.google_ev_is") | float >= 35 %}slow
+                     
+                      {% elif states("sensor.google_ev_is") | float < 35 and states("sensor.google_ev_is") | float >= 1 %}pretty good. 
+                        
+                      {% else %}
+                        No idea
+                      {% endif %}
+                It takes {{
+                states.sensor.google_ev_is.attributes.duration_in_traffic }} to
+                get there.
+              data:
+                type: announce
+          - service: notify.telegrambot
+            data:
+              title: Merhaba
+              message: ""
+              data:
+                photo:
+                  - file: www/png/traffic.png
+                    caption: >-
+                      İşe olan uzaklığın tam olarak {{
+                      states.sensor.google_ev_is.attributes.duration_in_traffic
+                      }}.  {% if
+                      states.sensor.google_ev_is.attributes.duration_in_traffic|float
+                      < 35 -%}
+                         Trafik açık gözüküyor
+                      {% elif
+                      states.sensor.google_ev_is.attributes.duration_in_traffic|float
+                      > 45 -%}
+                        Trafik Yoğun. Çıkmak için biraz daha bekleyebilirsin.
+                      {%- endif %}
+      - conditions:
+          - condition: trigger
+            id: "45"
+        sequence:
+          - service: notify.alexa_media
+            data:
+              target: media_player.everywhere
+              message: >-
+                Currently taffic to work looks 
+                       {% if states("sensor.google_ev_is") | float >= 45 %}Terrible
+                      {% elif states("sensor.google_ev_is") | float < 45 and states("sensor.google_ev_is") | float >= 35 %}slow
+                     
+                      {% elif states("sensor.google_ev_is") | float < 35 and states("sensor.google_ev_is") | float >= 1 %}pretty good. 
+                        
+                      {% else %}
+                        No idea
+                      {% endif %}
+                It takes {{
+                states.sensor.google_ev_is.attributes.duration_in_traffic }} to
+                get there.
+              data:
+                type: announce
+          - service: notify.colakgenel
+            data:
+              title: Merhaba
+              message: ""
+              data:
+                photo:
+                  - file: www/png/md-lite/traffic.jpg
+                    caption: >-
+
+                      İşe olan uzaklığın tam olarak
+                      {{states.sensor.google_ev_is.attributes.duration_in_traffic
+                      }}.  Trafik  {% if states("sensor.google_ev_is") | float
+                      >= 45 %}Felaket {% elif states("sensor.google_ev_is") |
+                      float < 45 and states("sensor.google_ev_is") | float >= 35
+                      %}yavaş {% elif states("sensor.google_ev_is") | float < 35
+                      and states("sensor.google_ev_is") | float >= 1 %}akıcı. 
+                      {% else %}
+                        No idea
+                      {% endif %}
+    default: []
+mode: single
+```
+This automation constantly checks the traffic at the background and informs you under two conditions which is when traffic travel time is below 35 and 45. And again it notifies through a telegram message as well. 
+
+So as a final step we need to tie the booleand into the automations. 
+
+```ruby
+alias: Boolean - Traffic
+description: ""
+trigger:
+  - platform: state
+    entity_id:
+      - input_boolean.trafik_ev_is
+    id: first
+    to: "on"
+condition: []
+action:
+  - service: automation.turn_on
+    data: {}
+    target:
+      entity_id: automation.atrafik_ev_first_time_boolean_on_announce
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 2
+      milliseconds: 0
+  - service: automation.trigger
+    data: {}
+    target:
+      entity_id: automation.atrafik_ev_first_time_boolean_on_announce
+mode: single
+
+
+```
+
+So when the boolean in on, this automation will activate the first shared automation. It will announce the traffice time according to the room you are in. The second automation will also listen to the traffic and will onlu make announcement when traffic is less then 45 or 35. When the boolean is off nothing will be scanned or send as voice or text message.  
