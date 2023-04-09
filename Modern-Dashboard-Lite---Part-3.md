@@ -703,3 +703,62 @@ mode: single
 ```
 
 So when the boolean in on, this automation will activate the first shared automation. It will announce the traffice time according to the room you are in. The second automation will also listen to the traffic and will onlu make announcement when traffic is less then 45 or 35. When the boolean is off nothing will be scanned or send as voice or text message.  
+
+# 8) Guest Mode : 
+
+My house normally has a system shaped according to the living space of a single person. Many automations I use works in this direction. But of course, sometimes when guests come to the house or in other words, when there is more than one person, things get a little bit more complicated. For this reason, I use the Guest mode and by connecting it to a button, I make it active when a guest arrives.
+
+I use Guest mode in a very complex way. It is involved in many automations. To give an example it disables light automation. 
+
+So what is a light automation ? I have created an automiton group for controlling my lights automatically. For example when I enter a room that room motion sensor detects my presence and turns on the lights in that room. At the same time it also turns off the lights in other rooms because I can not be in two places at the same time. So this logic works very well for single person. But when there are more then 1 people this automation won't work. You will need presence sensors to create much more complex automations for light controls. Son in theory this guest mode generally turns off my light automations. It is also connected to Alexa so I can command it with my voice. 
+
+It is also being used in my zone automations as well. When Guest mode is turned on and when I leave home, the house will not execute "goodbye mode" which turns off my lights, arms my alarm and turns of every single device. So with guest mode, goodbye mode is cancelled as well. 
+
+# 9) Air Condition Mode for Summer
+
+This button actvates an automation for my bedroom air condition. Simply it controls the air condition during night sleep. 
+
+```ruby
+alias: "Otomatik - Klima Yatak Odası "
+description: ""
+trigger:
+  - platform: numeric_state
+    entity_id: sensor.hue_motion_temp_yatak_odasi
+    id: düşük
+    below: "26.1"
+  - platform: numeric_state
+    entity_id: sensor.hue_motion_temp_yatak_odasi
+    id: yüksek
+    above: "26.9"
+condition:
+  - condition: state
+    entity_id: input_boolean.bedroom_climate_sleep_mode
+    state: "on"
+action:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: düşük
+        sequence:
+          - service: climate.turn_off
+            data: {}
+            target:
+              entity_id: climate.146235046506144_climate
+      - conditions:
+          - condition: trigger
+            id: yüksek
+        sequence:
+          - service: climate.turn_on
+            data: {}
+            target:
+              entity_id: climate.146235046506144_climate
+    default: []
+mode: single
+
+
+
+```
+The aim is very simple, keep the room temperature on a single desired line. Like in the example when 26.1 is reached the air condition turns on and when it is 26.9 it turns off. One important factor here is that you should close your bedroom door when this automation works. 
+
+Last summer I remember on morning I decided to check the air conditioners work time during my night sleep. When I checked out the logs, on a 8 hour sleep I saw that the air condition was active onlu for 2 hours. I had a very quality sleep when I woked at that day. So I decided to use this button. Remember, you can tweak numbers. 
+
