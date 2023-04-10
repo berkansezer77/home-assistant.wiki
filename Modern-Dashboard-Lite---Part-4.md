@@ -59,4 +59,24 @@ The external part of the card also gives advces of clothing with the help of a t
 
 ![image](https://user-images.githubusercontent.com/84282504/230936493-78dc43fa-07ab-4e8a-9aa9-c4fa0420898e.png)
 
+![image](https://user-images.githubusercontent.com/84282504/230940284-ee737dd3-4aef-40de-a929-ec1e73cf4fa3.png)
+
+Fortu part are devices 
+
+3 device have been added here but you can ofcourse add more options. 
+
+![image](https://user-images.githubusercontent.com/84282504/230940432-140b6c21-f428-4805-ba14-72b1c5309a74.png)
+
+The card here is also supported with browser mode. Content starts at Line 1357. Inside the browser app a swiper card is being used for transition between the cards. Stata images for heaters or Air conditions are liste. For example state change for water heater is at Line 1418 and the picture changes according to those states. 
+
+![image](https://user-images.githubusercontent.com/84282504/230941066-36ccdd82-7cb9-4b1b-825c-b981d5e677ca.png)
+
+Out 4.th card is birthday card. Here you will need some integrations ana template sensors. 
+
+![image](https://user-images.githubusercontent.com/84282504/230944759-6626db9f-5f4a-4666-bbc5-0946b33e88cf.png)
+
+The borwser card version shows the full calendar birthday data as seen in the picture. 
+
+
+
 
