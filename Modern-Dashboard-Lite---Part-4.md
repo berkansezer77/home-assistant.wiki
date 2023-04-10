@@ -83,10 +83,108 @@ Okay when Google Calendar is installed we are good to go. First of all make sure
 
 ![image](https://user-images.githubusercontent.com/84282504/230948501-26e59cb0-e5bf-4bc3-be8c-784062ef422f.png)
 
+So I have Baran's birthday data and it also exist in Home Assistant now. 
+
+![image](https://user-images.githubusercontent.com/84282504/230949066-81f3216e-8f7c-466f-b33c-657e834a8a6e.png)
+
+
+Now I need to create a sensor to take the message from Google Calendar.  
+
+```ruby
+- platform: template
+  sensors:
+    dogum_gunleri:
+      value_template: " {{state_attr('calendar.dogum_gunleri', 'message') }}"
+
+```
+
+After refreshing template entities in developers tools - yaml, a new sensor should appear as "sensor.dogum_gunleri" 
+
+![image](https://user-images.githubusercontent.com/84282504/230949510-68206036-4ae1-45bd-9428-ff3159261d9b.png)
+
+
+So now let's go back to the card. On line 1798 as I said there is a sensor which tells time left to the next birthday. This is a template sensor created in sensors.yaml
+
+```ruby
+- platform: template
+  sensors:
+    dogum_gunleri_kalan_sure:
+      value_template: > 
+        {% set midnight = now().replace(hour=0, minute=0, second=0, microsecond=0).timestamp() %}
+        {% set event = as_timestamp(states.calendar.dogum_gunleri.attributes.start_time) %}
+        {% set delta = ((event - midnight) // 86400) | int %}
+        {% if delta == 0 %}
+          Bugün
+        {% elif delta == 1 %}
+          Yarın
+        {% elif delta == 2 %}
+          2 gün sonra
+        {% elif delta == 3 %}
+          3 gün sonra
+        {% elif delta == 4 %}
+          4 gün sonra
+        {% elif delta == 5 %}
+          5 gün sonra
+        {% elif delta == 6 %}
+          6 gün sonra
+        {% elif delta == 7 %}
+          7 gün sonra
+        {% elif delta == 8 %}
+          8 gün sonra
+        {% elif delta == 9 %}
+          9 gün sonra
+        {% elif delta == 10 %}
+          10 gün sonra
+        {% else %}
+         Baya Var
+        {% endif %}      
+
+```
+
+It will tell you the time until the next birthday. It will count until 10 and if there is more time then 10 days, in else cause it will write as "Baya Var" which means "a lot time remaning". So we have our new sensor of time and we use it on line 1799.
+
+Now the boring part. We have already created a sensor named "sensor.dogum_gunleri". We take this message and use it in a state image like in Line 1893. Baran's birthday sensor message is tied with is picture. So the result when the day comes the card will display his pictures like this.
+
+![image](https://user-images.githubusercontent.com/84282504/230950550-006adf5a-9124-4d59-914e-a32ac7608a2b.png)
+
+You have to create birthdays for everyone you wish to see in the card. 
+
+"                      Baran Alpay adlı kişinin doğum günü: /local/birthday"
+
+the above line matches birthday message from the sensor we cretaed and the pciture of Baran. If the message coming from the sensor is like "Baran Alpay adlı kişinin doğum günü" it will display the picture. 
+
+We also need atomic calendar integration from Hacs to access our calendar. We can specify specific calendar to display in the page. In my birthday card I have only displayed "birthday calendar" from Google Calendar.
+
+If you also want to see the picture of the birthday owner at the card on the main screen you have to enter the template details as well.
+
+![image](https://user-images.githubusercontent.com/84282504/230951469-44992163-38f6-443f-a870-04502c92eddc.png)
+
+This section of the cards starts from line 2030
+
+![image](https://user-images.githubusercontent.com/84282504/230951672-66eddc2b-d508-41ca-943a-688d2c9ffe5b.png)
+
+As a last card we now have our calendar card. 
+
+![image](https://user-images.githubusercontent.com/84282504/230951761-0428149d-2f7b-4e11-95ee-652d10af6d43.png)
+
+There is an animated gif on the cover and the card itsel don't display any additional information in fron of the card. Instead all the contents are inside and are displayed again with the browser mode. Contents start at Line 2300. To display my calendar I used Atomic Calendar from Hacs again. This time, unlike the birthday card, I added all the calendars in this card.
+
+![image](https://user-images.githubusercontent.com/84282504/230952217-7f9aeb87-ebfa-4127-a158-2b5daf47354b.png)
+
+![image](https://user-images.githubusercontent.com/84282504/230952253-f2107b93-ae7c-4031-a576-e368c5da2099.png)
+
+Finally on line 2483 and Line 2513 I have added my camera images so that with a swipe move I can display them in the middle of my Modern Dashboard setup.
+
+![image](https://user-images.githubusercontent.com/84282504/230952462-dfc38015-a331-4822-b3ae-d2c3ea73837e.png)
 
 
 
 
+
+
+![image](https://user-images.githubusercontent.com/84282504/230951439-cc5db55f-7744-4555-b279-395278ce2fe8.png)
+
+![image](https://user-images.githubusercontent.com/84282504/230951425-67684757-d28a-4554-8a6c-816c991f5b21.png)
 
 
 
