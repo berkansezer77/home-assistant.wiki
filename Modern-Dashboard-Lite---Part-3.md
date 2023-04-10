@@ -2,7 +2,7 @@ Okay this part mainly consists buttons that do different things. All of my autom
 
 First boolean list used here. 
 
-- Sleep Automation - input_boolean.notify_home3:
+### - Sleep Automation - input_boolean.notify_home3:
 Shutdowns my house when I go to sleep at night. 
 
 - Movie Time - input_boolean.notify_home
