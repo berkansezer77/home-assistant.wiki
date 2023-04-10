@@ -37,4 +37,26 @@ Line 377 is the place of card template. If clauses used here for different weath
 ![image](https://user-images.githubusercontent.com/84282504/230925243-a1fc5265-971a-411a-9b58-8486bfe2bd12.png)
 
 
+Line 524 is the place where what to wear card exist. This card show random pictures for me to wear inside my home. The pictures are dynamic and changes according to the house temperature. 
+
+The card also has browser Mode support. Browser Mode content starts at Line 537
+
+![image](https://user-images.githubusercontent.com/84282504/230933423-7b6fe39e-6df9-48fa-b64a-770a44679ecc.png)
+
+When tapped a browser window opens and you will see clothing advices just like in the picture. 
+
+If you swipe down on the picture you will see your climate controls. 
+
+Clothing advices can easily be edited to your like. 
+
+![image](https://user-images.githubusercontent.com/84282504/230934981-c2c36560-24a1-4b33-863b-5a74954610f2.png)
+
+As seen in the picture just edit the appropriate clothing picture which comes next to temperature degrees. 
+
+Climate control page starts on Line 759. Just swipe down to reach that page from the main screen. I have 7 Trv controllers in my house and the page can only display 4 at a time, so I need an extra page and this page starts at Line 1044. 
+
+The external part of the card also gives advces of clothing with the help of a template. 
+
+![image](https://user-images.githubusercontent.com/84282504/230936493-78dc43fa-07ab-4e8a-9aa9-c4fa0420898e.png)
+
 
