@@ -75,7 +75,17 @@ Out 4.th card is birthday card. Here you will need some integrations ana templat
 
 ![image](https://user-images.githubusercontent.com/84282504/230944759-6626db9f-5f4a-4666-bbc5-0946b33e88cf.png)
 
-The borwser card version shows the full calendar birthday data as seen in the picture. 
+The borwser card version shows the full calendar birthday data as seen in the picture. The upper text "Sonraki DG Bugün" means next birthday is today. This section will give you the time left to the next birthday. Before coming to that I will write down step by step to create a birthday card. 
+
+1) Setup Google Calendar installation for Home Assistant. My card takes birthday data straight from Google Calendars. Alternatively you can also use other calendar integrations. 
+
+Okay when Google Calendar is installed we are good to go. First of all make sure that people are recorded with their birthday data to Google Calendar. As an example today is the birthday of my friend Baran. When I go to contacts.google.com and find Baran person card I can see this:
+
+![image](https://user-images.githubusercontent.com/84282504/230948501-26e59cb0-e5bf-4bc3-be8c-784062ef422f.png)
+
+
+
+
 
 
 
