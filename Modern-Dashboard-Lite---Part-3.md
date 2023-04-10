@@ -5,40 +5,40 @@ First boolean list used here.
 ### - Sleep Automation - input_boolean.notify_home3:
 Shutdowns my house when I go to sleep at night. 
 
-- Movie Time - input_boolean.notify_home
+### - Movie Time - input_boolean.notify_home
 When a show or a movie starts, my livingroom dims lights and makes the scene ready for the action. 
 
-- TRV Open - input_boolean.trv_close_open
+### - TRV Open - input_boolean.trv_close_open
 I turn my home heating system on and off
 
-- Alarm - input_boolean.notify_home4
+### - Alarm - input_boolean.notify_home4
 Controls my Alarm System
 
-- Music Follow - input_boolean.notify_home7
+### - Music Follow - input_boolean.notify_home7
 Where ever I go in the house, music follows me.
 
-- Face Recognition - input_boolean.frigateface_recognize
+### - Face Recognition - input_boolean.frigateface_recognize
 This activates face recognition system and unlocks my door. 
 
-- Traffic Mode - input_boolean.trafik_ev_is
+### - Traffic Mode - input_boolean.trafik_ev_is
 My travel time to work and back home. It scans the duration and warns me from telegram and through media players.
 
-- Guest Mode - input_boolean.notify_home1
+### - Guest Mode - input_boolean.notify_home1
 Turns on Guest Mode and deactivates some automations.
 
-- Air Condition for Summer - input_boolean.bedroom_climate_sleep_mode
+### - Air Condition for Summer - input_boolean.bedroom_climate_sleep_mode
 My favorite. It keeps the room temperature at a certain level in summers.
 
-- Vacation Mode - input_boolean.vacation
+### - Vacation Mode - input_boolean.vacation
 House is entering into vacation mode when I am away from town.
 
-- Alexa Media Players volume down - input_button.alexa_media_player_volume_5
+### - Alexa Media Players volume down - input_button.alexa_media_player_volume_5
 Lowers the volume for all Alexa Media Players at once.
 
-- Alexa Media Players volume down - input_button.alexa_media_player_volume_2
+### - Alexa Media Players volume down - input_button.alexa_media_player_volume_2
 Lowers the volume for all Alexa Media Players at once.
 
-- Shutdown Button - input_button.zone_leave_home
+### - Shutdown Button - input_button.zone_leave_home
 A complete shutdown button upon leaving the house. 
 
 Every button has different functions and belongs to automations running in the background. 
