@@ -1,1 +1,40 @@
-coming soon!!
+Part 4 
+
+![image](https://user-images.githubusercontent.com/84282504/230923537-5b3aec49-58e9-4f0b-8e6c-2891b1444264.png)
+
+This part consists of three sections. One with the main page, second and third with the cameras. 
+
+![image](https://user-images.githubusercontent.com/84282504/230923763-c59ddd31-861f-44d2-8c79-8aaa9fb5122d.png)
+
+Swipe card is used here to divide sections. 
+
+First section : Starting from line 5
+
+![image](https://user-images.githubusercontent.com/84282504/230923969-13c4197f-33ba-4126-8dd7-ea589a1e520c.png)
+
+Second section : Starting at Line 2483 
+
+![image](https://user-images.githubusercontent.com/84282504/230924255-0af60352-daed-41f0-b746-1b20929d8bc3.png)
+
+Third Section : Starting at Line 2513
+
+![image](https://user-images.githubusercontent.com/84282504/230924329-3ef1e16b-1b57-4e7e-99bf-0e73c11694ff.png)
+
+## Weather Card
+
+Out first card is the weather card(Line 23). Browser Mode is used in here. When you click the card weather card will appear. 
+
+![image](https://user-images.githubusercontent.com/84282504/230924631-849e0d2b-53a6-4604-9fb5-6f64b1685a9f.png)
+
+Browser Mode content starts at Line 41
+
+Special Gifs used in the design are available at the download section of this project. For a weather integration you have multiple choices on Home Assistant. 
+
+For the weather card you have to install Platinum weather card from hacs. 
+
+Line 377 is the place of card template. If clauses used here for different weather conditions will be reflected to the outside border of the card.
+
+![image](https://user-images.githubusercontent.com/84282504/230925243-a1fc5265-971a-411a-9b58-8486bfe2bd12.png)
+
+
+
