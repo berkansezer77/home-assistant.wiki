@@ -787,7 +787,7 @@ The aim is very simple, keep the room temperature on a single desired line. Like
 
 Last summer I remember on morning I decided to check the air conditioners work time during my night sleep. When I checked out the logs, on a 8 hour sleep I saw that the air condition was active onlu for 2 hours. I had a very quality sleep when I woked at that day. So I decided to use this button. Remember, you can tweak numbers. 
 
-# 9) Vacation Mode
+# 10) Vacation Mode
 
 Going on vacation is exciting, isn't it? But of course, it wouldn't be bad if we took some small precautions while we were not at home. 
 That's exactly what this button does. 
@@ -828,7 +828,7 @@ So you may ask how do you turn off the lights ? I have another automation for th
 
 2) Second automation is simply turns off some other running automations which I won't need while away from the house. These are such as Telegram notifications, weather updates, match schedules, commute travel times and many other. So the second automation turns off these automations while I am away and ofcourse the vacation button is on. When the button turned of all the closed autoamtion will be back running again. 
 
-# 10 ) Alexa Media Players volume down - input_button.alexa_media_player_volume_5
+# 11 ) Alexa Media Players volume down - input_button.alexa_media_player_volume_5
 
 This button simply puts changes my media players volume to 5. It applies to all media players at the same time.
 
@@ -855,11 +855,11 @@ icon: mdi:surround-sound
 
 ```
 
-# 11 ) Alexa Media Players volume down - input_button.zone_leave_home
+# 12 ) Alexa Media Players volume down - input_button.zone_leave_home
 
 This automation works just as well as the previous one. The only difference is that it makes the sound power 2 instead of 5.
 
-# 12 ) A button completely closing the whole house. input_button.zone_leave_home
+# 13 ) A button completely closing the whole house. input_button.zone_leave_home
 
 There are two automations that I use to completely shut down my house. There are very minor differences between them. My first automation turns on the alarm at night, leaving some lights on until sunrise, and turns off all other appliances and lights in the house. But my other shutdown automation turns off everything smart in the house. I use first one before I go to sleep at night and the second is for upon leaving the house. When this button is pressed a script is being called. And here is my house closing script
 
