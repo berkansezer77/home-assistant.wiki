@@ -13,6 +13,8 @@ On this page, you can find the links of the different Home Assistant pages that 
 ![image](https://github.com/berkansezer77/home-assistant/assets/84282504/2b16d120-e9f7-4412-b231-a922ac60fd52)
 
 ## Code and the wiki: 
+[Unavailable Entities](https://github.com/berkansezer77/home-assistant/wiki/Unavailable-Entities)
+
 # Modern Dashboard Ultra Lite Version (Without any Booleans or Automations - Easy to Setup)
 
 <img src="https://user-images.githubusercontent.com/84282504/232549061-6ab58539-36bf-475e-8a47-17c002a95906.png" width="350"><img src="https://user-images.githubusercontent.com/84282504/232549603-67bea497-d74e-4c99-990c-973e4d01cf3a.png" width="350">
