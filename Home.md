@@ -20,7 +20,8 @@ On this page, you can find the links of the different Home Assistant pages that 
 <img src="https://user-images.githubusercontent.com/84282504/232550473-c6f389fa-ea98-40c7-b7dc-05f718335984.png" width="350">
 
 ## Code and the wiki: 
-[Manual and Page Code](![image](https://github.com/berkansezer77/home-assistant/assets/84282504/956529d8-7c15-48ee-ba73-b6a24686a265) ![image](https://github.com/berkansezer77/home-assistant/assets/84282504/2b16d120-e9f7-4412-b231-a922ac60fd52))
+
+- To install the page you need this code: [Page Code](https://github.com/berkansezer77/home-assistant/assets/84282504/2b16d120-e9f7-4412-b231-a922ac60fd52)
 
 - [Modern Dashboard Ultra Lite Version](https://github.com/berkansezer77/home-assistant/wiki/Modern-Dashboard-Ultra-Lite-Version-(No-Booleans-used))
 
