@@ -8,7 +8,7 @@ Welcome to my Home Assistant Custom Setup Page.
 On this page, you can find the links of the different Home Assistant pages that I have coded. On these pages you can find not only the necessary codes, but also all the extra software. Everything from necessary special codes to media download links is available. In summary, you can get everything you need here.
 
 ***
-# ## Home Assistant custom Spotify Page with Music Follow
+# ## Home Assistant Spotify Card V3
 
 <img src="https://github.com/berkansezer77/home-assistant/assets/84282504/67d21f99-5fcc-4ab5-9c01-db5ccfab2c8a" width="750">
 
