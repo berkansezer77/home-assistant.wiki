@@ -7,13 +7,20 @@ Welcome to my Home Assistant Custom Setup Page.
 
 On this page, you can find the links of the different Home Assistant pages that I have coded. On these pages you can find not only the necessary codes, but also all the extra software. Everything from necessary special codes to media download links is available. In summary, you can get everything you need here.
 
-# Modern Dashboard Unavailable Devices Chip
+***
+# ## Home Assistant custom Spotify Page with Music Follow
+
+<img src="https://github.com/berkansezer77/home-assistant/assets/84282504/67d21f99-5fcc-4ab5-9c01-db5ccfab2c8a" width="750">
+
+[Spotify Card V3](https://github.com/berkansezer77/home-assistant/tree/main/custom-cards/spotify-card-v2#spotify-card-v3)
+
+# ## Modern Dashboard Unavailable Devices Chip
 
 ![image](https://github.com/berkansezer77/home-assistant/assets/84282504/956529d8-7c15-48ee-ba73-b6a24686a265)
 ![image](https://github.com/berkansezer77/home-assistant/assets/84282504/2b16d120-e9f7-4412-b231-a922ac60fd52)
 
 ## Code and the wiki: 
-[Unavailable Entities](https://github.com/berkansezer77/home-assistant/wiki/Unavailable-Entities)
+[Unavailable Entities](https://github.com/berkansezer77/home-assistant/tree/main/custom-cards/unavailable-entities)
 
 # Modern Dashboard Ultra Lite Version (Without any Booleans or Automations - Easy to Setup)
 
@@ -21,7 +28,7 @@ On this page, you can find the links of the different Home Assistant pages that 
 <img src="https://user-images.githubusercontent.com/84282504/232550168-533f7809-2e7e-416d-ba11-26526b2135b1.png" width="350">
 <img src="https://user-images.githubusercontent.com/84282504/232550473-c6f389fa-ea98-40c7-b7dc-05f718335984.png" width="350">
 
-## Code and the wiki: 
+## Code and the Manual: 
 
 - To install the page you need this code: [Page Code](https://github.com/berkansezer77/home-assistant/assets/84282504/2b16d120-e9f7-4412-b231-a922ac60fd52)
 
@@ -90,18 +97,9 @@ https://github.com/berkansezer77/home-assistant/wiki/Room-Cards-for-Home-Assista
 https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Custom-Animated-Weather-Page
 
 ***
-# ## Home Assistant custom Spotify Page with Music Follow
-
-https://github.com/berkansezer77/home-assistant/wiki/_new
-
-<img src="https://user-images.githubusercontent.com/84282504/201356400-3db02104-66ea-437d-a2ca-0893cd4ec706.png" width="350">
-
-https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-custom-Spotify-Page-with-Music-Follow
-
-***
 # ## Home Assistant Spotify Button
 
-https://github.com/berkansezer77/home-assistant/wiki/Home-Assistant-Spotify-Button
+https://github.com/berkansezer77/home-assistant/blob/main/custom-cards/spotify-button/README.md
 
 <img src="https://user-images.githubusercontent.com/84282504/204285116-301f9fa1-5ff8-4da6-ad1d-0521cd343b2e.png" width="350">
 
